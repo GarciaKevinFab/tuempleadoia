@@ -480,5 +480,83 @@
   "fecha": "2026-11-27",
   "tema": "Claude ahora permite crear e instalar aplicaciones para Windows y macOS sin programar, incluso con su versión gratuita - madboxpc",
   "video": "F84bsOQ01cc"
+ },
+ {
+  "titulo": "Guía Meta One: IA 24/7 en WhatsApp para tu negocio",
+  "resumen": "Aprende a activar el Business Agent de Meta One para responder clientes automáticamente en WhatsApp.",
+  "para_quien": "Dueños de bodegas, tiendas, restaurantes o servicios en Perú que usan WhatsApp Business.",
+  "tiempo": "15-25 minutos",
+  "costo": "desde US$ 14.99 al mes (Essential, revisa precio actual en tu región)",
+  "pasos": [
+   {
+    "titulo": "Revisa requisitos de tu cuenta",
+    "detalle": "Necesitas una cuenta de Facebook/Instagram vinculada a WhatsApp Business. Confirma que tu negocio esté registrado como profesional."
+   },
+   {
+    "titulo": "Elige el plan adecuado",
+    "detalle": "Selecciona Essential desde US$ 14.99/mes para acceso al Business Agent. Evita planes solo individuales si buscas respuestas automáticas."
+   },
+   {
+    "titulo": "Suscríbete en la app de Meta",
+    "detalle": "Abre Instagram o Facebook, ve a Configuración > Suscripciones y elige Meta One Essential. Paga con tarjeta o método local."
+   },
+   {
+    "titulo": "Configura WhatsApp Business",
+    "detalle": "Vincula tu número en la app de WhatsApp Business. Activa el canal verificado si aparece la opción tras la suscripción."
+   },
+   {
+    "titulo": "Activa Meta Business Agent",
+    "detalle": "En WhatsApp Business ve a Configuración > Business Agent y enciéndelo. Elige respuestas 24/7 para consultas comunes."
+   },
+   {
+    "titulo": "Personaliza las respuestas",
+    "detalle": "Define mensajes para tu bodega: precios, horarios y productos. Prueba con preguntas reales de clientes peruanos."
+   },
+   {
+    "titulo": "Prueba y ajusta el agente",
+    "detalle": "Envía mensajes de prueba desde otro número. Revisa reportes semanales y añade excepciones manuales si es necesario."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "Meta One Essential",
+    "para_que": "Acceso a Business Agent y badge verificado",
+    "precio": "desde US$ 14.99/mes"
+   },
+   {
+    "nombre": "WhatsApp Business App",
+    "para_que": "Gestionar chats y activar el agente IA",
+    "precio": "Gratis"
+   },
+   {
+    "nombre": "Instagram/Facebook App",
+    "para_que": "Suscribirse y vincular cuentas",
+    "precio": "Gratis"
+   }
+  ],
+  "plantilla": "Hola, soy la bodega 'La Esquina' en Lima. ¿Buscas arroz, leche o algo más? Respondo en segundos: precios actualizados, delivery gratis desde S/ 20 o recogida en tienda. ¿Qué necesitas hoy?",
+  "errores": [
+   "No vincular todas las cuentas en Accounts Center: vincúlalas antes de suscribirte para activar beneficios en WhatsApp.",
+   "Dejar el agente sin personalizar: añade productos y precios peruanos para evitar respuestas genéricas.",
+   "Ignorar reportes de uso: revisa semanalmente para ajustar límites y evitar que el agente se quede sin respuestas."
+  ],
+  "fuentes": [
+   {
+    "nombre": "Meta Newsroom",
+    "url": "https://about.fb.com/news/2026/09/introducing-meta-one-subscription-service-more-features-ai/"
+   },
+   {
+    "nombre": "TechCrunch",
+    "url": "https://techcrunch.com/2026/09/15/meta-expands-subscription-push-with-new-ai-focused-plans/"
+   },
+   {
+    "nombre": "The Verge",
+    "url": "https://www.theverge.com/tech/995453/meta-one-subscriptions-ai"
+   }
+  ],
+  "palabra": "METAONE",
+  "slug": "metaone",
+  "fecha": "2026-11-28",
+  "tema": "Meta lanza Meta One: suscripción con IA de pago llega a Instagram, Facebook y WhatsApp - Diario Ahora"
  }
 ]
