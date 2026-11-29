@@ -559,5 +559,82 @@
   "fecha": "2026-11-28",
   "tema": "Meta lanza Meta One: suscripción con IA de pago llega a Instagram, Facebook y WhatsApp - Diario Ahora",
   "video": "y7vbeNOzWAE"
+ },
+ {
+  "titulo": "Guía: Facturar y revisar nóminas por WhatsApp con Alegra AI",
+  "resumen": "Configura Alegra AI para generar facturas, consultar nóminas y gestionar cartera directamente desde WhatsApp en pymes de Perú.",
+  "para_quien": "Dueños de bodegas, tiendas, restaurantes o servicios en Perú que quieren facturar y revisar nóminas sin software complejo.",
+  "tiempo": "15-30 minutos para configurar + uso inmediato",
+  "costo": "Prueba gratis 15 días / desde S/ 81 al mes (revisa precio actual en Alegra Perú)",
+  "pasos": [
+   {
+    "titulo": "Crea cuenta en Alegra Perú",
+    "detalle": "Ingresa a alegra.com/peru y regístrate con datos de tu negocio. Completa información de empresa y elige plan con prueba gratis de 15 días."
+   },
+   {
+    "titulo": "Habilita facturación electrónica SUNAT",
+    "detalle": "Ve a Configuración > Factura electrónica. Registra datos de tu empresa, configura PSE y OSE con Bizlinks según guías de Alegra para Perú."
+   },
+   {
+    "titulo": "Registra tu número de WhatsApp",
+    "detalle": "En Configuración > Usuarios > WhatsApp ingresa tu número con indicativo +51. Confirma el código que llega por chat del bot de Alegra."
+   },
+   {
+    "titulo": "Activa permisos de IA y WhatsApp",
+    "detalle": "En Roles de usuario activa permisos de Facturación por WhatsApp y Alegra IA. Guarda cambios para que el bot responda comandos."
+   },
+   {
+    "titulo": "Crea tu primera factura por chat",
+    "detalle": "Abre WhatsApp y escribe al bot: 'Crear factura'. Sigue indicaciones: cliente, productos (previamente en catálogo), cantidad y método de pago. Confirma para timbrar y enviar PDF."
+   },
+   {
+    "titulo": "Consulta nóminas y cartera",
+    "detalle": "Envía mensajes como '¿Cuánto vendí esta semana?' o 'Muestra facturas vencidas'. El bot responde con datos reales de tu cuenta y puede enviar recordatorios."
+   },
+   {
+    "titulo": "Envía facturas y gestiona pagos",
+    "detalle": "Pide al bot compartir factura por WhatsApp o revisa cartera. Confirma pagos manualmente después de que el cliente responda."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "Alegra Perú",
+    "para_que": "Plataforma de facturación electrónica, nómina, inventario y IA conversacional",
+    "precio": "Desde S/ 81/mes (Emprendedor, IGV incluido; revisa actual)"
+   },
+   {
+    "nombre": "WhatsApp",
+    "para_que": "Canal para chatear con el bot de Alegra AI y enviar documentos",
+    "precio": "Gratis (usa tu número personal o corporativo)"
+   }
+  ],
+  "plantilla": "Crea factura para cliente Bodega El Sol, 3 paquetes de arroz a S/ 8 cada uno, pago en efectivo. Confirma y envía PDF por WhatsApp.",
+  "errores": [
+   "No registrar productos antes: agrega ítems al catálogo de Alegra primero para que el bot los reconozca.",
+   "Olvidar confirmar la factura: revisa siempre el resumen del bot antes de escribir 'Confirmar' para evitar errores.",
+   "No habilitar permisos de WhatsApp: verifica roles de usuario para que el bot responda desde tu chat."
+  ],
+  "fuentes": [
+   {
+    "nombre": "Alegra Ayuda - Crear facturas por WhatsApp",
+    "url": "https://ayuda.alegra.com/mex/crear-facturas-de-venta-por-whatsapp"
+   },
+   {
+    "nombre": "Lado.mx - Facturar por WhatsApp con Alegra AI",
+    "url": "https://lado.mx/noticia/22431458/"
+   },
+   {
+    "nombre": "Alegra Perú Precios POS",
+    "url": "https://www.alegra.com/peru/punto-venta/precios/"
+   },
+   {
+    "nombre": "Alegra Ayuda - Facturación electrónica Perú",
+    "url": "https://ayuda.alegra.com/emite-documentos-electr%C3%B3nicos-en-alegra-per%C3%BA"
+   }
+  ],
+  "palabra": "FACTURAR",
+  "slug": "facturar",
+  "fecha": "2026-11-29",
+  "tema": "Cómo facturar y revisar nóminas por WhatsApp: aplica desde pymes - Infobae"
  }
 ]
