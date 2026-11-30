@@ -637,5 +637,83 @@
   "fecha": "2026-11-29",
   "tema": "Cómo facturar y revisar nóminas por WhatsApp: aplica desde pymes - Infobae",
   "video": "H6-k9-Y6c5U"
+ },
+ {
+  "titulo": "Guía Claude Small Business para tu Bodega",
+  "resumen": "Instala el plugin Small Business de Claude y configura Monday Brief para recibir informes semanales de caja y ventas en tu bodega.",
+  "para_quien": "Dueños de bodegas, tiendas o restaurantes en Perú que usan Claude Pro y quieren ahorrar tiempo en reportes manuales.",
+  "tiempo": "20 minutos",
+  "costo": "Plugin gratis / Claude Pro desde US$ 20 al mes (o US$ 17 anual), revisa el precio actual",
+  "pasos": [
+   {
+    "titulo": "Suscríbete a Claude Pro",
+    "detalle": "Entra a claude.com/pricing y elige el plan Pro. Paga mensual o anual para desbloquear tareas programadas y el plugin."
+   },
+   {
+    "titulo": "Instala el plugin Small Business",
+    "detalle": "Abre la app de escritorio Claude (Cowork). Ve a Plugins, busca Small Business y haz clic en Instalar. Es gratis."
+   },
+   {
+    "titulo": "Configura tu negocio",
+    "detalle": "Escribe 'help me get set up' o '/smb-onboard'. Indica que tienes una bodega en Perú y qué datos usas (hojas de Excel o Google Sheets de ventas y caja)."
+   },
+   {
+    "titulo": "Prepara tus datos de bodega",
+    "detalle": "Exporta o sube hojas de Excel con ventas diarias, caja y gastos de la semana. Claude lee archivos subidos si no tienes conectores como QuickBooks."
+   },
+   {
+    "titulo": "Prueba Monday Brief",
+    "detalle": "Escribe '/monday-brief' o 'dame mi informe semanal'. Revisa el resumen de caja, ventas del fin de semana y recordatorios. Aprueba antes de usar."
+   },
+   {
+    "titulo": "Programa el informe semanal",
+    "detalle": "Durante la configuración elige 'weekly' para que llegue cada lunes a las 6:30 a.m. en Slack o como artifact. Ajusta el horario según tu apertura."
+   },
+   {
+    "titulo": "Personaliza para tu bodega",
+    "detalle": "Pide a Claude agregar métricas específicas como 'ventas de lácteos' o 'efectivo disponible'. Prueba una vez con datos reales antes de programar."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "Claude Pro",
+    "para_que": "Acceso al plugin y tareas programadas",
+    "precio": "desde US$ 20/mes"
+   },
+   {
+    "nombre": "Small Business Plugin",
+    "para_que": "Workflows listos como Monday Brief",
+    "precio": "gratis"
+   },
+   {
+    "nombre": "Google Sheets o Excel",
+    "para_que": "Datos de ventas y caja de la bodega",
+    "precio": "gratis o incluido en Google Workspace"
+   }
+  ],
+  "plantilla": "/monday-brief para mi bodega La Esquina en Lima. Usa mis hojas de Excel de ventas diarias y caja del fin de semana. Resume en una página: total caja, ventas por categoría (abarrotes, lácteos), alertas de stock bajo y una acción prioritaria para el lunes. Manténlo corto para leer en el celular.",
+  "errores": [
+   "No verificar datos antes de aprobar: siempre revisa los números contra tus hojas reales la primera vez.",
+   "Olvidar conectar o subir datos actualizados: sube las hojas cada semana o configura conectores si usas Stripe o similar.",
+   "Programar sin probar primero: ejecuta el workflow manualmente 2-3 veces con datos pasados antes de activar el horario automático."
+  ],
+  "fuentes": [
+   {
+    "nombre": "Small Business Plugin | Claude by Anthropic",
+    "url": "https://claude.com/plugins/small-business"
+   },
+   {
+    "nombre": "How to install the Claude for Small Business plugin",
+    "url": "https://academy.claude.com/tutorials/how-to-install-the-claude-for-small-business-plugin"
+   },
+   {
+    "nombre": "Claude Pricing",
+    "url": "https://claude.com/pricing"
+   }
+  ],
+  "palabra": "BUSINESS",
+  "slug": "business",
+  "fecha": "2026-11-30",
+  "tema": "Claude for Small Business: What It Does, What It Costs and How to Set It Up - Fello AI"
  }
 ]
