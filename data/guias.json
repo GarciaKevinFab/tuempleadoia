@@ -716,5 +716,83 @@
   "fecha": "2026-11-30",
   "tema": "Claude for Small Business: What It Does, What It Costs and How to Set It Up - Fello AI",
   "video": "GNHOjNmSQ80"
+ },
+ {
+  "titulo": "Guía: Usa los 3 botones Gemini de Google en tu negocio",
+  "resumen": "Aprende a crear imágenes, analizar archivos y generar ideas con los nuevos botones de Gemini en Google.com.",
+  "para_quien": "Dueños de bodegas, tiendas, restaurantes o servicios en Perú que quieren ahorrar tiempo con IA.",
+  "tiempo": "15 minutos",
+  "costo": "Gratis (Gemini tiene límites diarios; revisa el plan actual)",
+  "pasos": [
+   {
+    "titulo": "Abre Google.com en tu computadora",
+    "detalle": "Ingresa a google.com desde Chrome o tu navegador. Inicia sesión con tu cuenta de Google para ver los cambios completos."
+   },
+   {
+    "titulo": "Localiza los tres botones nuevos",
+    "detalle": "Debajo de la barra de búsqueda verás: Crear imágenes (Nano Banana), Subir archivos y Lluvia de ideas. El botón clásico de búsqueda desapareció."
+   },
+   {
+    "titulo": "Crea imágenes para tu menú o promociones",
+    "detalle": "Haz clic en Crear imágenes. Escribe un prompt como 'Menú ceviche con foto atractiva para restaurante en Lima'. Descarga y usa en WhatsApp o redes."
+   },
+   {
+    "titulo": "Sube archivos para analizar datos",
+    "detalle": "Haz clic en Subir archivos. Sube una lista de proveedores en Excel o PDF y pregunta precios o ideas de pedidos para tu bodega."
+   },
+   {
+    "titulo": "Genera ideas de promociones rápidas",
+    "detalle": "Haz clic en Lluvia de ideas. Pide '5 promociones para tienda de abarrotes en Arequipa en temporada de verano' y adapta las sugerencias."
+   },
+   {
+    "titulo": "Usa la barra lateral de chats previos",
+    "detalle": "Abre el panel izquierdo para retomar conversaciones anteriores de Gemini y continuar proyectos sin empezar de cero."
+   },
+   {
+    "titulo": "Prueba en tu negocio hoy",
+    "detalle": "Aplica una idea o imagen en tu restaurante o tienda. Mide el tiempo ahorrado comparado con métodos manuales."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "Google.com (escritorio)",
+    "para_que": "Acceder a los botones Gemini directamente",
+    "precio": "Gratis"
+   },
+   {
+    "nombre": "Gemini (Nano Banana)",
+    "para_que": "Generar imágenes y editarlas",
+    "precio": "Gratis con límites; planes pagos desde US$ 20/mes aprox."
+   },
+   {
+    "nombre": "Cuenta Google",
+    "para_que": "Guardar chats y acceder a archivos",
+    "precio": "Gratis"
+   }
+  ],
+  "plantilla": "Crea 3 ideas de promociones para un restaurante de ceviche en Lima: usa pescado fresco local, precios accesibles y atrae familias los fines de semana. Incluye nombres creativos y cómo promocionar en Instagram.",
+  "errores": [
+   "No iniciar sesión: los botones y la barra lateral solo aparecen con cuenta Google. Solución: inicia sesión primero.",
+   "Prompts muy vagos: las respuestas salen genéricas. Solución: agrega detalles como ciudad, tipo de negocio y temporada.",
+   "Olvidar que Enter sigue buscando normal: los botones son extras. Solución: usa Enter para búsquedas tradicionales y botones para IA."
+  ],
+  "fuentes": [
+   {
+    "nombre": "Ars Technica",
+    "url": "https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar/"
+   },
+   {
+    "nombre": "Android Authority",
+    "url": "https://www.androidauthority.com/google-homepage-search-button-gone-ai-mode-3737641/"
+   },
+   {
+    "nombre": "PhoneArena",
+    "url": "https://www.phonearena.com/news/google-is-replacing-one-of-its-most-iconic-buttons-with-gemini_id184985"
+   }
+  ],
+  "palabra": "SUSTITUYE",
+  "slug": "sustituye",
+  "fecha": "2026-12-01",
+  "tema": "Google sustituye su clásico botón de búsqueda por tres nuevas funciones de Gemini - 20 Minutos"
  }
 ]
