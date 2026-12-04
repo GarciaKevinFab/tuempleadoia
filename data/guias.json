@@ -878,5 +878,83 @@
   "fecha": "2026-12-03",
   "tema": "Jelou AI, agentes de IA en WhatsApp, supera US$500M - El Ecosistema Startup",
   "video": "AJj4u6iOOT8"
+ },
+ {
+  "titulo": "Guía Gemini Tasks Gratis para Bodegas y Restaurantes en Perú",
+  "resumen": "Aprende a delegar tareas como vigilar precios de proveedores y organizar reservas con el agente IA de Google ahora gratis.",
+  "para_quien": "Dueños de bodegas, tiendas, restaurantes o negocios de servicios en Perú y Latinoamérica.",
+  "tiempo": "15-20 minutos",
+  "costo": "Gratis (con cuenta Google personal)",
+  "pasos": [
+   {
+    "titulo": "Verifica si puedes usarlo",
+    "detalle": "Confirma que tienes 18 años o más y una cuenta personal de Google (no funciona con cuentas de trabajo o escuela). Activa el historial de Gemini en la configuración."
+   },
+   {
+    "titulo": "Abre la app o web de Gemini",
+    "detalle": "Ingresa a gemini.google.com o la app móvil de Gemini. Asegúrate de estar en un país compatible como Perú."
+   },
+   {
+    "titulo": "Cambia al modo Tareas",
+    "detalle": "Debajo del cuadro de texto selecciona 'Tareas' en lugar de 'Chat'. Aparece la opción cuando la función está disponible en tu cuenta."
+   },
+   {
+    "titulo": "Describe la tarea con detalles",
+    "detalle": "Escribe qué quieres lograr, límites de presupuesto, fuentes y qué no hacer sin tu aprobación. Ejemplo para bodega: vigilar precios de arroz y aceite."
+   },
+   {
+    "titulo": "Envía y aprueba pasos",
+    "detalle": "Presiona enviar. Gemini trabaja en segundo plano y te pide aprobación antes de acciones importantes como compras o cambios."
+   },
+   {
+    "titulo": "Revisa resultados y notificaciones",
+    "detalle": "Recibe alertas cuando termine. Revisa el historial de tareas y descarga documentos generados en Drive."
+   },
+   {
+    "titulo": "Programa tareas recurrentes",
+    "detalle": "Indica que se repita diariamente o cuando baje un precio. Puedes tener hasta 15 tareas activas a la vez."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "Gemini app o gemini.google.com",
+    "para_que": "Crear y gestionar tareas del agente IA",
+    "precio": "Gratis"
+   },
+   {
+    "nombre": "Gmail y Google Drive",
+    "para_que": "Organizar correos y guardar documentos generados",
+    "precio": "Gratis"
+   },
+   {
+    "nombre": "Google Calendar",
+    "para_que": "Programar reservas o recordatorios automáticos",
+    "precio": "Gratis"
+   }
+  ],
+  "plantilla": "Para mi bodega en Lima: cada mañana revisa precios de arroz, aceite y leche en sitios de proveedores peruanos como Plaza Vea o Tottus. Notifícame si bajan más de 5% y crea una lista en Google Sheets con fecha, producto y precio actual. No compres nada sin mi aprobación. Usa solo fuentes confiables y avísame por notificación.",
+  "errores": [
+   "Usar cuenta de trabajo o escuela: evita esto con una cuenta personal de Google gratuita.",
+   "Ser demasiado vago en la descripción: incluye siempre límites de precio, fuentes y qué no hacer sin aprobación.",
+   "No revisar aprobaciones: revisa notificaciones y aprueba solo lo que entiendas antes de que Gemini actúe."
+  ],
+  "fuentes": [
+   {
+    "nombre": "Infobae",
+    "url": "https://www.infobae.com/tecno/2026/12/04/gemini-tasks-ya-es-gratis-en-190-paises-asi-es-el-agente-de-ia-de-google/"
+   },
+   {
+    "nombre": "Chrome Geek",
+    "url": "https://www.chromegeek.com/gemini-tasks-free-190-countries/"
+   },
+   {
+    "nombre": "9to5Google",
+    "url": "https://9to5google.com/2026/12/02/gemini-tasks-free-world/"
+   }
+  ],
+  "palabra": "INFOBAE",
+  "slug": "infobae",
+  "fecha": "2026-12-04",
+  "tema": "Gemini Tasks ya es gratis en 190 países: así es el agente de IA de Google - Infobae"
  }
 ]
