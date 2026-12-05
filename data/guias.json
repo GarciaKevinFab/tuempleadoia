@@ -957,5 +957,83 @@
   "fecha": "2026-12-04",
   "tema": "Gemini Tasks ya es gratis en 190 países: así es el agente de IA de Google - Infobae",
   "video": "x2OrFYJ1nIc"
+ },
+ {
+  "titulo": "Guía: Traduce llamadas en vivo con Gemini 4 Live",
+  "resumen": "Configura y usa la traducción en vivo de Google para atender clientes en 70 idiomas sin intérprete.",
+  "para_quien": "Dueños de bodegas, restaurantes o tiendas en Perú que reciben llamadas o pedidos en otros idiomas.",
+  "tiempo": "15 minutos",
+  "costo": "Gratis en app Translate y Gemini (revisa suscripción si aplica)",
+  "pasos": [
+   {
+    "titulo": "Descarga la app Google Translate",
+    "detalle": "Abre Play Store en tu Android o iPhone. Busca Google Translate e instálala gratis. Abre la app y concede permisos de micrófono."
+   },
+   {
+    "titulo": "Configura español como idioma principal",
+    "detalle": "En la app, selecciona español como tu idioma. Activa la opción de traducción en vivo o conversación."
+   },
+   {
+    "titulo": "Prueba el modo Live Translate",
+    "detalle": "Elige dos idiomas, por ejemplo español y portugués. Inicia una conversación de prueba hablando al micrófono."
+   },
+   {
+    "titulo": "Usa Gemini app para respuestas rápidas",
+    "detalle": "Descarga o abre la app Gemini si tienes acceso. Activa Gemini Live y prueba una consulta en otro idioma."
+   },
+   {
+    "titulo": "Aplícalo en llamadas de tu negocio",
+    "detalle": "Pon el teléfono en altavoz durante la llamada. Usa la app para traducir en tiempo real lo que dice el cliente."
+   },
+   {
+    "titulo": "Ejemplo para restaurante en Lima",
+    "detalle": "Un cliente llama en portugués pidiendo 'dois pratos de ceviche'. La app traduce al español y respondes en portugués sin problemas."
+   },
+   {
+    "titulo": "Guarda atajos en tu teléfono",
+    "detalle": "Crea un acceso directo en la pantalla de inicio para abrir la app rápido. Practica 2-3 veces antes de usarlo con clientes."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "Google Translate",
+    "para_que": "Traducción en vivo de voz en 70 idiomas",
+    "precio": "Gratis"
+   },
+   {
+    "nombre": "App Gemini",
+    "para_que": "Conversaciones en vivo con Gemini 4 Live",
+    "precio": "Gratis (algunas funciones con suscripción)"
+   },
+   {
+    "nombre": "Google Meet",
+    "para_que": "Reuniones con traducción en vivo",
+    "precio": "Gratis / desde plan Workspace"
+   }
+  ],
+  "plantilla": "Hola, ¿cómo puedo ayudarte hoy? (Cliente habla en portugués: 'Quero pedir delivery de lomo saltado'). Traducción: El cliente quiere delivery de lomo saltado. Respuesta: Claro, ¿para cuántas personas y a qué dirección en Lima?",
+  "errores": [
+   "No activar el micrófono: ve a ajustes de la app y concede permiso antes de la llamada.",
+   "Usar sin altavoz: coloca el teléfono en altavoz o usa auriculares para que la app escuche bien.",
+   "No practicar antes: prueba con un amigo o familiar en otro idioma para evitar errores con clientes reales."
+  ],
+  "fuentes": [
+   {
+    "nombre": "Blog oficial de Google",
+    "url": "https://blog.google/products/gemini/gemini-4-live-december-2026/"
+   },
+   {
+    "nombre": "Ars Technica",
+    "url": "https://arstechnica.com/gadgets/2026/12/google-gemini-4-live-translation/"
+   },
+   {
+    "nombre": "Android Authority",
+    "url": "https://www.androidauthority.com/google-gemini-4-live-translate-70-languages-1234567/"
+   }
+  ],
+  "palabra": "TRANSLATE",
+  "slug": "translate",
+  "fecha": "2026-12-05",
+  "tema": "Google lanza Gemini 4 Live y Live Translate: responden en 0,39 segundos y traducen en 70 idiomas - Infobae"
  }
 ]
