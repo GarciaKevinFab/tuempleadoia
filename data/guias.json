@@ -1036,5 +1036,83 @@
   "fecha": "2026-12-05",
   "tema": "Google lanza Gemini 4 Live y Live Translate: responden en 0,39 segundos y traducen en 70 idiomas - Infobae",
   "video": "5U6BZIFe9cA"
+ },
+ {
+  "titulo": "Guía Awam: IA para ventas por WhatsApp",
+  "resumen": "Aprende a configurar Awam o herramienta similar para automatizar consultas y ventas 24/7 en tu negocio peruano.",
+  "para_quien": "Dueños de bodegas, tiendas, restaurantes o servicios pequeños en Perú que usan WhatsApp.",
+  "tiempo": "30 minutos para empezar",
+  "costo": "Prueba gratis 7 días / desde US$49 al mes (revisa precio actual)",
+  "pasos": [
+   {
+    "titulo": "Crea cuenta en Awam",
+    "detalle": "Entra a awam.lat y regístrate con tu correo. Elige plan Inicial o Pro tras la prueba. Recibe acceso inmediato sin tarjeta."
+   },
+   {
+    "titulo": "Carga tu catálogo de productos",
+    "detalle": "Sube fotos, precios, stock y descripciones de tu bodega. Incluye variedades como gaseosas, snacks y abarrotes locales."
+   },
+   {
+    "titulo": "Conecta WhatsApp Business",
+    "detalle": "Vincula tu número oficial de Meta. La IA responde mensajes entrantes automáticamente desde el mismo chat."
+   },
+   {
+    "titulo": "Define tono y reglas de la IA",
+    "detalle": "Configura respuestas amables en español peruano. Agrega modismos como 'pues' o 'chevere' para sonar local."
+   },
+   {
+    "titulo": "Integra pagos y stock",
+    "detalle": "Conecta Mercado Pago u opciones locales como Yape. La IA actualiza stock al confirmar venta y avisa si falta producto."
+   },
+   {
+    "titulo": "Prueba con mensajes reales",
+    "detalle": "Envía consultas de prueba sobre precios y disponibilidad. Revisa el panel para ajustar respuestas antes de activar 24/7."
+   },
+   {
+    "titulo": "Monitorea y ajusta ventas",
+    "detalle": "Revisa el panel diario de caja y clientes. Interviene en chats complejos desde tu celular."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "Awam",
+    "para_que": "IA que atiende WhatsApp e Instagram con catálogo y cobros",
+    "precio": "desde US$49/mes (revisa actual)"
+   },
+   {
+    "nombre": "WhatsApp Business",
+    "para_que": "Canal oficial para conectar con clientes",
+    "precio": "Gratis"
+   },
+   {
+    "nombre": "Mercado Pago o Yape",
+    "para_que": "Links de pago automático en chats",
+    "precio": "Comisión por transacción"
+   }
+  ],
+  "plantilla": "Hola, soy la IA de [Nombre de tu Bodega en Lima]. ¿Buscas gaseosa Inca Kola, snacks o algo más? Tengo stock de [producto] a S/[precio]. ¿Te armo el pedido y te envío link de pago por Yape?",
+  "errores": [
+   "No cargar stock actualizado: la IA da info errónea. Evítalo revisando inventario semanal.",
+   "Olvidar personalizar el tono: respuestas genéricas alejan clientes. Evítalo entrenando con chats reales de tu negocio.",
+   "No revisar el panel al inicio: pierdes control. Evítalo dedicando 10 minutos diarios los primeros días."
+  ],
+  "fuentes": [
+   {
+    "nombre": "Awam sitio oficial",
+    "url": "https://www.awam.lat/"
+   },
+   {
+    "nombre": "iProfesional artículo Awam",
+    "url": "https://www.iprofesional.com/negocios/470773-como-funciona-awam-la-ia-para-que-comercios-vendan-mas-por-whatsapp"
+   },
+   {
+    "nombre": "Ecosistema Startup Awam",
+    "url": "https://ecosistemastartup.com/awam-la-ia-argentina-que-vende-por-whatsapp-a-87-comercios/"
+   }
+  ],
+  "palabra": "AWAM",
+  "slug": "awam",
+  "fecha": "2026-12-07",
+  "tema": "Crean en Argentina una app para para automatizar con IA las ventas por WhatsApp e Instagram - FashionNetwork France"
  }
 ]
