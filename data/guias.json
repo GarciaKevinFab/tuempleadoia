@@ -1115,5 +1115,79 @@
   "fecha": "2026-12-07",
   "tema": "Crean en Argentina una app para para automatizar con IA las ventas por WhatsApp e Instagram - FashionNetwork France",
   "video": "sqDmqiY6HJU"
+ },
+ {
+  "titulo": "Guía: ChatGPT sin cuenta para tu bodega en Perú",
+  "resumen": "Usa ChatGPT o Gemini sin registrarte para pruebas rápidas de prompts de ventas por WhatsApp.",
+  "para_quien": "Dueños de bodegas, tiendas o restaurantes en Perú que quieren probar IA gratis antes de crear cuentas.",
+  "tiempo": "15 minutos",
+  "costo": "Gratis",
+  "pasos": [
+   {
+    "titulo": "Abre ChatGPT en el navegador",
+    "detalle": "Ve a chatgpt.com desde tu celular o computadora. En países soportados como Perú, puedes escribir sin cuenta."
+   },
+   {
+    "titulo": "Escribe tu primer mensaje",
+    "detalle": "Ingresa un prompt de prueba. Solo una conversación por sesión y no se guarda al cerrar el navegador."
+   },
+   {
+    "titulo": "Prueba Gemini en gemini.google.com",
+    "detalle": "Accede a funciones básicas de texto sin iniciar sesión. Pierdes historial, archivos e imágenes."
+   },
+   {
+    "titulo": "Copia lo que necesites",
+    "detalle": "Guarda el texto en notas antes de cerrar. No hay historial ni exportación sin cuenta."
+   },
+   {
+    "titulo": "Evita datos sensibles",
+    "detalle": "Usa solo para ideas generales. Tu IP y navegador quedan registrados por la empresa."
+   },
+   {
+    "titulo": "Prueba un prompt de ventas",
+    "detalle": "Adapta mensajes para clientes de tu bodega. Es ideal para pruebas rápidas antes de pagar."
+   },
+   {
+    "titulo": "Cierra la pestaña al terminar",
+    "detalle": "La conversación desaparece al final de la sesión del navegador. No es anónimo por completo."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "ChatGPT web",
+    "para_que": "Una conversación de texto por sesión",
+    "precio": "Gratis"
+   },
+   {
+    "nombre": "Gemini web",
+    "para_que": "Funciones básicas de chat en la web",
+    "precio": "Gratis"
+   },
+   {
+    "nombre": "Notas del teléfono",
+    "para_que": "Copiar y guardar respuestas manualmente",
+    "precio": "Gratis"
+   }
+  ],
+  "plantilla": "Escribe 5 mensajes cortos de WhatsApp para ofrecer productos de mi bodega en Lima: arroz, aceite y fideos a precios bajos. Incluye emoji y oferta de delivery gratis en pedidos mayores a 30 soles. Hazlos amigables para clientes locales.",
+  "errores": [
+   "Esperar guardar chats: copia todo antes de cerrar la pestaña.",
+   "Usar para datos de clientes: evita nombres, números o información sensible.",
+   "Intentar Claude o Copilot sin cuenta: ambos exigen registro con teléfono o Microsoft."
+  ],
+  "fuentes": [
+   {
+    "nombre": "WWWhat's new",
+    "url": "https://wwwhatsnew.com/2026/12/07/usar-chatgpt-gemini-claude-copilot-sin-cuenta/"
+   },
+   {
+    "nombre": "NeoTeo",
+    "url": "https://www.neoteo.com/en/ai-chatbots-without-accounts-chatgpt-gemini-claude-copilot-and-duckai-compared"
+   }
+  ],
+  "palabra": "CHATGPT",
+  "slug": "chatgpt",
+  "fecha": "2026-12-08",
+  "tema": "Usar ChatGPT, Gemini, Claude o Copilot sin cuenta: qué puedes hacer, qué pierdes y por qué no es lo mismo que ser anónimo - WWWhat's new"
  }
 ]
