@@ -1190,5 +1190,87 @@
   "fecha": "2026-12-08",
   "tema": "Usar ChatGPT, Gemini, Claude o Copilot sin cuenta: qué puedes hacer, qué pierdes y por qué no es lo mismo que ser anónimo - WWWhat's new",
   "video": "8C8FiluTFY4"
+ },
+ {
+  "titulo": "Guía: Ecosistema IA WhatsApp para tu negocio",
+  "resumen": "Configura Muse, Meta Business Agent e integraciones para atender clientes 24/7 sin programar.",
+  "para_quien": "Dueños de bodegas, tiendas, restaurantes o servicios en Perú que quieren IA en WhatsApp.",
+  "tiempo": "30 minutos",
+  "costo": "Gratis para empezar / desde US$ 0.04 por mensaje aprox.",
+  "pasos": [
+   {
+    "titulo": "Crea cuenta Meta Business",
+    "detalle": "Ingresa a business.facebook.com y verifica tu número de WhatsApp. Conecta tu catálogo de productos o servicios."
+   },
+   {
+    "titulo": "Activa Meta Business Agent",
+    "detalle": "En la app WhatsApp Business selecciona el agente IA. Carga tu descripción, horarios y catálogo. Prueba con una pregunta de cliente."
+   },
+   {
+    "titulo": "Configura respuestas automáticas",
+    "detalle": "Usa plantillas de WhatsApp Business para saludos y FAQs. Conecta con Meta Business Agent para respuestas inteligentes."
+   },
+   {
+    "titulo": "Prueba Muse en WhatsApp",
+    "detalle": "Si estás en zona disponible, chatea con Muse para gestionar calendario y reservas. Aprueba acciones manualmente."
+   },
+   {
+    "titulo": "Integra API con proveedor local",
+    "detalle": "Elige Wati o similar en Perú. Conecta tu número oficial y añade IA para pedidos nocturnos en bodega."
+   },
+   {
+    "titulo": "Conecta calendario y email",
+    "detalle": "En Muse o integraciones vincula Google Calendar. Configura recordatorios de reservas para tu restaurante o tienda."
+   },
+   {
+    "titulo": "Prueba con cliente real",
+    "detalle": "Envía un mensaje de prueba a tu WhatsApp. Revisa que el agente recomiende productos y agende citas correctamente."
+   },
+   {
+    "titulo": "Revisa costos y ajusta",
+    "detalle": "Monitorea el uso mensual. Desde US$ 0.04 por mensaje aprox., revisa el precio actual en Meta."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "Meta Business Agent",
+    "para_que": "Responde clientes 24/7 y recomienda productos",
+    "precio": "Gratis hasta límite / ~US$ 0.04-0.05 por mensaje"
+   },
+   {
+    "nombre": "Muse (Meta)",
+    "para_que": "Gestiona calendario, email y reservas con aprobación",
+    "precio": "Gratis básico / planes opcionales"
+   },
+   {
+    "nombre": "WhatsApp Business API + IA (Wati u otros)",
+    "para_que": "Integraciones automáticas y plantillas en Perú",
+    "precio": "Desde US$ 20-50/mes aprox., revisa actual"
+   }
+  ],
+  "plantilla": "Hola, soy la bodega 'El Rincón de Lima' en San Juan de Lurigancho. ¿Buscas arroz, aceite o algo más? Tengo promociones hoy en lácteos. ¿Qué necesitas o quieres agendar un pedido?",
+  "errores": [
+   "No verificar el catálogo antes de activar: carga productos reales y actualiza precios para evitar confusiones.",
+   "Ignorar aprobaciones en Muse: revisa siempre las acciones antes de confirmar reservas o envíos.",
+   "No monitorear costos: revisa el dashboard semanal para no exceder el presupuesto en mensajes pagados."
+  ],
+  "fuentes": [
+   {
+    "nombre": "Meta Newsroom Muse EU",
+    "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
+   },
+   {
+    "nombre": "Meta Developers Business Agent Pricing",
+    "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/non-template-messages"
+   },
+   {
+    "nombre": "Avii Perú WhatsApp API",
+    "url": "https://aviiperu.com/servicios/whatsapp-business-api/"
+   }
+  ],
+  "palabra": "ECOSISTEMA",
+  "slug": "ecosistema",
+  "fecha": "2026-12-09",
+  "tema": "Muse de Meta llega a la UE: agente de IA en WhatsApp - El Ecosistema Startup"
  }
 ]
