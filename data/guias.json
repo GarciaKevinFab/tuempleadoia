@@ -1273,5 +1273,79 @@
   "fecha": "2026-12-09",
   "tema": "Muse de Meta llega a la UE: agente de IA en WhatsApp - El Ecosistema Startup",
   "video": "4cig69-XILM"
+ },
+ {
+  "titulo": "Guía LINA Rappi: Actualiza tu menú en 15 min",
+  "resumen": "Activa y usa LINA gratis para gestionar menús, precios y campañas desde WhatsApp si eres aliado de Rappi.",
+  "para_quien": "Dueños de restaurantes, bodegas o tiendas aliadas de Rappi en Perú y Latam.",
+  "tiempo": "15 minutos por tarea",
+  "costo": "Gratis para aliados Rappi",
+  "pasos": [
+   {
+    "titulo": "Confirma tu alianza en Rappi",
+    "detalle": "Ingresa a la app Rappi Aliados o merchants.rappi.com con tu RUC y credenciales. Si no estás registrado, completa el alta con DNI o poder."
+   },
+   {
+    "titulo": "Busca el contacto de LINA",
+    "detalle": "Usa el número de WhatsApp de soporte Rappi o accede desde la web de aliados. LINA aparece como asistente disponible."
+   },
+   {
+    "titulo": "Envía tu primera solicitud",
+    "detalle": "Escribe o graba voz: 'Hola LINA, agrega el producto...' LINA ejecuta el cambio en la plataforma."
+   },
+   {
+    "titulo": "Revisa y confirma el ajuste",
+    "detalle": "LINA responde en segundos con el resultado. Verifica en tu app de aliados que el menú esté actualizado."
+   },
+   {
+    "titulo": "Pide recomendaciones de ventas",
+    "detalle": "Pregunta: 'LINA, ¿qué productos venden más en mi zona?' Recibe sugerencias de horarios o campañas."
+   },
+   {
+    "titulo": "Escala si es necesario",
+    "detalle": "Si LINA no resuelve (25% casos), pide hablar con humano desde el mismo chat."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "WhatsApp",
+    "para_que": "Enviar solicitudes en voz o texto a LINA",
+    "precio": "Gratis"
+   },
+   {
+    "nombre": "App Rappi Aliados",
+    "para_que": "Ver cambios en menú y pedidos",
+    "precio": "Gratis"
+   },
+   {
+    "nombre": "Web merchants.rappi.com",
+    "para_que": "Acceso alternativo a LINA y gestión",
+    "precio": "Gratis"
+   }
+  ],
+  "plantilla": "Hola LINA, soy de Bodega El Sol en Lima. Agrega el producto 'Cerveza Cusqueña 620ml' a 8 soles en mi menú de Rappi y crea una promo 2x1 por 24 horas.",
+  "errores": [
+   "No estar registrado como aliado: Regístrate primero en Rappi Aliados.",
+   "Pedir cambios sin confirmar: Siempre revisa el menú actualizado en la app.",
+   "Usar lenguaje vago: Sé específico con precios, productos y horarios."
+  ],
+  "fuentes": [
+   {
+    "nombre": "Serperuano",
+    "url": "https://serperuano.com/2026/12/rappi-lanza-lina-asistente-de-ia-gratuito-para-restaurantes-aliados-en-peru/"
+   },
+   {
+    "nombre": "El Ecosistema Startup",
+    "url": "https://ecosistemastartup.com/rappi-lanza-lina-ia-gratis-para-100-000-restaurantes/"
+   },
+   {
+    "nombre": "ENTER.CO",
+    "url": "https://www.enter.co/chips-bits/apps-software/lina-la-nueva-ia-de-rappi-que-permite-actualizar-menus-en-15-minutos-y-sin-costo/"
+   }
+  ],
+  "palabra": "LINA",
+  "slug": "lina",
+  "fecha": "2026-12-10",
+  "tema": "Rappi lanza LINA: el primer asistente de inteligencia artificial para optimizar negocios - G5noticias"
  }
 ]
