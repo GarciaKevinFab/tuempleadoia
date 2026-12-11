@@ -1348,5 +1348,87 @@
   "fecha": "2026-12-10",
   "tema": "Rappi lanza LINA: el primer asistente de inteligencia artificial para optimizar negocios - G5noticias",
   "video": "7_C7ATmb07U"
+ },
+ {
+  "titulo": "Guía gratis: IA en WhatsApp para tu negocio",
+  "resumen": "Aprende a configurar WhatsApp Business con Meta Business Agent para atender clientes 24/7 y ahorrar horas diarias.",
+  "para_quien": "Dueños de bodegas, tiendas, restaurantes o servicios en Perú que quieren automatizar respuestas sin programar.",
+  "tiempo": "30 minutos para empezar",
+  "costo": "Gratis (WhatsApp Business y Meta Business Agent; revisa precios actuales de anuncios si los usas)",
+  "pasos": [
+   {
+    "titulo": "Descarga WhatsApp Business",
+    "detalle": "Busca WhatsApp Business en tu tienda de apps. Instálalo en un teléfono o usa la versión web. Usa un número separado del personal."
+   },
+   {
+    "titulo": "Crea perfil de negocio",
+    "detalle": "Abre la app y verifica tu número. Agrega nombre, dirección, horario y foto de tu bodega o restaurante en Perú."
+   },
+   {
+    "titulo": "Organiza tus contactos",
+    "detalle": "Importa o agrega clientes manualmente. Etiqueta grupos como 'clientes frecuentes' para respuestas rápidas."
+   },
+   {
+    "titulo": "Crea catálogo de productos",
+    "detalle": "Agrega fotos, precios y descripciones de tus productos o menú. Incluye al menos 10 ítems comunes de tu tienda."
+   },
+   {
+    "titulo": "Configura Meta Business Agent",
+    "detalle": "Entra a Meta Business Suite desde tu cuenta de Facebook o Instagram. Activa el agente IA y sube info de tu negocio."
+   },
+   {
+    "titulo": "Entrena el agente IA",
+    "detalle": "Escribe respuestas típicas sobre precios, horarios y productos. Prueba con preguntas reales de clientes peruanos."
+   },
+   {
+    "titulo": "Prueba y revisa reportes",
+    "detalle": "Envía mensajes de prueba. Revisa el reporte diario matutino del agente para ver qué respondió solo."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "WhatsApp Business",
+    "para_que": "Mensajería y catálogo para ventas",
+    "precio": "Gratis"
+   },
+   {
+    "nombre": "Meta Business Agent",
+    "para_que": "IA que responde consultas 24/7",
+    "precio": "Gratis (incluido en WhatsApp Business)"
+   },
+   {
+    "nombre": "Meta Business Suite",
+    "para_que": "Configurar y entrenar el agente IA",
+    "precio": "Gratis"
+   }
+  ],
+  "plantilla": "Hola, soy el asistente de [Nombre de tu Bodega en Lima]. ¿Buscas algo específico? Tenemos [producto popular] a S/XX. Horario: 8am-8pm. ¿En qué te ayudo hoy?",
+  "errores": [
+   "No usar número separado: Mezclas chats personales y pierdes profesionalismo. Solución: Compra un chip solo para el negocio.",
+   "Catálogo sin fotos claras: Clientes no entienden los productos. Solución: Usa fotos reales y actualiza precios cada semana.",
+   "No revisar reportes del agente: Pierdes control de errores. Solución: Lee el resumen matutino y corrige respuestas en 5 minutos."
+  ],
+  "fuentes": [
+   {
+    "nombre": "El Economista",
+    "url": "https://www.eleconomista.com.mx/el-empresario/whatsapp-asem-lanzan-capacitaciones-apoyar-emprendedores-atencion-cliente-20261210-848218.html"
+   },
+   {
+    "nombre": "Techla Media",
+    "url": "https://techla.pro/2026/12/11/whatsapp-y-asem-lanzan-un-programa-gratuito-para-impulsar-las-ventas-de-las-pymes-con-inteligencia-artificial/"
+   },
+   {
+    "nombre": "Ecosistema Startup",
+    "url": "https://ecosistemastartup.com/whatsapp-y-asem-capacitacion-gratis-en-ia-para-pymes/"
+   },
+   {
+    "nombre": "ASEM",
+    "url": "https://asem.mx/events/logra_mas_whatsapp/"
+   }
+  ],
+  "palabra": "CAPACITACION",
+  "slug": "capacitacion",
+  "fecha": "2026-12-11",
+  "tema": "WhatsApp y Asem: capacitación gratis en IA para pymes - El Ecosistema Startup"
  }
 ]
