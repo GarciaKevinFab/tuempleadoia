@@ -1431,5 +1431,87 @@
   "fecha": "2026-12-11",
   "tema": "WhatsApp y Asem: capacitación gratis en IA para pymes - El Ecosistema Startup",
   "video": "rbJgUr6BgC8"
+ },
+ {
+  "titulo": "Guía IA WhatsApp: Nora, Meta y Tidio para pymes Perú",
+  "resumen": "Configura asistentes de IA en WhatsApp para atender clientes sin complicaciones.",
+  "para_quien": "Dueños de bodegas, tiendas o restaurantes en Perú que quieren ahorrar tiempo en atención.",
+  "tiempo": "30 minutos",
+  "costo": "Gratis (Meta) / 30 días gratis Nora (49 €/mes después) / Plan free Tidio",
+  "pasos": [
+   {
+    "titulo": "Elige la herramienta según tu caso",
+    "detalle": "Meta gratis para FAQs básicas. Nora para tareas en PC como informes de ventas. Tidio para más conversaciones automatizadas."
+   },
+   {
+    "titulo": "Descarga WhatsApp Business",
+    "detalle": "Instala la app oficial en tu celular. Crea o vincula tu cuenta de negocio con número peruano."
+   },
+   {
+    "titulo": "Activa Meta Business Agent",
+    "detalle": "En la app ve a Herramientas > Agente IA. Configura respuestas para horarios, precios y catálogo de tu bodega."
+   },
+   {
+    "titulo": "Prueba Nora en noratool.com",
+    "detalle": "Regístrate para 30 días gratis. Instala en PC Windows o Mac y vincula WhatsApp para que envíe audios o informes."
+   },
+   {
+    "titulo": "Configura Tidio con Lyro",
+    "detalle": "Crea cuenta gratis en Tidio. Conecta WhatsApp y activa Lyro para 50 conversaciones iniciales de reservas o FAQs."
+   },
+   {
+    "titulo": "Prueba con ejemplo real",
+    "detalle": "Envía mensaje de prueba: '¿Cuánto cuesta el arroz en tu bodega en Lima?' Ajusta respuestas según resultados."
+   },
+   {
+    "titulo": "Monitorea y ajusta respuestas",
+    "detalle": "Revisa chats diarios. Agrega productos al catálogo o prompts para que la IA recomiende ofertas de la semana."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "Nora de IA 360",
+    "para_que": "Atender WhatsApp, generar informes ventas y controlar PC",
+    "precio": "30 días gratis, luego 49 €/mes (revisa precio actual)"
+   },
+   {
+    "nombre": "Meta Business Agent",
+    "para_que": "Responder FAQs, recomendar productos del catálogo",
+    "precio": "Gratis con app WhatsApp Business"
+   },
+   {
+    "nombre": "Tidio con Lyro IA",
+    "para_que": "Automatizar conversaciones y reservas en WhatsApp",
+    "precio": "Plan free con 50 conversaciones/mes (revisa actual)"
+   }
+  ],
+  "plantilla": "Hola, soy la bodega El Ahorro en Lima. ¿Buscas arroz, azúcar o algo más? Tenemos ofertas hoy: arroz 5kg a S/ 18. ¿Cuánto necesitas? Pago por Yape o entrega a domicilio.",
+  "errores": [
+   "No vincular catálogo: agrega productos y precios exactos para evitar respuestas erróneas.",
+   "Ignorar límites gratis: revisa uso mensual para no quedarte sin respuestas en Tidio.",
+   "Dejar PC apagado con Nora: mantén el equipo encendido e internet para que funcione 24/7."
+  ],
+  "fuentes": [
+   {
+    "nombre": "Noratool oficial",
+    "url": "https://noratool.com/"
+   },
+   {
+    "nombre": "Meta Business Agent",
+    "url": "https://faq.whatsapp.com/1153795669452207"
+   },
+   {
+    "nombre": "Tidio pricing",
+    "url": "https://help.tidio.com/articles/pricing/"
+   },
+   {
+    "nombre": "Artículo ecosistema startup",
+    "url": "https://ecosistemastartup.com/ia-360-lanza-nora-asistente-de-ia-para-pymes-por-whatsapp/"
+   }
+  ],
+  "palabra": "ASISTENTE",
+  "slug": "asistente",
+  "fecha": "2026-12-12",
+  "tema": "IA 360 lanza Nora, asistente de IA para pymes por WhatsApp - El Ecosistema Startup"
  }
 ]
