@@ -1514,5 +1514,91 @@
   "fecha": "2026-12-12",
   "tema": "IA 360 lanza Nora, asistente de IA para pymes por WhatsApp - El Ecosistema Startup",
   "video": "5N_hMLruPIk"
+ },
+ {
+  "titulo": "Guía: IA en WhatsApp para vender 24/7 en tu PyME",
+  "resumen": "Configura Meta Business Agent, WASY IA o VentaTalk para que tu WhatsApp responda, recomiende productos y cierre ventas solo.",
+  "para_quien": "Dueños de bodegas, tiendas, restaurantes o servicios en Perú que quieren automatizar ventas por WhatsApp sin programar.",
+  "tiempo": "20-40 minutos",
+  "costo": "Gratis para empezar / desde ~US$0.04 por mensaje o planes desde US$30/mes (revisa precio actual)",
+  "pasos": [
+   {
+    "titulo": "Elige la herramienta según tu caso",
+    "detalle": "Meta Business Agent si usas WhatsApp Business app. WASY IA para empezar gratis con 50 chats. VentaTalk para catálogo y seguimiento automático."
+   },
+   {
+    "titulo": "Prepara tu catálogo y datos del negocio",
+    "detalle": "Lista productos, precios, horarios, ubicación y respuestas frecuentes. Usa fotos y descripciones claras para una bodega en Lima."
+   },
+   {
+    "titulo": "Activa Meta Business Agent en la app",
+    "detalle": "Abre WhatsApp Business, ve a Herramientas > Agente de IA. Acepta términos y vincula tu catálogo. Prueba con un chat real."
+   },
+   {
+    "titulo": "Configura WASY IA o VentaTalk",
+    "detalle": "Regístrate en wasy.ai o ventatalk.com. Conecta tu número de WhatsApp Business. Sube tu catálogo y define respuestas para pedidos."
+   },
+   {
+    "titulo": "Prueba con mensajes de clientes",
+    "detalle": "Envía preguntas de ejemplo como '¿Tienen arroz al por mayor?' o '¿Cuánto cuesta el pollo hoy?'. Ajusta si la IA no responde bien."
+   },
+   {
+    "titulo": "Revisa reportes y ajusta",
+    "detalle": "Mira chats atendidos y ventas cerradas. Actualiza precios o agrega info nueva cada semana para mejorar respuestas."
+   },
+   {
+    "titulo": "Integra pagos y seguimiento",
+    "detalle": "Conecta opciones de pago como Yape o Plin. Programa recordatorios automáticos de pedidos pendientes."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "Meta Business Agent",
+    "para_que": "Responde consultas, recomienda productos y agenda citas en WhatsApp Business",
+    "precio": "Gratis al inicio; ~US$0.04-0.05 por mensaje (2 USD por millón de tokens)"
+   },
+   {
+    "nombre": "WASY IA",
+    "para_que": "Atiende chats, cierra ventas y conecta pagos en WhatsApp",
+    "precio": "50 chats gratis; luego prepago sin mensualidad"
+   },
+   {
+    "nombre": "VentaTalk",
+    "para_que": "Gestiona catálogo, envía cotizaciones y hace seguimiento automático",
+    "precio": "Planes desde ~US$30/mes (revisa ventatalk.com)"
+   }
+  ],
+  "plantilla": "Hola, soy el asistente IA de Bodega El Sol en Lima. ¿Buscas arroz, pollo fresco o algo más? Tenemos precios especiales hoy: arroz 5kg a S/18. ¿Quieres que te arme un pedido o agende entrega?",
+  "errores": [
+   "No actualizar precios o stock: la IA repite info vieja. Revisa el catálogo cada semana.",
+   "Activar en todos los chats sin probar: responde primero manualmente y corrige errores antes de dejarla sola.",
+   "Ignorar que el cliente quiere humano: siempre ofrece transferir a persona real si pide algo complejo."
+  ],
+  "fuentes": [
+   {
+    "nombre": "Meta Business Agent FAQ",
+    "url": "https://faq.whatsapp.com/291930066973116"
+   },
+   {
+    "nombre": "Meta Business Agent setup",
+    "url": "https://faq.whatsapp.com/1153795669452207"
+   },
+   {
+    "nombre": "WASY IA",
+    "url": "https://wasy.ai/"
+   },
+   {
+    "nombre": "VentaTalk precios",
+    "url": "https://ventatalk.com/pricing"
+   },
+   {
+    "nombre": "Precios Meta Business Agent",
+    "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing"
+   }
+  ],
+  "palabra": "VENTAS",
+  "slug": "ventas",
+  "fecha": "2026-12-15",
+  "tema": "WhatsApp apuesta por la IA para impulsar las ventas de las PyMEs: así funciona Meta Business Agent - Emprendedor | El medio líder de Emprendimiento y Negocios"
  }
 ]
