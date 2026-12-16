@@ -1601,5 +1601,83 @@
   "fecha": "2026-12-15",
   "tema": "WhatsApp apuesta por la IA para impulsar las ventas de las PyMEs: así funciona Meta Business Agent - Emprendedor | El medio líder de Emprendimiento y Negocios",
   "video": "rbxvjFuu5UQ"
+ },
+ {
+  "titulo": "Guía n8n: Conecta tu agente IA a Teams y WhatsApp",
+  "resumen": "Configura un solo agente n8n que atiende clientes en WhatsApp y equipo en Teams para tu bodega.",
+  "para_quien": "Dueños de bodegas, tiendas o restaurantes en Perú sin experiencia en programación.",
+  "tiempo": "30-45 minutos",
+  "costo": "Gratis en n8n Cloud (plan starter) / desde US$ 20 al mes según uso; WhatsApp y Teams tienen costos de Meta/Microsoft",
+  "pasos": [
+   {
+    "titulo": "Crea cuenta en n8n y agente",
+    "detalle": "Regístrate gratis en n8n.io. Crea un nuevo agente y agrega herramientas como Google Sheets para stock y notificaciones."
+   },
+   {
+    "titulo": "Configura el agente con ejemplo bodega",
+    "detalle": "Dale al agente instrucciones: responde pedidos de la bodega, consulta stock y pide aprobación para descuentos. Publica el agente."
+   },
+   {
+    "titulo": "Conecta canal WhatsApp",
+    "detalle": "En el agente ve a Canales > WhatsApp. Crea app en Meta Business con número de empresa. Configura webhook con la URL de n8n."
+   },
+   {
+    "titulo": "Conecta canal Microsoft Teams",
+    "detalle": "En Canales > Microsoft Teams elige configuración guiada. Inicia sesión con cuenta Microsoft de trabajo y aprueba como admin."
+   },
+   {
+    "titulo": "Activa canal API si necesitas",
+    "detalle": "Agrega el canal API para conectar tu propia app o web de la bodega. Copia el endpoint que n8n genera."
+   },
+   {
+    "titulo": "Prueba y publica actualizaciones",
+    "detalle": "Envía mensajes de prueba desde WhatsApp y Teams. Publica cambios en el agente para que se apliquen en todos los canales."
+   },
+   {
+    "titulo": "Configura aprobaciones y alertas",
+    "detalle": "Define en el agente qué acciones necesitan aprobación del dueño. Recibe notificaciones en Teams."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "n8n Cloud o self-hosted",
+    "para_que": "Plataforma para crear y conectar el agente IA",
+    "precio": "Gratis plan inicial / desde US$ 20/mes"
+   },
+   {
+    "nombre": "Meta Business Suite",
+    "para_que": "Conectar número de WhatsApp Business",
+    "precio": "Gratis + costos de mensajes"
+   },
+   {
+    "nombre": "Microsoft 365 / Entra ID",
+    "para_que": "Conectar Teams y aprobar la app",
+    "precio": "Gratis cuenta trabajo o desde plan Microsoft 365"
+   }
+  ],
+  "plantilla": "Eres el asistente de la Bodega Don Juan en Lima. Responde amablemente pedidos de clientes por WhatsApp: verifica stock en la hoja de Google, confirma precios y avisa al equipo en Teams. Si el pedido supera S/ 200 pide aprobación del dueño antes de confirmar. Usa tono cercano y en español peruano.",
+  "errores": [
+   "No publicar el agente: los canales solo usan la versión publicada, publica siempre después de cambios.",
+   "Usar número personal en WhatsApp: usa solo número de empresa no registrado en app personal, sigue reglas de Meta.",
+   "Olvidar URL pública en self-hosted: configura N8N_WEBHOOK_URL con HTTPS público para que Meta y Microsoft envíen mensajes."
+  ],
+  "fuentes": [
+   {
+    "nombre": "n8n Blog oficial",
+    "url": "https://blog.n8n.io/agent-channels/"
+   },
+   {
+    "nombre": "Docs n8n WhatsApp channel",
+    "url": "https://docs.n8n.io/build/build-and-manage-agents/whatsapp/set-up-the-whatsapp-channel"
+   },
+   {
+    "nombre": "Docs n8n Teams channel",
+    "url": "https://docs.n8n.io/build/build-and-manage-agents/microsoft-teams/set-up-the-teams-channel"
+   }
+  ],
+  "palabra": "CONECTA",
+  "slug": "conecta",
+  "fecha": "2026-12-16",
+  "tema": "n8n conecta sus agentes de IA a Teams, WhatsApp y API - El Ecosistema Startup"
  }
 ]
