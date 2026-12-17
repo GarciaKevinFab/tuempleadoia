@@ -1680,5 +1680,79 @@
   "fecha": "2026-12-16",
   "tema": "n8n conecta sus agentes de IA a Teams, WhatsApp y API - El Ecosistema Startup",
   "video": "PvjWTR6qzXs"
+ },
+ {
+  "titulo": "Guía Gemini Agent Gratis para Bodegas en Perú",
+  "resumen": "Prepara tu cuenta Google y usa Gemini Agent cuando esté disponible en Perú para ahorrar tiempo en tareas diarias.",
+  "para_quien": "Dueños de bodegas, tiendas o restaurantes en Perú que usan Gmail y Calendar.",
+  "tiempo": "15 minutos",
+  "costo": "Gratis (disponible en EE.UU., Canadá, Australia y Corea del Sur; expansión a más países en 2027)",
+  "pasos": [
+   {
+    "titulo": "Descarga la app Gemini",
+    "detalle": "Busca 'Gemini' en Google Play o App Store. Instala la versión oficial de Google."
+   },
+   {
+    "titulo": "Inicia sesión con cuenta personal",
+    "detalle": "Usa tu cuenta Google personal (no de trabajo). Activa el historial de Gemini en ajustes."
+   },
+   {
+    "titulo": "Verifica la pestaña Agent",
+    "detalle": "Abre la app y busca 'Agent' en el menú lateral. Si no aparece, espera el rollout en Perú."
+   },
+   {
+    "titulo": "Conecta Gmail y Calendar",
+    "detalle": "Ve a ajustes > Personal Intelligence. Activa Gmail y Calendar para que el agente lea correos y agenda."
+   },
+   {
+    "titulo": "Prueba con un ejemplo real",
+    "detalle": "Pide al agente revisar correos de proveedores y agendar entregas en tu bodega de Lima."
+   },
+   {
+    "titulo": "Usa Gemini Live como alternativa",
+    "detalle": "Si el Agent tab no está, inicia Live en la app para tareas de voz mientras esperas la expansión."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "App Gemini",
+    "para_que": "Acceder al Agent tab y conversaciones continuas",
+    "precio": "Gratis"
+   },
+   {
+    "nombre": "Cuenta Google personal",
+    "para_que": "Integrar Gmail, Calendar y Drive",
+    "precio": "Gratis"
+   },
+   {
+    "nombre": "Gmail y Calendar",
+    "para_que": "Gestión de pedidos y citas del negocio",
+    "precio": "Gratis"
+   }
+  ],
+  "plantilla": "Revisa mis correos de proveedores de la bodega en Lima, agenda las entregas de esta semana en Calendar y avísame si hay conflictos. Recuerda mis horarios de apertura de 8am a 8pm.",
+  "errores": [
+   "No activar Personal Intelligence: Ve a ajustes y habilita las integraciones para que funcione.",
+   "Usar cuenta de trabajo: Crea una cuenta personal separada para tu negocio.",
+   "Esperar resultados sin verificar disponibilidad: Revisa el blog de Google para actualizaciones de rollout en Perú."
+  ],
+  "fuentes": [
+   {
+    "nombre": "Google Blog",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+   },
+   {
+    "nombre": "9to5Google",
+    "url": "https://9to5google.com/2026/12/16/gemini-agent-rollout/"
+   },
+   {
+    "nombre": "The Verge / ZDNet",
+    "url": "https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/"
+   }
+  ],
+  "palabra": "STARTUP",
+  "slug": "startup",
+  "fecha": "2026-12-17",
+  "tema": "Google lanza Gemini Agent, su agente gratis frente a Muse - El Ecosistema Startup"
  }
 ]
