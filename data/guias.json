@@ -1755,5 +1755,83 @@
   "fecha": "2026-12-17",
   "tema": "Google lanza Gemini Agent, su agente gratis frente a Muse - El Ecosistema Startup",
   "video": "SR_LFzHiM-g"
+ },
+ {
+  "titulo": "Guía Gratis: IA para tu Bodega en 20 Minutos",
+  "resumen": "Usa ChatGPT, Gemini y Canva gratis para responder clientes, analizar ventas y crear diseños en tu negocio peruano.",
+  "para_quien": "Dueños de bodegas, tiendas, restaurantes o servicios en Perú que buscan ahorrar tiempo con IA sin pagar.",
+  "tiempo": "20 minutos",
+  "costo": "Gratis (con límites mensuales; revisa actualizaciones)",
+  "pasos": [
+   {
+    "titulo": "Crea cuenta en ChatGPT gratis",
+    "detalle": "Ve a chatgpt.com y regístrate con email o Google. Usa la versión gratuita para chats ilimitados de texto básico."
+   },
+   {
+    "titulo": "Configura Gemini con cuenta Google",
+    "detalle": "Entra a gemini.google.com con tu cuenta Google. Prueba consultas sobre datos de ventas en hojas de cálculo."
+   },
+   {
+    "titulo": "Abre Canva y activa Magic Studio",
+    "detalle": "Regístrate gratis en canva.com. Usa los créditos de IA limitados para generar imágenes y textos de posts."
+   },
+   {
+    "titulo": "Responde mensajes de clientes con ChatGPT",
+    "detalle": "Copia consultas como '¿Tienes stock de arroz?' y pega en ChatGPT. Adapta la respuesta a tu bodega en Lima."
+   },
+   {
+    "titulo": "Analiza ventas con Gemini",
+    "detalle": "Sube un archivo CSV simple de ventas a Gemini. Pide predicciones de productos que venderán más la próxima semana."
+   },
+   {
+    "titulo": "Diseña volantes con Canva IA",
+    "detalle": "Elige plantilla de volante en Canva. Describe el producto en Magic Write para generar texto e imágenes en segundos."
+   },
+   {
+    "titulo": "Combina las tres herramientas",
+    "detalle": "Usa ChatGPT para texto, Gemini para datos y Canva para visuales. Prueba un flujo completo en 5 minutos."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "ChatGPT",
+    "para_que": "Responder consultas de clientes y crear textos",
+    "precio": "Gratis (chats ilimitados de texto; límites en uploads e imágenes)"
+   },
+   {
+    "nombre": "Gemini",
+    "para_que": "Analizar datos de ventas y sugerir acciones",
+    "precio": "Gratis con cuenta Google (límites estándar que se refrescan cada 5 horas)"
+   },
+   {
+    "nombre": "Canva Magic Studio",
+    "para_que": "Generar imágenes, posts y diseños",
+    "precio": "Gratis (créditos limitados de IA al mes, aprox. 50 usos)"
+   }
+  ],
+  "plantilla": "Eres el dueño de una bodega en Lima, Perú. Un cliente pregunta por stock de leche y arroz. Responde de forma amigable, menciona precios aproximados en soles y ofrece delivery. Texto: [pega la consulta del cliente aquí].",
+  "errores": [
+   "No verificar límites gratis antes de usar: revisa siempre la cuenta para evitar pausas.",
+   "Usar prompts muy generales: sé específico con datos de tu bodega peruana para mejores resultados.",
+   "Olvidar guardar plantillas: copia y guarda prompts útiles en un documento para reutilizarlos rápido."
+  ],
+  "fuentes": [
+   {
+    "nombre": "ChatGPT pricing official",
+    "url": "https://chatgpt.com"
+   },
+   {
+    "nombre": "Gemini support Google",
+    "url": "https://support.google.com/gemini"
+   },
+   {
+    "nombre": "Canva pricing and Magic Studio",
+    "url": "https://www.canva.com/pricing"
+   }
+  ],
+  "palabra": "INTELIGENCIA",
+  "slug": "inteligencia",
+  "fecha": "2026-12-18",
+  "tema": "La colombiana que convirtió sus últimos US$5.000 en una empresa de inteligencia artificial - Forbes Colombia"
  }
 ]
