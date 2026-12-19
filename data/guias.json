@@ -1834,5 +1834,82 @@
   "fecha": "2026-12-18",
   "tema": "La colombiana que convirtió sus últimos US$5.000 en una empresa de inteligencia artificial - Forbes Colombia",
   "video": "5L-cjiu-K3E"
+ },
+ {
+  "titulo": "Guía Wäbot Whaticket: IA para WhatsApp en tu negocio",
+  "resumen": "Configura un agente IA que responde consultas 24/7 en WhatsApp y transfiere chats a tu equipo.",
+  "para_quien": "Dueños de bodegas, tiendas, restaurantes o servicios en Perú que quieren automatizar WhatsApp sin programar.",
+  "tiempo": "15 minutos",
+  "costo": "Prueba gratis 14 días / desde US$49 al mes (Wäbot incluido, revisa precio actual)",
+  "pasos": [
+   {
+    "titulo": "Regístrate en Whaticket",
+    "detalle": "Entra a whaticket.com y crea tu cuenta gratis. Elige la prueba de 14 días sin tarjeta."
+   },
+   {
+    "titulo": "Conecta tu WhatsApp",
+    "detalle": "Escanea el código QR con tu WhatsApp Business. Confirma la conexión en la plataforma."
+   },
+   {
+    "titulo": "Crea tu Base de Conocimiento",
+    "detalle": "Agrega artículos con horarios, precios y FAQs de tu bodega. Incluye delivery y formas de pago."
+   },
+   {
+    "titulo": "Activa Wäbot IA",
+    "detalle": "Ve a la sección Wäbot y enciéndelo. Define tono amistoso y que transfiera si no sabe."
+   },
+   {
+    "titulo": "Configura transferencias humanas",
+    "detalle": "Establece palabras clave como 'hablar con persona' para pasar el chat con resumen."
+   },
+   {
+    "titulo": "Prueba con mensajes reales",
+    "detalle": "Envía consultas de prueba desde otro número. Revisa respuestas y ajusta la base de conocimiento."
+   },
+   {
+    "titulo": "Entrena con tus chats",
+    "detalle": "Convierte respuestas manuales en artículos de IA. Mejora con las preguntas que no supo."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "Whaticket",
+    "para_que": "Centraliza chats de WhatsApp y activa Wäbot IA",
+    "precio": "Desde US$49/mes (prueba 14 días gratis)"
+   },
+   {
+    "nombre": "WhatsApp Business",
+    "para_que": "Conectar el número oficial para el agente",
+    "precio": "Gratis"
+   }
+  ],
+  "plantilla": "Hola, soy Wäbot de la Bodega El Rincón en Lima. ¿Buscas horarios, precios de productos o delivery? Dime qué necesitas y te ayudo ahora mismo.",
+  "errores": [
+   "No cargar suficiente info en la Base de Conocimiento: agrega FAQs reales de tu negocio para evitar respuestas vagas.",
+   "Olvidar configurar la transferencia a humano: define palabras clave para que el chat pase al equipo cuando sea necesario.",
+   "No revisar el límite de respuestas: en plan básico son 2000/mes; si superas, pausa hasta el siguiente mes."
+  ],
+  "fuentes": [
+   {
+    "nombre": "Whaticket Wäbot",
+    "url": "https://whaticket.com/wabot-ia/"
+   },
+   {
+    "nombre": "El Comercio Perú",
+    "url": "https://elcomercio.pe/publirreportaje/whaticket-la-ia-que-ayuda-a-mas-de-4500-empresas-a-responder-sus-chats-de-whatsapp-las-24-horas-noticia/"
+   },
+   {
+    "nombre": "Gestión Perú",
+    "url": "https://gestion.pe/publirreportaje/agente-ia-para-whatsapp-conoce-wabot-la-inteligencia-artificial-que-ya-atiende-miles-de-conversaciones-noticia/"
+   },
+   {
+    "nombre": "Precios Whaticket",
+    "url": "https://whaticket.com/precios/"
+   }
+  ],
+  "palabra": "CONVERSACION",
+  "slug": "conversacion",
+  "fecha": "2026-12-19",
+  "tema": "Agente IA para WhatsApp: conoce Whaticket, la herramienta que ya atiende miles de conversaciones - Gestión"
  }
 ]
