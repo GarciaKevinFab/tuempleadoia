@@ -1912,5 +1912,87 @@
   "fecha": "2026-12-19",
   "tema": "Agente IA para WhatsApp: conoce Whaticket, la herramienta que ya atiende miles de conversaciones - Gestión",
   "video": "VtG6YnSnSSE"
+ },
+ {
+  "titulo": "Guía Claro IA: Accede a 8 modelos en una plataforma",
+  "resumen": "Aprende a contratar y usar Claro IA para automatizar tareas en tu negocio con modelos como ChatGPT, Gemini y Claude.",
+  "para_quien": "Dueños de bodegas, tiendas, restaurantes o servicios en Latinoamérica que buscan ahorrar tiempo en tareas repetitivas.",
+  "tiempo": "15 minutos",
+  "costo": "desde $59.500 COP/mes IVA incl. con línea móvil (revisa precio actual)",
+  "pasos": [
+   {
+    "titulo": "Contacta a Claro Empresas",
+    "detalle": "Llama o visita el sitio de Claro Empresas en Colombia si eres cliente corporativo. Solicita la suscripción Claro IA para tu empresa."
+   },
+   {
+    "titulo": "Elige la modalidad de pago",
+    "detalle": "Selecciona $59.500 COP con línea móvil o $63.466 COP standalone. Confirma IVA incluido y factura mensual por usuario."
+   },
+   {
+    "titulo": "Accede a la plataforma",
+    "detalle": "Ingresa desde computadora, tablet o celular con internet. Usa tus credenciales de Claro para entrar a la interfaz unificada."
+   },
+   {
+    "titulo": "Explora los 8 modelos",
+    "detalle": "Prueba ChatGPT, Gemini, Claude, Grok, DeepSeek, Qwen, GLM y Bolt. Usa módulos de aprendizaje integrados para prompts mejores."
+   },
+   {
+    "titulo": "Carga documentos de tu bodega",
+    "detalle": "Sube listas de inventario o facturas. Pide análisis de stock o generación de reportes simples en minutos."
+   },
+   {
+    "titulo": "Genera contenido para clientes",
+    "detalle": "Crea mensajes o cotizaciones con el modelo que prefieras. Ajusta límites de uso según condiciones del servicio."
+   },
+   {
+    "titulo": "Revisa panel de uso",
+    "detalle": "Monitorea el consumo de tu equipo desde los paneles de seguimiento. Optimiza para ahorrar horas semanales."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "Claro IA",
+    "para_que": "Acceso unificado a 8 modelos de IA para análisis, contenido y documentos",
+    "precio": "desde $59.500 COP/mes IVA incl."
+   },
+   {
+    "nombre": "ChatGPT / Gemini / Claude",
+    "para_que": "Redacción de cotizaciones y respuestas a clientes",
+    "precio": "Incluido en suscripción Claro IA"
+   },
+   {
+    "nombre": "Módulos de aprendizaje",
+    "para_que": "Mejorar prompts sin experiencia previa",
+    "precio": "Incluido"
+   }
+  ],
+  "plantilla": "Eres el asistente de una bodega en Lima, Perú. Analiza este inventario de productos: [pegar lista]. Genera una cotización simple para un cliente que pide 10 unidades de arroz y 5 de aceite. Incluye precio total y fecha de entrega estimada. Usa tono amigable y profesional.",
+  "errores": [
+   "No verificar límites de uso de imágenes o documentos: revisa las condiciones del servicio antes de generar mucho contenido.",
+   "Usar solo un modelo sin probar: alterna entre ChatGPT, Claude y Gemini para elegir el mejor resultado según la tarea.",
+   "Olvidar el panel de seguimiento: revisa el uso semanal para evitar excesos y optimizar el ahorro de tiempo."
+  ],
+  "fuentes": [
+   {
+    "nombre": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/claro-empresas-lanza-plataforma-con-modelos-de-ia-para-negocios-estas-son-las-funcionalidades-que-ofrece/"
+   },
+   {
+    "nombre": "Tecnogus",
+    "url": "https://www.tecnogus.com.co/claro-ia-precio-colombia-empresas/"
+   },
+   {
+    "nombre": "ImpactoTIC",
+    "url": "https://impactotic.co/empresas/claro-ia-modelos-inteligencia-artificial-empresas/"
+   },
+   {
+    "nombre": "Portafolio",
+    "url": "https://www.portafolio.co/tecnologia/claro-colombia-lanza-plataforma-que-reune-ocho-modelos-de-inteligencia-artificial-para-empresas-508295"
+   }
+  ],
+  "palabra": "FUNCIONALIDA",
+  "slug": "funcionalida",
+  "fecha": "2026-12-20",
+  "tema": "Claro empresas lanza plataforma con modelos de IA para negocios; estas son las funcionalidades que ofrece - Valora Analitik"
  }
 ]
