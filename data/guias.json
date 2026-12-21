@@ -1995,5 +1995,79 @@
   "fecha": "2026-12-20",
   "tema": "Claro empresas lanza plataforma con modelos de IA para negocios; estas son las funcionalidades que ofrece - Valora Analitik",
   "video": "LXxau8kuqoE"
+ },
+ {
+  "titulo": "Guía: Instinct para recomendar productos Amazon",
+  "resumen": "Aprende a usar Instinct gratis para obtener links directos de Amazon sin cuenta ni setup.",
+  "para_quien": "Dueños de bodegas, tiendas o restaurantes en Perú que buscan recomendaciones rápidas de productos.",
+  "tiempo": "15 minutos",
+  "costo": "Gratis (fase actual, disponible en EE.UU.)",
+  "pasos": [
+   {
+    "titulo": "Descarga o abre Instinct",
+    "detalle": "Usa iMessage, RCS o la app de Instinct en EE.UU. No requiere instalación extra ni cuenta Amazon."
+   },
+   {
+    "titulo": "Dile tus preferencias",
+    "detalle": "Menciona que vendes en una bodega en Lima y prefieres productos baratos. Instinct recuerda esto."
+   },
+   {
+    "titulo": "Pregunta por productos",
+    "detalle": "Di: 'Snacks baratos para bodega'. Recibe recomendaciones con links a Amazon."
+   },
+   {
+    "titulo": "Revisa y ajusta",
+    "detalle": "Pide cambios como 'más baratos' o 'sin gluten'. Obtén opciones personalizadas."
+   },
+   {
+    "titulo": "Abre el link en Amazon",
+    "detalle": "Toca el enlace para ver detalles y completar compra en Amazon app o web."
+   },
+   {
+    "titulo": "Repite para reposición",
+    "detalle": "Usa la misma conversación para stock semanal. No hay setup adicional."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "Instinct",
+    "para_que": "Recomendaciones personalizadas de Amazon",
+    "precio": "Gratis"
+   },
+   {
+    "nombre": "Alexa for Shopping",
+    "para_que": "Catálogo y detalles de productos",
+    "precio": "Gratis con cuenta Amazon"
+   },
+   {
+    "nombre": "Shopping MCP",
+    "para_que": "Conexión agente a agente",
+    "precio": "Gratis"
+   }
+  ],
+  "plantilla": "En mi bodega en Lima vendo snacks y bebidas. Recomiéndame opciones baratas de Amazon para reponer stock esta semana, presupuesto bajo 200 soles, con links directos.",
+  "errores": [
+   "No especificar ubicación o presupuesto: siempre menciona 'bodega en Perú' y monto para mejores resultados.",
+   "Esperar compra automática: Instinct solo recomienda, completa el checkout en Amazon.",
+   "Usar fuera de EE.UU.: la integración funciona solo en iMessage/RCS/app para usuarios en Estados Unidos."
+  ],
+  "fuentes": [
+   {
+    "nombre": "The Verge",
+    "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+   },
+   {
+    "nombre": "Amazon",
+    "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping"
+   },
+   {
+    "nombre": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
+   }
+  ],
+  "palabra": "INSTINCT",
+  "slug": "instinct",
+  "fecha": "2026-12-21",
+  "tema": "Instinct: el primer agente de IA aprobado por Amazon - El Ecosistema Startup"
  }
 ]
