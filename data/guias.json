@@ -2070,5 +2070,61 @@
   "fecha": "2026-12-21",
   "tema": "Instinct: el primer agente de IA aprobado por Amazon - El Ecosistema Startup",
   "video": "RieyFQl3T4Y"
+ },
+ {
+  "titulo": "Mensaje de ausencia WhatsApp Business: 6 pasos",
+  "resumen": "Configura respuestas automáticas cuando tu negocio está cerrado.",
+  "para_quien": "Dueños de bodegas, tiendas o restaurantes en Perú que quieren atender sin interrupciones.",
+  "tiempo": "5 minutos",
+  "costo": "Gratis",
+  "pasos": [
+   {
+    "titulo": "Abre WhatsApp Business",
+    "detalle": "Entra a la app WhatsApp Business en tu celular. Toca la pestaña Herramientas en la parte inferior."
+   },
+   {
+    "titulo": "Accede a Mensaje de ausencia",
+    "detalle": "Toca Mensaje de ausencia. Activa la opción Enviar mensaje de ausencia con el interruptor."
+   },
+   {
+    "titulo": "Escribe el mensaje",
+    "detalle": "Toca el texto del mensaje. Escribe uno claro con tu horario. Toca OK o Guardar."
+   },
+   {
+    "titulo": "Configura tu horario comercial",
+    "detalle": "Ve a Perfil de empresa en Herramientas. Define los días y horas de atención, por ejemplo 9 a 18."
+   },
+   {
+    "titulo": "Programa el envío",
+    "detalle": "Vuelve a Mensaje de ausencia. Toca Programar. Elige Fuera del horario comercial."
+   },
+   {
+    "titulo": "Elige destinatarios",
+    "detalle": "Toca Destinatarios. Selecciona Todos o Los que no están en la agenda. Toca Guardar."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "WhatsApp Business",
+    "para_que": "Configurar mensajes automáticos de ausencia",
+    "precio": "Gratis"
+   }
+  ],
+  "plantilla": "Gracias por escribir a Bodega El Sol. Atendemos de lunes a sábado de 9:00 a 18:00. Te respondemos a la brevedad.",
+  "errores": [
+   "No definir horario comercial: ve primero a Perfil de empresa y configúralo para usar la opción fuera de horario.",
+   "Olvidar conexión a internet: el celular debe tener datos o Wi-Fi activos para enviar el mensaje.",
+   "Enviar a todos sin filtro: elige 'Los que no están en la agenda' para no molestar a clientes frecuentes."
+  ],
+  "fuentes": [
+   {
+    "nombre": "WhatsApp Help Center",
+    "url": "https://faq.whatsapp.com/2565868990219715"
+   }
+  ],
+  "palabra": "AUTOMATICO",
+  "slug": "automatico",
+  "fecha": "2026-12-22",
+  "tema": "cómo poner un mensaje automático en WhatsApp Business"
  }
 ]
