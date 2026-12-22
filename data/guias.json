@@ -2197,5 +2197,77 @@
   "fecha": "2026-12-22",
   "tema": "WhatsApp Business catálogo de productos",
   "video": "UUtRl2TksjM"
+ },
+ {
+  "titulo": "Respuestas rápidas en WhatsApp Business para tu bodega",
+  "resumen": "Aprende a guardar tus respuestas de siempre y a enviarlas en segundos escribiendo una barra y una palabra.",
+  "para_quien": "Para dueños de bodegas, tiendas, restaurantes y negocios de servicios que responden las mismas preguntas todos los días en WhatsApp Business.",
+  "tiempo": "10 minutos",
+  "costo": "Gratis (la app WhatsApp Business no cobra por esta función)",
+  "pasos": [
+   {
+    "titulo": "Instala y abre WhatsApp Business",
+    "detalle": "Necesitas la app WhatsApp Business, que es distinta de WhatsApp normal. Ábrela con el número de tu negocio. Las respuestas rápidas se crean y editan desde la app del celular, no desde WhatsApp Web."
+   },
+   {
+    "titulo": "Entra a Herramientas y Respuestas rápidas",
+    "detalle": "En la app, ve a la pestaña Herramientas y toca Respuestas rápidas. Según tu versión y tu celular, el menú puede llamarse «Herramientas para el negocio» o estar dentro del menú de tres puntos. Si no lo ves de inmediato, revísalo ahí."
+   },
+   {
+    "titulo": "Toca el ícono de añadir",
+    "detalle": "Toca el signo más (+) para crear una respuesta nueva. Se abrirá una pantalla con dos campos: Mensaje y Acceso directo."
+   },
+   {
+    "titulo": "Escribe el mensaje con tus datos",
+    "detalle": "En Mensaje, escribe la respuesta completa que das siempre. Ejemplo: «Hola, gracias por escribir a Bodega Don Lucho. El arroz costal de 50 kg está a S/ 165. Precio sujeto a cambio. Atendemos de lunes a sábado de 7 a. m. a 9 p. m.». Pon tu precio real y revísalo cada vez que cambie."
+   },
+   {
+    "titulo": "Elige un acceso directo corto",
+    "detalle": "En Acceso directo, escribe una palabra fácil de recordar, como arroz. No uses espacios. Usa una palabra por cada pregunta: arroz, horario, delivery, yape."
+   },
+   {
+    "titulo": "Toca Guardar y repite",
+    "detalle": "Toca Guardar para terminar. Crea una respuesta por cada pregunta que repites al día: precios, horario, ubicación, formas de pago y delivery."
+   },
+   {
+    "titulo": "Úsala dentro de un chat",
+    "detalle": "Abre el chat de un cliente y escribe «/» y luego tu acceso directo, por ejemplo /arroz. Toca la respuesta que aparece y se pone en el cuadro de mensaje. Léela y envíala."
+   },
+   {
+    "titulo": "Revisa y actualiza cada semana",
+    "detalle": "Los precios cambian, así que abre Respuestas rápidas una vez por semana. Toca la respuesta para editarla y corrige precio, horario o promociones. Así no mandas datos viejos a tus clientes."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "WhatsApp Business (app)",
+    "para_que": "Crear y usar respuestas rápidas con acceso directo en el chat",
+    "precio": "Gratis. Revisa el precio actual en la app, porque Meta ofrece también planes de pago aparte."
+   }
+  ],
+  "plantilla": "Hola, gracias por escribir a [NOMBRE DE TU NEGOCIO]. 😊\nEl [PRODUCTO, ej. arroz costal de 50 kg] está a S/ [PRECIO]. El precio puede cambiar, por eso te confirmo el vigente hoy.\nHorario: [DÍAS Y HORAS].\nPagos: efectivo, Yape o Plin.\n¿Te lo enviamos o pasas a recogerlo?\n\nAcceso directo sugerido: arroz",
+  "errores": [
+   "Dejar precios viejos: los precios cambian y el cliente reclama. Revisa y edita tus respuestas una vez por semana y escribe «precio sujeto a cambio».",
+   "Usar accesos directos largos o difíciles de recordar: te hacen perder el tiempo que querías ahorrar. Usa una palabra corta, sin espacios, como arroz u horario.",
+   "Enviar la respuesta sin leer el chat: a veces el cliente pregunta otra cosa. Lee su mensaje, toca la respuesta que aparece y cámbiala si hace falta antes de enviar."
+  ],
+  "fuentes": [
+   {
+    "nombre": "Ayuda oficial de WhatsApp: Cómo usar las respuestas rápidas",
+    "url": "https://faq.whatsapp.com/cxt/?lg=es&cmsid=1791149784551042"
+   },
+   {
+    "nombre": "Respuestas rápidas en WhatsApp Business: cómo ponerlas y 10 ejemplos (Leadsales)",
+    "url": "https://leadsales.io/blog/respuestas-rapidas-whatsapp-business/"
+   },
+   {
+    "nombre": "WhatsApp Business: respuestas rápidas (respond.io)",
+    "url": "https://respond.io/es/blog/whatsapp-quick-reply"
+   }
+  ],
+  "palabra": "RESPUESTAS",
+  "slug": "respuestas",
+  "fecha": "2026-12-22",
+  "tema": "cómo crear respuestas rápidas en WhatsApp Business"
  }
 ]
