@@ -2127,5 +2127,74 @@
   "fecha": "2026-12-22",
   "tema": "cómo poner un mensaje automático en WhatsApp Business",
   "video": "m30vXswd07k"
+ },
+ {
+  "titulo": "Guía WhatsApp Business: Crea tu Catálogo de Productos",
+  "resumen": "Crea y publica tu catálogo de productos en WhatsApp Business en minutos para que los clientes vean todo sin escribir.",
+  "para_quien": "Dueños de bodegas, tiendas o restaurantes pequeños en Perú que usan WhatsApp Business.",
+  "tiempo": "15-30 minutos",
+  "costo": "Gratis",
+  "pasos": [
+   {
+    "titulo": "Actualiza WhatsApp Business",
+    "detalle": "Abre la Play Store o App Store y actualiza WhatsApp Business a la versión más reciente. Asegúrate de tener la app de WhatsApp Business instalada, no la versión normal."
+   },
+   {
+    "titulo": "Configura tu perfil de negocio",
+    "detalle": "En WhatsApp Business, ve a Ajustes > Perfil de negocio. Completa nombre, categoría (ej. Bodega o Tienda), descripción y foto. Esto da credibilidad a tu catálogo."
+   },
+   {
+    "titulo": "Entra a la sección Catálogo",
+    "detalle": "Abre WhatsApp Business y toca la pestaña Herramientas en la parte inferior. Luego toca Catálogo. Si es la primera vez, verás la opción para crear uno."
+   },
+   {
+    "titulo": "Añade un artículo nuevo con fotos",
+    "detalle": "Toca Añadir un artículo nuevo. Luego toca Añadir fotos y videos y selecciona de la galería. Usa fotos claras de productos de tu bodega, como una foto del arroz o aceite."
+   },
+   {
+    "titulo": "Escribe nombre y país de origen",
+    "detalle": "Ingresa el nombre del producto, por ejemplo 'Arroz Costeño 1 kg'. Toca País de origen, elige Perú y guarda. Este dato es obligatorio."
+   },
+   {
+    "titulo": "Añade precio y detalles opcionales",
+    "detalle": "Escribe el precio en soles, por ejemplo S/ 4.50. Agrega descripción como 'Arroz de primera calidad' si quieres. Estos datos ayudan a los clientes."
+   },
+   {
+    "titulo": "Guarda y espera aprobación",
+    "detalle": "Toca Guardar. WhatsApp revisa el artículo en horas. Una vez aprobado, aparece en tu catálogo visible para clientes."
+   },
+   {
+    "titulo": "Comparte tu catálogo con clientes",
+    "detalle": "Ve a tu perfil de negocio y toca Ver todo junto a Productos. Comparte el enlace o un producto individual por chat o estado."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "WhatsApp Business",
+    "para_que": "Crear y mostrar el catálogo gratis",
+    "precio": "Gratis"
+   },
+   {
+    "nombre": "Galería del celular",
+    "para_que": "Subir fotos de productos",
+    "precio": "Gratis"
+   }
+  ],
+  "plantilla": "¡Hola! Mira nuestro catálogo de productos frescos y de primera necesidad en la Bodega El Sol: https://wa.me/c/51XXXXXXXXXX. Arroz, aceite, lácteos y más a precios especiales. ¿Qué necesitas hoy?",
+  "errores": [
+   "Olvidar seleccionar País de origen: siempre elige Perú antes de guardar, es obligatorio y bloquea el artículo.",
+   "Usar fotos borrosas o sin producto claro: sube imágenes nítidas con buena luz para que pasen la revisión de WhatsApp.",
+   "No esperar la aprobación: los artículos no aparecen hasta que WhatsApp los aprueba; revisa el estado en Catálogo."
+  ],
+  "fuentes": [
+   {
+    "nombre": "WhatsApp Help Center - Cómo crear y mantener un catálogo",
+    "url": "https://faq.whatsapp.com/cxt/?lg=es&cmsid=833697274483076&entrypointid=manually_update_whatsapp&platform=android"
+   }
+  ],
+  "palabra": "CATALOGO",
+  "slug": "catalogo",
+  "fecha": "2026-12-22",
+  "tema": "WhatsApp Business catálogo de productos"
  }
 ]
