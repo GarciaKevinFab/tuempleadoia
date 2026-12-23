@@ -2420,5 +2420,86 @@
   "slug": "transcribir",
   "fecha": "2026-12-23",
   "tema": "Cómo transcribir audios de WhatsApp a texto"
+ },
+ {
+  "titulo": "Cómo ordenar tus clientes con listas en WhatsApp Business",
+  "resumen": "Aprende a crear listas (antes llamadas etiquetas) en WhatsApp Business y a guardar cada chat en su lista para encontrar a tus clientes en segundos.",
+  "para_quien": "Dueños de bodegas, tiendas, restaurantes y negocios de servicios en Perú que atienden pedidos por WhatsApp Business y se pierden entre tantos chats.",
+  "tiempo": "10 minutos",
+  "costo": "Gratis (la app WhatsApp Business no cobra por usar las listas)",
+  "pasos": [
+   {
+    "titulo": "Actualiza WhatsApp Business",
+    "detalle": "Entra a Play Store o App Store y actualiza WhatsApp Business. WhatsApp está activando las listas poco a poco, así que en algunos teléfonos todavía puede aparecer la opción antigua llamada «Etiquetas»."
+   },
+   {
+    "titulo": "Entra a Herramientas y toca Listas",
+    "detalle": "Abre WhatsApp Business y ve a Herramientas. Ahí toca Listas. Si no la ves, busca «Etiquetas»: es la misma idea con el nombre anterior."
+   },
+   {
+    "titulo": "Toca Nueva lista",
+    "detalle": "Dentro de Listas, toca Nueva lista. Se abre una pantalla para escribir el nombre y elegir un color. Puedes tener hasta 20 listas, así que no necesitas crear muchas."
+   },
+   {
+    "titulo": "Ponle un nombre claro y guarda",
+    "detalle": "Escribe un nombre que entiendas de un vistazo. Ejemplo para una bodega: «Pedidos pendientes». Luego confirma con la marca de verificación o el botón Guardar, según tu versión de la app."
+   },
+   {
+    "titulo": "Mantén presionado un chat",
+    "detalle": "Vuelve a la pestaña de chats y mantén presionado el chat de un cliente. En el menú de arriba toca el ícono de listas. Si tu app muestra la opción «Etiquetar», es la versión anterior y funciona igual."
+   },
+   {
+    "titulo": "Marca la lista y confirma",
+    "detalle": "Selecciona la lista donde quieres guardar a ese cliente. También puedes crear una lista nueva desde ahí. Confirma y listo: ese chat ya está ordenado."
+   },
+   {
+    "titulo": "Busca a tus clientes por lista",
+    "detalle": "Cuando necesites ver solo un grupo, usa tu lista desde la barra de filtros de la pestaña de chats. Si no la ves, revisa Herramientas > Listas. Así ves todos los «Pedidos pendientes» sin buscar uno por uno."
+   },
+   {
+    "titulo": "Mantén tus listas al día",
+    "detalle": "Cada día, al cerrar un pedido, mueve el chat a otra lista, por ejemplo «Entregado». Desde Herramientas > Listas puedes cambiar nombres o colores, reordenarlas arrastrando o eliminarlas con la papelera."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "WhatsApp Business (Android o iPhone)",
+    "para_que": "Crear listas y guardar cada chat de cliente en la lista que le corresponde.",
+    "precio": "Gratis"
+   },
+   {
+    "nombre": "Centro de ayuda de WhatsApp Business",
+    "para_que": "Revisar los pasos oficiales si tu versión de la app muestra botones distintos.",
+    "precio": "Gratis"
+   }
+  ],
+  "plantilla": "Ideas de listas listas para copiar (máximo 20):\n\n1. Pedidos pendientes\n2. Pago por confirmar\n3. Entregado\n4. Clientes frecuentes\n5. Pregunta precio\n\nEjemplo en una bodega de Lima: cuando doña Rosa te escribe «Marcos, ¿me separas 2 cajas de leche y 1 de huevos para hoy?», mantén presionado su chat, toca el ícono de listas y marca «Pedidos pendientes». Cuando le entregues y te pague, quítala de esa lista y márcala en «Entregado».\n\nMensaje para responder y avisar al cliente:\n«Hola, gracias por escribir a [nombre del negocio]. Ya anotamos tu pedido y lo estamos preparando. Te avisamos por aquí apenas esté listo.»",
+  "errores": [
+   "Crear demasiadas listas: el límite es 20 y con muchas te vuelves a confundir. Empieza con 4 o 5, por ejemplo «Pedidos pendientes», «Pago por confirmar» y «Entregado».",
+   "Buscar el botón exacto y rendirse: la app se está actualizando por etapas y el texto puede cambiar entre «Listas» y «Etiquetas». Actualiza la app y revisa la ayuda oficial de tu celular (Android o iPhone).",
+   "Olvidar mover el chat cuando cambia su estado: si un pedido ya se entregó pero sigue en «Pedidos pendientes», la lista pierde sentido. Revisa tus listas al cerrar el día."
+  ],
+  "fuentes": [
+   {
+    "nombre": "Ayuda de WhatsApp: Cómo usar las listas (Android)",
+    "url": "https://faq.whatsapp.com/2861038884085362/?cms_platform=android&locale=es_LA"
+   },
+   {
+    "nombre": "Ayuda de WhatsApp: Cómo usar las etiquetas (iPhone)",
+    "url": "https://faq.whatsapp.com/3398508707096369/?locale=es_LA&cms_platform=iphone"
+   },
+   {
+    "nombre": "Ayuda de WhatsApp: Cómo usar las etiquetas (Android)",
+    "url": "https://faq.whatsapp.com/es/android/26000102/"
+   },
+   {
+    "nombre": "Blog de WhatsApp: listas personalizadas",
+    "url": "https://blog.whatsapp.com/focus-on-what-matters-with-custom-lists?lang=es_LA"
+   }
+  ],
+  "palabra": "ETIQUETAS",
+  "slug": "etiquetas",
+  "fecha": "2026-12-23",
+  "tema": "Cómo poner etiquetas en WhatsApp Business"
  }
 ]
