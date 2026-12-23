@@ -2270,5 +2270,82 @@
   "fecha": "2026-12-22",
   "tema": "cómo crear respuestas rápidas en WhatsApp Business",
   "video": "SmDBqlAOtds"
+ },
+ {
+  "titulo": "Cómo programar mensajes en WhatsApp para tus clientes",
+  "resumen": "Deja escrito el aviso a tu cliente y WhatsApp lo envía solo, en la fecha y hora que elijas.",
+  "para_quien": "Dueños de bodegas, tiendas, restaurantes y negocios de servicios que avisan a sus clientes por WhatsApp.",
+  "tiempo": "5 minutos",
+  "costo": "Gratis (viene dentro de WhatsApp)",
+  "pasos": [
+   {
+    "titulo": "Actualiza WhatsApp en tu celular",
+    "detalle": "Entra a Play Store (Android) o App Store (iPhone) y busca WhatsApp. Si ves el botón Actualizar, tócalo. La función se está activando poco a poco, así que puede que aún no te aparezca."
+   },
+   {
+    "titulo": "Revisa que uses WhatsApp normal",
+    "detalle": "La ayuda oficial de WhatsApp indica que esta función aún no está disponible en WhatsApp Business. Si usas Business, puede que no la veas. Prueba con un chat de WhatsApp normal y revisa el estado de la función en la ayuda oficial."
+   },
+   {
+    "titulo": "Abre el chat de tu cliente",
+    "detalle": "Entra a la conversación con el cliente al que quieres avisar. También puede ser un chat con un familiar o un amigo, para practicar primero."
+   },
+   {
+    "titulo": "Escribe tu mensaje",
+    "detalle": "Escríbelo como siempre, pero no lo envíes todavía. Ejemplo para restaurante: «Hoy menú a 9 soles». Hazlo corto y claro."
+   },
+   {
+    "titulo": "Mantén presionado el botón de enviar",
+    "detalle": "En vez de tocarlo, déjalo presionado unos segundos. Debe salir una opción para programar el mensaje. Si no sale, tu cuenta aún no tiene la función."
+   },
+   {
+    "titulo": "Elige la fecha y la hora",
+    "detalle": "Puedes programar desde 10 minutos hasta 14 días después de ahora. Elige, por ejemplo, mañana a las 8:00 a. m., antes de que abras el local."
+   },
+   {
+    "titulo": "Confirma y toca enviar",
+    "detalle": "Revisa la fecha y la hora, y confirma. El mensaje queda guardado y sale solo a la hora elegida, sin que tengas que hacer nada más."
+   },
+   {
+    "titulo": "Revisa tus mensajes programados",
+    "detalle": "Toca tu foto de perfil y entra a Mensajes programados. Ahí ves lo que está pendiente. Si no lo encuentras, busca también en la información del chat. Los nombres pueden variar un poco según tu versión de la app."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "WhatsApp (función Mensajes programados)",
+    "para_que": "Dejar listo un mensaje para que salga solo, de 10 minutos a 14 días después.",
+    "precio": "Gratis. La disponibilidad puede variar según tu celular y tu cuenta."
+   },
+   {
+    "nombre": "Ayuda oficial de WhatsApp",
+    "para_que": "Confirmar los pasos y si la función ya está en tu versión.",
+    "precio": "Gratis"
+   }
+  ],
+  "plantilla": "Hola, [Nombre]. Te escribe [Tu negocio]. Hoy tenemos menú a S/ 9: sopa, segundo y refresco. Atendemos de 12:00 p. m. a 4:00 p. m. Escríbenos aquí para reservar tu mesa. ¡Te esperamos!\n\nOtros ejemplos:\n• Bodega: «Buenos días, [Nombre]. Hoy llegó pollo fresco y pan caliente. Pasa o pide por aquí.»\n• Servicios: «Hola, [Nombre]. Te recordamos tu cita mañana a las 4:00 p. m. Si no puedes venir, avísanos por favor.»",
+  "errores": [
+   "Esperar que la función ya esté en todos los celulares: el despliegue es gradual. Actualiza la app y, si no aparece, prueba más adelante.",
+   "Esperar la función en WhatsApp Business: la ayuda oficial indica que aún no está disponible ahí. Revisa la ayuda oficial por si cambia.",
+   "Programar sin revisar fecha y hora: antes de confirmar, mira que el día y la hora sean los correctos. Luego revisa Mensajes programados para ver que quedó guardado."
+  ],
+  "fuentes": [
+   {
+    "nombre": "Ayuda oficial de WhatsApp: Cómo programar un mensaje",
+    "url": "https://faq.whatsapp.com/26520821867570209"
+   },
+   {
+    "nombre": "Digital Trends: WhatsApp anuncia los mensajes programados",
+    "url": "https://digitaltrends.com/social-media/whatsapps-most-requested-feature-is-finally-official-and-it-changes-how-you-send-texts"
+   },
+   {
+    "nombre": "The Next Web: despliegue de mensajes programados",
+    "url": "https://thenextweb.com/news/whatsapp-scheduled-messages-rollout"
+   }
+  ],
+  "palabra": "PROGRAMAR",
+  "slug": "programar",
+  "fecha": "2026-12-23",
+  "tema": "Cómo programar mensajes en WhatsApp"
  }
 ]
