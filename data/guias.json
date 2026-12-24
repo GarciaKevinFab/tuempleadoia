@@ -2663,5 +2663,86 @@
   "slug": "musica",
   "fecha": "2026-12-24",
   "tema": "Cómo poner música en WhatsApp Business"
+ },
+ {
+  "titulo": "Cómo hacer el flyer de tu negocio gratis con Canva IA",
+  "resumen": "Guía paso a paso para crear, editar y descargar un flyer con Canva IA desde tu celular, sin pagar.",
+  "para_quien": "Dueños de bodegas, tiendas, restaurantes y negocios de servicios que quieren promocionarse sin contratar un diseñador.",
+  "tiempo": "15 minutos",
+  "costo": "Gratis (Canva Pro es opcional; revisa el precio actual en canva.com/es_pe/precios)",
+  "pasos": [
+   {
+    "titulo": "Instala y abre Canva en tu celular",
+    "detalle": "Descarga la app de Canva desde la tienda de tu celular e inicia sesión con tu correo o tu cuenta de Google. Con el plan gratis es suficiente."
+   },
+   {
+    "titulo": "Toca Canva IA en el menú de abajo",
+    "detalle": "En la barra inferior de la app busca la opción Canva IA. Canva va cambiando el menú poco a poco, así que el nombre o el lugar pueden variar un poco en tu celular."
+   },
+   {
+    "titulo": "Describe tu flyer en una frase",
+    "detalle": "Escribe qué negocio tienes, qué ofreces y el precio. Ejemplo: flyer para una peluquería, corte de pelo a diez soles. Canva indica que esta función funciona mejor en inglés, así que si el resultado sale raro, prueba la misma frase en inglés."
+   },
+   {
+    "titulo": "Genera y revisa las propuestas",
+    "detalle": "Toca el botón para generar (en la app puede decir Generar). Canva te muestra varias plantillas. Desliza y mira todas antes de elegir."
+   },
+   {
+    "titulo": "Elige la plantilla que más te guste",
+    "detalle": "Toca la plantilla elegida para abrirla en el editor. Prefiere una donde el texto se lea fácil y el precio se vea grande."
+   },
+   {
+    "titulo": "Cambia el texto con los datos de tu negocio",
+    "detalle": "Toca cada texto y reemplázalo por tu nombre, tu oferta, tu dirección y tu WhatsApp. Si quieres, cambia la foto por una real de tu local o de tus productos."
+   },
+   {
+    "titulo": "Revisa que no tenga elementos Pro",
+    "detalle": "En el plan gratis, el contenido Pro (suele tener una marca o corona) sale con marca de agua al descargar. Cambia esos elementos por otros gratis para evitar pagar."
+   },
+   {
+    "titulo": "Descarga y comparte tu flyer",
+    "detalle": "Toca Compartir y luego Descargar. Elige PNG o JPG para enviarlo por WhatsApp o subirlo a redes, y PDF para imprimirlo. Revisa los nombres exactos de los botones en tu app, porque pueden variar."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "Canva (app móvil) con Canva IA / Diseño Mágico",
+    "para_que": "Crear el flyer con IA, elegir plantilla y editarla desde el celular.",
+    "precio": "Plan gratis disponible, con usos de IA limitados. Canva Pro es de pago; revisa el precio actual en canva.com/es_pe/precios, porque puede cambiar."
+   },
+   {
+    "nombre": "WhatsApp Business",
+    "para_que": "Enviar el flyer a tus clientes y ponerlo en tu catálogo o estado.",
+    "precio": "Gratis"
+   }
+  ],
+  "plantilla": "Flyer para una bodega en Lima llamada Bodega Don Pepe. Oferta de la semana: arroz 5 kg a S/ 22 y aceite 1 litro a S/ 9. Delivery gratis en el barrio. Atención de lunes a sábado de 8 a.m. a 9 p.m. WhatsApp 999 999 999. Colores verde y amarillo, estilo llamativo y fácil de leer.",
+  "errores": [
+   "Escribir una descripción muy corta o vaga. Di siempre el tipo de negocio, la oferta y el precio, para que Canva te dé plantillas más útiles.",
+   "Descargar con elementos Pro en el plan gratis. Salen con marca de agua. Antes de descargar, cambia esos elementos por otros gratis.",
+   "Dejar datos de ejemplo o con errores. Revisa nombre, precio, dirección y WhatsApp antes de compartir, porque la IA puede dejar textos de relleno."
+  ],
+  "fuentes": [
+   {
+    "nombre": "Canva: usar Diseño Mágico",
+    "url": "https://www.canva.com/es_419/help/using-magic-design/"
+   },
+   {
+    "nombre": "Canva: navegar la app móvil",
+    "url": "https://www.canva.com/es_419/help/navigate-canva-mobile-app/"
+   },
+   {
+    "nombre": "Canva: precios y planes (Perú)",
+    "url": "https://www.canva.com/es_pe/precios/"
+   },
+   {
+    "nombre": "Canva: descargar o comprar un diseño",
+    "url": "https://www.canva.com/es_419/help/download-or-purchase/"
+   }
+  ],
+  "palabra": "GRATIS",
+  "slug": "gratis",
+  "fecha": "2026-12-24",
+  "tema": "Cómo hacer flyer con IA gratis"
  }
 ]
