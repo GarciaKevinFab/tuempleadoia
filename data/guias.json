@@ -2590,5 +2590,78 @@
   "slug": "adslzone",
   "fecha": "2026-12-24",
   "tema": "ChatGPT estrena una nueva función para que puedas crear música, efectos de sonido y voces con IA - ADSLZone"
+ },
+ {
+  "titulo": "Cómo poner música en tu estado de WhatsApp Business",
+  "resumen": "Guía paso a paso para añadir una canción a tu estado de WhatsApp Business, con las limitaciones que tiene en cuentas de empresa.",
+  "para_quien": "Para dueños de bodegas, tiendas, restaurantes y negocios de servicios que quieren un estado más llamativo sin pagar nada.",
+  "tiempo": "5 minutos",
+  "costo": "Gratis",
+  "pasos": [
+   {
+    "titulo": "Actualiza WhatsApp Business",
+    "detalle": "Entra a Play Store o App Store y actualiza WhatsApp Business. WhatsApp indica que la función de música se activa de forma gradual. Puede que aún no aparezca en tu cuenta, aunque sí esté disponible en tu país."
+   },
+   {
+    "titulo": "Abre Novedades",
+    "detalle": "Abre WhatsApp Business y toca la pestaña Novedades. Ahí ves los estados y el botón para crear uno nuevo."
+   },
+   {
+    "titulo": "Toca la cámara y elige el tipo",
+    "detalle": "Toca el ícono de la cámara. Elige Texto, o una foto o video de tu negocio. La música no se puede usar en estados de voz ni GIF. Los nombres exactos de las opciones pueden variar en tu pantalla."
+   },
+   {
+    "titulo": "Escribe tu mensaje",
+    "detalle": "Si elegiste Texto, escribe algo corto y claro. Ejemplo para una peluquería: «Peluquería Lupe abierta hasta las 8 p. m. Escríbenos para tu cita»."
+   },
+   {
+    "titulo": "Toca la nota musical y elige canción",
+    "detalle": "Toca el ícono de nota musical y busca una canción. Ten en cuenta que la música con licencia está restringida en cuentas de empresa. Por eso el catálogo puede ser limitado y quizá no encuentres tu canción favorita."
+   },
+   {
+    "titulo": "Ajusta el fragmento con la barra",
+    "detalle": "Mueve la barra de progreso para elegir qué parte de la canción suena. En fotos puedes poner hasta 15 segundos de música. En videos, la música puede durar lo mismo que el video, con un máximo de 90 segundos. También puedes cambiar el estilo del sticker: letra, vinilo o casete."
+   },
+   {
+    "titulo": "Envía y revisa tu estado",
+    "detalle": "Toca el botón de enviar. En algunas pantallas puede verse distinto, así que busca el ícono de envío. Luego abre tu estado en Novedades para comprobar que se publicó con la música."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "WhatsApp Business (Android o iPhone)",
+    "para_que": "Publicar estados con texto, foto o video y música del catálogo disponible.",
+    "precio": "Gratis"
+   },
+   {
+    "nombre": "Ayuda oficial de WhatsApp",
+    "para_que": "Revisar si los pasos cambiaron o si la función ya llegó a tu cuenta.",
+    "precio": "Gratis"
+   }
+  ],
+  "plantilla": "Peluquería Lupe 💇‍♀️ Abierta hasta las 8 p. m. Corte + peinado desde S/ 25 (revisa precio actual). Escríbenos al WhatsApp para separar tu cita. 📍 Av. Los Olivos 123, Lima",
+  "errores": [
+   "Pensar que lo hiciste mal si no ves la nota musical: la función se activa de forma gradual y la música con licencia está restringida en cuentas de empresa. Actualiza la app y vuelve a probar en unos días.",
+   "Usar la función en GIF o en notas de voz: la música solo funciona en estados de texto, foto o video. Usa una de esas tres opciones.",
+   "Escribir un texto largo: con música y mucho texto el estado se lee mal. Usa una sola idea, como horario, oferta o dirección."
+  ],
+  "fuentes": [
+   {
+    "nombre": "Ayuda oficial de WhatsApp: Cómo añadir música a tu estado",
+    "url": "https://faq.whatsapp.com/1372378693772507/?cms_platform=android&locale=es_LA"
+   },
+   {
+    "nombre": "Ayuda oficial de WhatsApp: Acerca de añadir música a Estados",
+    "url": "https://faq.whatsapp.com/2328947994154988"
+   },
+   {
+    "nombre": "Blog de WhatsApp: añade música a tu estado",
+    "url": "https://blog.whatsapp.com/add-music-to-your-whatsapp-status?lang=es"
+   }
+  ],
+  "palabra": "MUSICA",
+  "slug": "musica",
+  "fecha": "2026-12-24",
+  "tema": "Cómo poner música en WhatsApp Business"
  }
 ]
