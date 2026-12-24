@@ -2504,5 +2504,91 @@
   "fecha": "2026-12-23",
   "tema": "Cómo poner etiquetas en WhatsApp Business",
   "video": "vDqSmrqo4Vo"
+ },
+ {
+  "titulo": "Crea audios para tu negocio con ChatGPT (sonido y voz)",
+  "resumen": "Aprende a pedirle a ChatGPT un audio corto de promoción, con efectos de sonido, música instrumental de fondo y voz sintética, para enviarlo por WhatsApp.",
+  "para_quien": "Dueños de bodegas, tiendas, restaurantes o negocios de servicios en Perú que pagan ChatGPT y no quieren pagar locutor ni estudio.",
+  "tiempo": "20 a 30 minutos",
+  "costo": "Desde un plan de pago de ChatGPT (el plan Go es el más barato). Revisa el precio actual en chatgpt.com/pricing",
+  "pasos": [
+   {
+    "titulo": "Confirma que tienes un plan de pago",
+    "detalle": "La función de sonido está en los planes de pago, desde Go, en la web y en el escritorio. No la busques en la app del celular ni en el plan gratis. Los precios en soles cambian y varían según la fuente, así que mira el valor actual en chatgpt.com/pricing."
+   },
+   {
+    "titulo": "Entra a ChatGPT desde tu computadora",
+    "detalle": "Abre chatgpt.com e inicia sesión, o usa la app de escritorio. Según los reportes, la función funciona con el modo de razonamiento avanzado (Work) y no con el modo Instant. Si no te aparece, cambia de modo y revisa las notas de versión de OpenAI."
+   },
+   {
+    "titulo": "Decide qué audio necesitas",
+    "detalle": "Escribe en una línea el objetivo. Por ejemplo: un audio de 15 a 20 segundos para anunciar la oferta del día en tu bodega. Un audio corto es más fácil de corregir y de enviar por WhatsApp."
+   },
+   {
+    "titulo": "Pide el audio con la plantilla",
+    "detalle": "Copia la plantilla de esta guía y cambia los datos de tu negocio. Pide música instrumental suave, un efecto de sonido y una voz sintética que lea tu mensaje. ChatGPT genera el archivo y te lo muestra para escucharlo."
+   },
+   {
+    "titulo": "Escucha y pide cambios concretos",
+    "detalle": "Dile qué cambiar, una cosa a la vez. Por ejemplo: 'baja la música de fondo' o 'habla más lento'. Puedes ajustar el volumen y las capas del audio en estéreo."
+   },
+   {
+    "titulo": "Respeta lo que no puede hacer",
+    "detalle": "No crea canciones con letra ni voz cantada, y no clona voces. Tampoco imita el estilo de un artista. Para tu peluquería o tu bodega, piensa en una cuña hablada con música instrumental, no en una canción."
+   },
+   {
+    "titulo": "Descarga el archivo y pruébalo",
+    "detalle": "Descarga el audio y escúchalo en tu celular. Revisa que los precios, la dirección y el horario estén bien dichos. Si el audio es largo, pídelo más corto."
+   },
+   {
+    "titulo": "Envíalo por WhatsApp",
+    "detalle": "Envía el audio a tus clientes, a tus listas de difusión o al estado de tu negocio. Esto es un uso que proponemos nosotros, no una función oficial de ChatGPT. Pide siempre permiso a tus clientes para escribirles."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "ChatGPT (plan de pago, web o escritorio)",
+    "para_que": "Generar efectos de sonido, ambientes, música instrumental y voces sintéticas a partir de texto.",
+    "precio": "Desde el plan Go; Plus se anuncia en US$ 20 al mes. Revisa el precio actual en chatgpt.com/pricing."
+   },
+   {
+    "nombre": "WhatsApp Business",
+    "para_que": "Enviar el audio a tus clientes y publicarlo en tu estado.",
+    "precio": "Gratis"
+   },
+   {
+    "nombre": "Reproductor de audio de tu celular o PC",
+    "para_que": "Escuchar el resultado antes de enviarlo.",
+    "precio": "Gratis"
+   }
+  ],
+  "plantilla": "Quiero que generes un audio de unos 15 segundos para mi bodega 'Bodega Don Lucho', en Lima, Perú. Usa música instrumental alegre y suave de fondo, con volumen bajo. Al inicio, agrega el sonido de una campanita de tienda. Una voz sintética de hombre, con tono amable y ritmo tranquilo, debe decir: 'Hola vecino, hoy en Bodega Don Lucho tenemos pan fresco desde las 6 de la mañana y gaseosa familiar a precio especial. Te esperamos hasta las 10 de la noche. ¡Pide por WhatsApp y te lo llevamos!'. No uses letra cantada ni imites la voz de ninguna persona. Entrégame el archivo para descargar.",
+  "errores": [
+   "Buscar la función en el plan gratis o en el celular: está en planes de pago, en web y escritorio. Revisa tu plan y entra desde la computadora.",
+   "Pedir una canción con letra o la voz de una persona real: ChatGPT no hace canciones cantadas ni clona voces. Pide música instrumental y una voz sintética que lea tu texto.",
+   "Enviar el audio sin escucharlo: la voz puede leer mal un precio o un nombre. Escúchalo completo y pide que se corrija antes de mandarlo a tus clientes."
+  ],
+  "fuentes": [
+   {
+    "nombre": "Infobae: ChatGPT ya genera efectos de sonido, música instrumental y voces sintéticas",
+    "url": "https://www.infobae.com/tecno/2026/12/24/chatgpt-ya-genera-efectos-de-sonido-musica-instrumental-y-voces-sinteticas-a-partir-de-texto/"
+   },
+   {
+    "nombre": "IA en un minuto: ChatGPT ya genera efectos de sonido y música",
+    "url": "https://iaenunminuto.com/noticias/2026-12-24-openai-chatgpt-efectos-sonido-musica-voces/"
+   },
+   {
+    "nombre": "Martín Cid: ChatGPT now makes sound effects and music, but it won't sing or clone a voice",
+    "url": "https://www.martincid.com/technology-sv/chatgpt-sound-generation-effects-music-paid-plans-no-singing/"
+   },
+   {
+    "nombre": "Precios de ChatGPT (OpenAI)",
+    "url": "https://chatgpt.com/es-MX/pricing"
+   }
+  ],
+  "palabra": "ADSLZONE",
+  "slug": "adslzone",
+  "fecha": "2026-12-24",
+  "tema": "ChatGPT estrena una nueva función para que puedas crear música, efectos de sonido y voces con IA - ADSLZone"
  }
 ]
