@@ -2747,5 +2747,82 @@
   "fecha": "2026-12-24",
   "tema": "Cómo hacer flyer con IA gratis",
   "video": "yJ5-x7sVV0A"
+ },
+ {
+  "titulo": "Cómo hacer una encuesta en WhatsApp para tus clientes",
+  "resumen": "Aprende a crear una encuesta en WhatsApp en pocos pasos para saber qué prefieren tus clientes, sin preguntar uno por uno.",
+  "para_quien": "Para dueños de bodegas, tiendas, restaurantes o negocios de servicios en Perú que usan WhatsApp con sus clientes.",
+  "tiempo": "5 minutos",
+  "costo": "Gratis",
+  "pasos": [
+   {
+    "titulo": "Actualiza WhatsApp y decide tu pregunta",
+    "detalle": "Entra a la tienda de apps de tu celular y actualiza WhatsApp. Así te aparece la opción de encuesta. Antes de empezar, piensa una sola pregunta clara. Por ejemplo: ¿Qué menú prefieres hoy?"
+   },
+   {
+    "titulo": "Abre el chat o grupo",
+    "detalle": "Entra al chat o grupo donde están tus clientes. Puede ser un grupo de clientes frecuentes o tu lista de difusión. Ojo: solo verás los votos de quienes te tengan guardado en sus contactos."
+   },
+   {
+    "titulo": "Toca Adjuntar y elige Encuesta",
+    "detalle": "En Android toca el clip de Adjuntar. En iPhone toca el botón + junto a la barra de mensajes. Luego elige Encuesta. Si no ves la opción, actualiza la app."
+   },
+   {
+    "titulo": "Escribe la pregunta",
+    "detalle": "En el campo Pregunta escribe tu duda de forma corta. Puede tener hasta 255 caracteres, pero mientras más corta, mejor. Ejemplo: ¿Qué menú prefieres hoy?"
+   },
+   {
+    "titulo": "Agrega las opciones",
+    "detalle": "En Opciones escribe cada respuesta posible. Pon al menos 2 y hasta 12, cada una de máximo 100 caracteres. Ejemplo para tu restaurante: Pollo, Lomo saltado y Tallarines."
+   },
+   {
+    "titulo": "Revisa los ajustes antes de enviar",
+    "detalle": "Puedes decidir si se permiten varias respuestas, si se ocultan los nombres de quienes votan y a qué hora se cierra. Estos ajustes no se pueden cambiar después. Si te equivocas, borra la encuesta y crea otra. La pregunta sí se puede editar durante los primeros 15 minutos."
+   },
+   {
+    "titulo": "Toca el botón verde de enviar",
+    "detalle": "Cuando todo esté listo, toca el botón verde de enviar (en iPhone, el botón Enviar arriba a la derecha). Tus clientes tocan su opción para votar. Si tocan de nuevo la misma opción, quitan su voto."
+   },
+   {
+    "titulo": "Mira los resultados y actúa",
+    "detalle": "Los resultados se ven en el chat, en tiempo real. Toca Ver votos para ver el conteo. Con eso decides qué preparar o qué stock comprar, sin preguntar a cada cliente."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "WhatsApp (app normal)",
+    "para_que": "Crear la encuesta y recibir los votos en un chat o grupo.",
+    "precio": "Gratis (solo consume tus datos o wifi)"
+   },
+   {
+    "nombre": "WhatsApp Business",
+    "para_que": "Si ya lo usas para tu negocio, también puedes crear encuestas en tus chats y grupos con clientes. Revisa que tu versión tenga la opción.",
+    "precio": "Gratis"
+   }
+  ],
+  "plantilla": "Mensaje para acompañar tu encuesta (pégalo en el grupo y luego envía la encuesta):\n\n¡Hola, vecinos! 👋 Te cuento que hoy en [Nombre de tu negocio] queremos preparar lo que más te guste. Vota en la encuesta de abajo y te lo tenemos listo. 🍽️\n\nPregunta de la encuesta: ¿Qué menú prefieres hoy?\nOpciones: Pollo a la brasa / Lomo saltado / Tallarines verdes\n\nVotos hasta las 12:00 m. Pedidos al [tu número]. ¡Gracias!\n\nOtros ejemplos:\n- Bodega: ¿Qué te gustaría que vendamos más? Opciones: Frutas y verduras / Menestras / Productos de limpieza\n- Servicios: ¿Qué horario te conviene? Opciones: Mañana / Tarde / Noche",
+  "errores": [
+   "Poner demasiadas opciones o preguntas largas. Usa entre 2 y 5 opciones y una pregunta corta, para que voten rápido.",
+   "Enviar la encuesta sin revisar los ajustes. Después no se pueden cambiar. Decide antes si permites varias respuestas y si ocultas los nombres. Si te equivocas, borra la encuesta y crea otra.",
+   "No encontrar la opción Encuesta o no ver los nombres de quienes votan. Actualiza WhatsApp a la última versión. Los nombres y menús pueden variar un poco según tu celular y versión, así que revisa los tuyos."
+  ],
+  "fuentes": [
+   {
+    "nombre": "WhatsApp Ayuda: Cómo usar las encuestas",
+    "url": "https://faq.whatsapp.com/796470361614974/?locale=es_LA"
+   },
+   {
+    "nombre": "SendPulse: cómo realizar una encuesta en WhatsApp",
+    "url": "https://sendpulse.com/latam/blog/como-realizar-una-encuesta-en-whatsapp"
+   },
+   {
+    "nombre": "Blog de WhatsApp: novedades en encuestas",
+    "url": "https://blog.whatsapp.com/new-updates-to-polls-and-sharing-with-captions-on-whatsapp?lang=es"
+   }
+  ],
+  "palabra": "ENCUESTA",
+  "slug": "encuesta",
+  "fecha": "2026-12-25",
+  "tema": "cómo hacer una encuesta en WhatsApp"
  }
 ]
