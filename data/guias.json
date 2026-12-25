@@ -2825,5 +2825,77 @@
   "fecha": "2026-12-25",
   "tema": "cómo hacer una encuesta en WhatsApp",
   "video": "m4Jgp07P8fs"
+ },
+ {
+  "titulo": "Cómo hacer difusiones en WhatsApp Business (paso a paso)",
+  "resumen": "Aprende a enviar una oferta a muchos clientes a la vez con la Difusión comercial de WhatsApp Business, sabiendo cuánto puede costar antes de enviar.",
+  "para_quien": "Para dueños de bodegas, tiendas, restaurantes y negocios de servicios en Perú que ya usan WhatsApp Business y quieren avisar a sus clientes sin escribirles uno por uno.",
+  "tiempo": "10 minutos",
+  "costo": "Pagado: la Difusión comercial no es gratis. Tras los mensajes gratuitos que te den, pagas por cada mensaje entregado. Revisa el precio actual en la app antes de enviar.",
+  "pasos": [
+   {
+    "titulo": "Ten WhatsApp Business y método de pago",
+    "detalle": "Usa la app WhatsApp Business (no la normal) y actualízala. Tras los mensajes gratuitos, la difusión comercial necesita un método de pago y saldo. Si no ves la opción, puede que aún no esté en tu país o tu versión."
+   },
+   {
+    "titulo": "Entra a Difusión comercial",
+    "detalle": "En WhatsApp Business toca Chats, luego los tres puntos y elige Difusión comercial. Los nombres pueden variar un poco según la versión de la app."
+   },
+   {
+    "titulo": "Elige a tus contactos",
+    "detalle": "Marca los clientes que quieres que reciban el aviso. Toca la marca de verificación para confirmar. Piensa a quién sí le sirve la oferta, por ejemplo, a los clientes que ya te compraron."
+   },
+   {
+    "titulo": "Escribe tu mensaje",
+    "detalle": "Redacta algo corto, claro y con una sola idea. Ejemplo para una bodega: «Hoy tenemos pan caliente». Agrega el precio o el horario si ayuda."
+   },
+   {
+    "titulo": "Revisa la vista previa",
+    "detalle": "Mira cómo le llegará el mensaje a tu cliente. Corrige errores y revisa que el texto no suene a engaño. Meta revisa el mensaje antes del envío."
+   },
+   {
+    "titulo": "Mira el precio y los destinatarios",
+    "detalle": "Antes de enviar, la app te muestra cuánto costará y a cuántas personas llegará. Solo se paga lo que se entrega. Como el precio puede cambiar, revisa siempre el monto que ves en pantalla."
+   },
+   {
+    "titulo": "Envía ahora o programa",
+    "detalle": "Si todo está bien, toca Enviar ahora. También puedes programar el envío para una hora en que tus clientes estén atentos, como temprano en la mañana para el pan."
+   },
+   {
+    "titulo": "Atiende las respuestas",
+    "detalle": "Cuando alguien responda, contéstale rápido desde tus Chats. Así conviertes el aviso en venta."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "WhatsApp Business (app)",
+    "para_que": "Crear y enviar la difusión comercial desde tu celular.",
+    "precio": "La app es gratis. La difusión comercial se cobra por mensaje entregado, después de los mensajes gratuitos. Revisa el precio actual en la app."
+   }
+  ],
+  "plantilla": "¡Hola! Hoy tenemos pan caliente en Bodega Don Lucho, recién salido del horno desde las 6:00 p. m. Pasa por la tienda o escríbenos para separar el tuyo. ¡Te esperamos!",
+  "errores": [
+   "Enviar sin revisar el costo: mira siempre el precio y el número de destinatarios antes de tocar Enviar. Empieza con una lista pequeña para probar.",
+   "Mandar mensajes largos o en todo momento: escribe una sola idea corta y envía pocas veces, para que no te bloqueen o no te vean como spam.",
+   "Suponer que la función está en tu país o que es gratis: si no ves Difusión comercial, actualiza la app y revisa la ayuda oficial. Ten en cuenta que, tras los mensajes gratuitos, se paga por mensaje entregado."
+  ],
+  "fuentes": [
+   {
+    "nombre": "Ayuda oficial de WhatsApp Business: Difusión comercial",
+    "url": "https://faq.whatsapp.com/1711086883148106"
+   },
+   {
+    "nombre": "Información acerca de los mensajes de marketing (WhatsApp)",
+    "url": "https://faq.whatsapp.com/178447635241069/?locale=es_LA"
+   },
+   {
+    "nombre": "Precios de la plataforma de WhatsApp Business",
+    "url": "https://whatsappbusiness.com/es-la/products/platform-pricing/"
+   }
+  ],
+  "palabra": "DIFUSIONES",
+  "slug": "difusiones",
+  "fecha": "2026-12-25",
+  "tema": "cómo hacer difusiones en WhatsApp Business"
  }
 ]
