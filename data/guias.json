@@ -2897,5 +2897,87 @@
   "slug": "difusiones",
   "fecha": "2026-12-25",
   "tema": "cómo hacer difusiones en WhatsApp Business"
+ },
+ {
+  "titulo": "Fotos de productos con IA en Google Fotos, paso a paso",
+  "resumen": "Aprende a mejorar la foto de tu producto en tu celular, escribiendo qué cambio quieres con la función Ayúdame a editar de Google Fotos.",
+  "para_quien": "Dueños de bodegas, tiendas, restaurantes y negocios de servicios que quieren fotos más profesionales sin pagar fotógrafo.",
+  "tiempo": "15 minutos",
+  "costo": "Gratis para probar (la función puede variar según tu celular, país e idioma; revisa en tu app si te aparece)",
+  "pasos": [
+   {
+    "titulo": "Revisa que tengas la app al día",
+    "detalle": "Abre Google Fotos en tu celular Android y actualízala desde Play Store. La función Ayúdame a editar no aparece en todos los celulares ni en todos los países. Si no la ves, pasa al paso 7 para ver otras opciones."
+   },
+   {
+    "titulo": "Toma una foto base de calidad",
+    "detalle": "La IA mejora lo que ya existe, no hace milagros. Pon tu producto cerca de una ventana con luz del día, con el lente limpio, sin zoom y con el producto centrado. Ejemplo: un frasco de ají de tu bodega, de frente, con luz natural."
+   },
+   {
+    "titulo": "Abre la foto y toca Editar",
+    "detalle": "En Google Fotos, abre la foto de tu producto. Toca Editar, en la parte de abajo. Esto está confirmado en la ayuda oficial de Google Fotos."
+   },
+   {
+    "titulo": "Toca Ayúdame a editar",
+    "detalle": "En la pantalla de edición, busca la opción Ayúdame a editar. Necesitas conexión a internet para que la IA trabaje. Si es tu primera vez, puede pedirte tocar Continuar y aceptar unas pantallas de activación. Lee lo que aceptas antes de seguir."
+   },
+   {
+    "titulo": "Escribe qué cambio quieres",
+    "detalle": "Escribe una frase corta y clara en el cuadro de texto, o dicta con el micrófono. Ejemplo para bodega: «Pon mi frasco de ají sobre una mesa clara». Pide un solo cambio a la vez."
+   },
+   {
+    "titulo": "Revisa el resultado con calma",
+    "detalle": "Mira bien el frasco: la etiqueta, el color, el tamaño y las letras. La IA a veces cambia detalles. Si algo se ve distinto al producto real, pide otro cambio o descarta el resultado. No muestres a tus clientes algo que no sea tu producto."
+   },
+   {
+    "titulo": "Guarda la foto y pruébala",
+    "detalle": "Si te gusta, confirma y toca Guardar. Debería guardarse como copia, pero revisa que tu foto original siga en tu galería. Luego úsala en tu WhatsApp Business, Instagram o catálogo. Si la función no te aparece, puedes usar las herramientas normales de Editar (luz, color y recorte), que sí están en la ayuda oficial."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "Google Fotos (app, Android)",
+    "para_que": "Editar la foto de tu producto y pedir cambios con texto usando Ayúdame a editar.",
+    "precio": "La app es gratis. La disponibilidad de las funciones de IA depende de tu país, idioma y dispositivo; revisa en tu app."
+   },
+   {
+    "nombre": "Cámara de tu celular",
+    "para_que": "Tomar la foto base con buena luz.",
+    "precio": "Gratis (ya la tienes)"
+   },
+   {
+    "nombre": "WhatsApp Business",
+    "para_que": "Mostrar tus productos en el catálogo con las fotos nuevas.",
+    "precio": "Gratis, revisa condiciones actuales"
+   }
+  ],
+  "plantilla": "Pon mi frasco de ají sobre una mesa de madera clara, con fondo limpio y luz suave de día. No cambies la etiqueta ni el color del frasco.",
+  "errores": [
+   "Pedir demasiados cambios juntos: la IA se confunde. Pide un cambio por vez, por ejemplo primero el fondo y luego la luz.",
+   "No revisar la etiqueta ni los colores: la IA puede alterar letras o tonos. Compara con tu producto real antes de publicar y descarta la foto si cambió.",
+   "Partir de una foto oscura o movida: el resultado sale peor. Toma la foto con luz de ventana, el lente limpio y el producto bien enfocado."
+  ],
+  "fuentes": [
+   {
+    "nombre": "Ayuda oficial de Google Fotos: Editar tus fotos",
+    "url": "https://support.google.com/photos/answer/6128850?hl=es-ES"
+   },
+   {
+    "nombre": "Ayuda de Google: Editar una foto o un vídeo en un teléfono Pixel (incluye Ayúdame a editar)",
+    "url": "https://support.google.com/photos/answer/9940184?hl=ca"
+   },
+   {
+    "nombre": "Blog de Google: edición conversacional en Android",
+    "url": "https://blog.google/products-and-platforms/products/photos/android-conversational-editing-google-photos/"
+   },
+   {
+    "nombre": "Blog de Google: 10 ideas de qué pedirle a Google Fotos al editar",
+    "url": "https://blog.google/products-and-platforms/products/photos/how-to-tips-editing-prompts/"
+   }
+  ],
+  "palabra": "PRODUCTOS",
+  "slug": "productos",
+  "fecha": "2026-12-25",
+  "tema": "cómo hacer fotos de productos con IA"
  }
 ]
