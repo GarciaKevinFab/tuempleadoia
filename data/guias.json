@@ -3062,5 +3062,82 @@
   "slug": "meta",
   "fecha": "2026-12-26",
   "tema": "Meta AI WhatsApp cómo usar"
+ },
+ {
+  "titulo": "Crea el afiche de tu negocio con Canva IA desde el celular",
+  "resumen": "Aprende a pedirle a Canva IA un afiche de ofertas escribiendo desde tu celular y a ajustarlo en el editor.",
+  "para_quien": "Dueños de bodegas, tiendas, restaurantes y negocios de servicios que quieren promos listas sin saber diseñar.",
+  "tiempo": "10 a 15 minutos",
+  "costo": "Gratis para empezar (con uso limitado de IA). Canva Pro es de pago: revisa el precio actual en canva.com/es_pe/precios",
+  "pasos": [
+   {
+    "titulo": "Actualiza la app y entra a tu cuenta",
+    "detalle": "Abre la tienda de apps de tu celular y actualiza Canva. Luego inicia sesión con tu correo, Google o Facebook. Con la cuenta gratis puedes probar."
+   },
+   {
+    "titulo": "Toca Canva IA en el menú de abajo",
+    "detalle": "En la pantalla de inicio verás una barra con cinco pestañas. Canva IA es la primera. Si no la ves, toca Más y búscala ahí. Los nombres pueden variar un poco en tu app, así que revísalos."
+   },
+   {
+    "titulo": "Escribe lo que necesitas",
+    "detalle": "Escribe tu pedido como si hablaras con un diseñador. Di qué vendes, el precio, el estilo y los colores. También puedes tocar el micrófono y dictarlo."
+   },
+   {
+    "titulo": "Elige el tipo Diseño",
+    "detalle": "Debajo del texto verás tipos de contenido: Diseño, Imagen, Documento, Código o Clip de video. Para un afiche elige Diseño."
+   },
+   {
+    "titulo": "Toca enviar y espera el resultado",
+    "detalle": "Toca el ícono de enviar. Canva IA te mostrará un diseño. Si no te gusta, cambia tu texto y vuelve a enviarlo con más detalles."
+   },
+   {
+    "titulo": "Toca Usar el editor de Canva",
+    "detalle": "Cuando tengas un diseño que te sirva, elige Usar el editor de Canva. Ahí podrás seguir editando a mano."
+   },
+   {
+    "titulo": "Corrige textos, precios y datos",
+    "detalle": "Toca cada texto para cambiarlo. Revisa que los precios, el WhatsApp y la dirección estén bien escritos. La IA puede equivocarse con los números."
+   },
+   {
+    "titulo": "Descarga y comparte tu afiche",
+    "detalle": "Toca Compartir y luego Descargar. Guárdalo como imagen y envíalo por WhatsApp, Instagram o Facebook. Algunas opciones o elementos pueden requerir un plan de pago."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "Canva (app móvil)",
+    "para_que": "Crear y editar el afiche desde el celular con Canva IA",
+    "precio": "Plan Gratis a S/ 0 al mes, con uso limitado de IA. Canva Pro es de pago y su precio puede cambiar: revisa el precio actual en canva.com/es_pe/precios"
+   },
+   {
+    "nombre": "WhatsApp Business",
+    "para_que": "Compartir el afiche con tus clientes y en estados",
+    "precio": "Gratis"
+   }
+  ],
+  "plantilla": "Crea un afiche de ofertas para mi bodega \"Bodega Doña Rosa\" en Lima. Incluye: arroz 5 kg a S/ 22, aceite 1 litro a S/ 9.50 y huevos por docena a S/ 8. Usa colores vivos: rojo, amarillo y blanco. Letras grandes y fáciles de leer. Agrega el texto \"Ofertas de la semana\" y al final \"Pedidos al WhatsApp 999 999 999\". Formato vertical para estados de WhatsApp.",
+  "errores": [
+   "No ver Canva IA en el menú: toca Más y búscala ahí. Si aún no aparece, revisa que la app esté actualizada. Canva indica que la función puede requerir un idioma compatible en la cuenta, como inglés, así que cámbialo en Configuración si hace falta.",
+   "Pedir algo muy vago, como \"hazme un afiche\": el resultado sale genérico. Indica qué vendes, los precios, los colores y dónde se verá, y usa la plantilla de esta guía.",
+   "No revisar los datos antes de publicar: la IA puede cambiar o inventar precios, teléfonos o direcciones. Revisa cada texto en el editor antes de descargar. Además, el plan gratis tiene un límite de uso de IA, así que ajusta tu diseño en el editor en vez de generar muchas veces."
+  ],
+  "fuentes": [
+   {
+    "nombre": "Canva: Get started with Canva AI (Centro de Ayuda)",
+    "url": "https://www.canva.com/help/using-canva-ai/"
+   },
+   {
+    "nombre": "Canva: Navegar la app móvil de Canva (Centro de Ayuda)",
+    "url": "https://www.canva.com/es_mx/help/navigate-canva-mobile-app/"
+   },
+   {
+    "nombre": "Canva: Precios y planes en Perú",
+    "url": "https://www.canva.com/es_pe/precios/"
+   }
+  ],
+  "palabra": "CANVA",
+  "slug": "canva",
+  "fecha": "2026-12-26",
+  "tema": "Cómo usar Canva IA en celular"
  }
 ]
