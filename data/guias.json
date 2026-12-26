@@ -3139,5 +3139,91 @@
   "slug": "canva",
   "fecha": "2026-12-26",
   "tema": "Cómo usar Canva IA en celular"
+ },
+ {
+  "titulo": "Anuncios pagados desde WhatsApp Business, paso a paso",
+  "resumen": "Crea un anuncio de pago desde la app de WhatsApp Business y llega a más clientes por Facebook e Instagram.",
+  "para_quien": "Dueños de bodegas, tiendas, restaurantes y negocios de servicios en Perú que ya usan WhatsApp Business y quieren más clientes.",
+  "tiempo": "20 minutos (más hasta 24 horas de revisión)",
+  "costo": "La app es gratis. El anuncio se paga con tu presupuesto diario: tú eliges el monto, así que revisa el mínimo actual en la app.",
+  "pasos": [
+   {
+    "titulo": "Prepara tu cuenta antes de empezar",
+    "detalle": "Usa la app WhatsApp Business con el perfil completo: nombre, dirección, horario y descripción. Si quieres que el anuncio salga también en Instagram, vincula tu página de Facebook. Sin esa vinculación, el anuncio solo se muestra en Facebook."
+   },
+   {
+    "titulo": "Entra a Herramientas y toca Anunciar",
+    "detalle": "Abre WhatsApp Business y ve a Herramientas. Toca Anunciar y luego el botón Comenzar. Los nombres exactos del menú pueden variar un poco según tu celular y la versión de la app."
+   },
+   {
+    "titulo": "Elige qué vas a mostrar en el anuncio",
+    "detalle": "Elige una foto, un video o un artículo de tu catálogo. Si usas un artículo del catálogo, debe estar aprobado. Ejemplo: una peluquería en Arequipa sube la foto de su corte más pedido."
+   },
+   {
+    "titulo": "Escribe una descripción corta y clara",
+    "detalle": "Di qué ofreces, a qué precio y cómo te escriben. Usa frases cortas y evita promesas exageradas. Un anuncio engañoso puede ser rechazado."
+   },
+   {
+    "titulo": "Define público, presupuesto y duración",
+    "detalle": "El presupuesto diario es el promedio que quieres gastar cada día, y puedes cambiarlo cuando quieras. La duración puede ir de 1 a 60 días. Elige el público por zona, por ejemplo tu distrito y los cercanos. Empieza con poco dinero y pocos días."
+   },
+   {
+    "titulo": "Configura el método de pago",
+    "detalle": "En tu primer anuncio te pedirán un método de pago. Puede ser el de tu cuenta de Facebook si la vinculas. El anuncio se detiene cuando llega al límite de tu presupuesto, así que no gastas más de lo que definiste."
+   },
+   {
+    "titulo": "Revisa y toca Crear anuncio",
+    "detalle": "Lee todo una vez más: foto, texto, público y presupuesto. Luego toca Crear anuncio. La revisión suele tardar hasta 24 horas, y en ese tiempo el estado aparece como En revisión."
+   },
+   {
+    "titulo": "Atiende los mensajes y mide resultados",
+    "detalle": "Responde rápido a quienes te escriban por WhatsApp. Anota cuántos mensajes recibes y cuántos terminan en venta. Si funciona, repite el anuncio. Si no, cambia la foto o el texto."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "WhatsApp Business (app)",
+    "para_que": "Crear el anuncio desde Herramientas > Anunciar y atender a los clientes que escriben.",
+    "precio": "Gratis. El costo del anuncio es aparte y depende de tu presupuesto diario."
+   },
+   {
+    "nombre": "Página de Facebook del negocio",
+    "para_que": "Vincularla permite que el anuncio salga también en Instagram y que pagues con la cuenta de Facebook.",
+    "precio": "Gratis"
+   },
+   {
+    "nombre": "Catálogo de WhatsApp Business",
+    "para_que": "Elegir un producto o servicio ya aprobado para usarlo como anuncio.",
+    "precio": "Gratis"
+   }
+  ],
+  "plantilla": "Foto: tu corte, plato o producto más pedido, con buena luz.\n\nTexto del anuncio:\n¿Buscas [tu servicio o producto] en [tu distrito]? 💈\nEn [Nombre de tu negocio] tenemos [producto o servicio] desde S/ [precio].\nAtendemos de [día] a [día], de [hora] a [hora].\nEscríbenos por WhatsApp y separa tu cupo hoy.\n\nEjemplo para una peluquería en Arequipa:\n¿Buscas un buen corte en Cayma? 💈\nEn Barbería El Filo tenemos corte clásico desde S/ 20.\nAtendemos de lunes a sábado, de 9 a. m. a 7 p. m.\nEscríbenos por WhatsApp y separa tu cupo hoy.\n\nMensaje de respuesta rápida para quien escriba:\n¡Hola! Gracias por escribirnos 😊 ¿Para qué día y hora quieres tu cita?",
+  "errores": [
+   "Gastar de más desde el primer día. Empieza con un presupuesto diario bajo y una duración corta, por ejemplo unos pocos días. Así pruebas sin arriesgar mucho dinero. Si ves resultados, lo subes después.",
+   "No responder a tiempo. Si alguien te escribe por el anuncio y tardas horas, se va con otro negocio. Responde rápido y deja un mensaje de bienvenida automático.",
+   "Usar textos engañosos o promesas exageradas. Meta puede rechazar o restringir anuncios que no cumplan sus normas. Describe lo que ofreces con claridad, con precios reales y sin promesas falsas. Si lo rechazan por error, puedes pedir otra revisión."
+  ],
+  "fuentes": [
+   {
+    "nombre": "Ayuda de WhatsApp: Cómo crear anuncios en WhatsApp Business (Android)",
+    "url": "https://faq.whatsapp.com/512723604104492/?cms_platform=android&locale=es_LA"
+   },
+   {
+    "nombre": "Ayuda de WhatsApp: Cómo elegir un presupuesto y una duración",
+    "url": "https://faq.whatsapp.com/531335845654804"
+   },
+   {
+    "nombre": "Meta: Introducción a las Normas de publicidad",
+    "url": "https://transparency.meta.com/es-la/policies/ad-standards"
+   },
+   {
+    "nombre": "WhatsApp Business: Anuncios que hacen clic a WhatsApp",
+    "url": "https://whatsappbusiness.com/es-la/products/ads-that-click-to-whatsapp/"
+   }
+  ],
+  "palabra": "PUBLICIDAD",
+  "slug": "publicidad",
+  "fecha": "2026-12-26",
+  "tema": "Cómo hacer publicidad en WhatsApp Business"
  }
 ]
