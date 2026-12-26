@@ -2981,5 +2981,86 @@
   "fecha": "2026-12-25",
   "tema": "cómo hacer fotos de productos con IA",
   "video": "vGCScCm26WY"
+ },
+ {
+  "titulo": "Meta AI en WhatsApp: escribe tus ofertas en segundos",
+  "resumen": "Aprende a usar Meta AI dentro de WhatsApp, gratis, para redactar promos y mensajes de venta para tu negocio.",
+  "para_quien": "Dueños de bodegas, tiendas, restaurantes y negocios de servicios que quieren textos de venta rápidos sin pagar ni instalar nada.",
+  "tiempo": "10 minutos",
+  "costo": "Gratis (según el Centro de ayuda de WhatsApp; revisa si esto cambia)",
+  "pasos": [
+   {
+    "titulo": "Actualiza WhatsApp en tu celular",
+    "detalle": "Entra a Play Store (Android) o App Store (iPhone) y busca WhatsApp. Si dice «Actualizar», tócalo. Una versión nueva aumenta la chance de ver Meta AI."
+   },
+   {
+    "titulo": "Entra a la pestaña Chats",
+    "detalle": "Abre WhatsApp y toca Chats. Ahí busca el ícono de Meta AI, un anillo de colores o círculo azul según tu versión. Su ubicación puede variar según tu país y el idioma del celular."
+   },
+   {
+    "titulo": "Si no ves el ícono, prueba otra vía",
+    "detalle": "La función no llega a todas las cuentas a la vez. Revisa que el idioma del celular esté en español. También puedes probar la barra de búsqueda de arriba, donde a veces aparece la opción de preguntarle a Meta AI. Si aún no sale, espera unos días y actualiza la app."
+   },
+   {
+    "titulo": "Acepta los términos si aparecen",
+    "detalle": "Al abrir el chat por primera vez, puede salir un aviso con los términos. Léelo y acepta para continuar. Si no aparece, sigue al siguiente paso."
+   },
+   {
+    "titulo": "Escribe tu pedido con datos del negocio",
+    "detalle": "Escribe en el cuadro de mensaje qué necesitas. Mientras más datos des (tipo de negocio, producto, precio, horario), mejor sale el texto. Usa la plantilla de esta guía como base."
+   },
+   {
+    "titulo": "Envía con el avión de papel",
+    "detalle": "Toca el ícono de avión de papel para enviar. Meta AI responde en el mismo chat con el texto listo."
+   },
+   {
+    "titulo": "Revisa, corrige y ajusta el texto",
+    "detalle": "Meta AI puede equivocarse. Verifica precios, horarios, dirección y condiciones. Si quieres cambios, escribe: «hazlo más corto» o «más alegre», y vuelve a enviar."
+   },
+   {
+    "titulo": "Copia y publica tu oferta",
+    "detalle": "Mantén presionado el mensaje de Meta AI y elige copiar. Luego pégalo en tu Estado de WhatsApp, en tu lista de difusión, en un chat con clientes o en tus redes."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "Meta AI en WhatsApp",
+    "para_que": "Redactar promos, mensajes de bienvenida y respuestas para clientes dentro de la misma app.",
+    "precio": "Gratis. La disponibilidad puede variar según país e idioma; revisa el Centro de ayuda."
+   },
+   {
+    "nombre": "WhatsApp (app normal)",
+    "para_que": "Es la app donde se usa Meta AI y donde envías tus ofertas a clientes.",
+    "precio": "Gratis"
+   }
+  ],
+  "plantilla": "Escribe una promo de almuerzo para mi restaurante en Lima. Menú del día: sopa, segundo y refresco por S/ 12. Horario: lunes a sábado, de 12:00 a 3:00 p. m. Dirección: [tu dirección]. Pedidos al WhatsApp [tu número]. Tono amigable, máximo 4 líneas y con 2 emojis. Cierra invitando a venir hoy.",
+  "errores": [
+   "Pedir algo muy vago como «hazme una oferta»: el texto sale genérico. Incluye siempre tu tipo de negocio, producto, precio y horario.",
+   "Publicar el texto sin revisarlo: Meta AI puede inventar o errar datos. Antes de enviar, confirma tus precios, tu dirección y tu número.",
+   "Pensar que Meta AI lee tus chats con clientes: según WhatsApp, solo ve los mensajes donde la mencionas o los que decides compartir. No pegues datos sensibles de clientes, como DNI o direcciones, en tus pedidos."
+  ],
+  "fuentes": [
+   {
+    "nombre": "Centro de ayuda de WhatsApp: Cómo chatear con Meta AI",
+    "url": "https://faq.whatsapp.com/666767195111959"
+   },
+   {
+    "nombre": "Centro de ayuda de WhatsApp: experiencias con IA en WhatsApp",
+    "url": "https://faq.whatsapp.com/1002544104126998/?locale=es_LA"
+   },
+   {
+    "nombre": "Meta: Meta AI es ahora multilingüe (llega a Perú en español)",
+    "url": "https://about.fb.com/ltam/news/2024/07/meta-ai-es-ahora-multilingue-mas-creativa-e-inteligente"
+   },
+   {
+    "nombre": "Andina: Meta AI llegó al Perú",
+    "url": "https://andina.pe/agencia/noticia-meta-ai-llego-al-peru-descubre-es-y-como-se-usa-whatsapp-993234.aspx"
+   }
+  ],
+  "palabra": "META",
+  "slug": "meta",
+  "fecha": "2026-12-26",
+  "tema": "Meta AI WhatsApp cómo usar"
  }
 ]
