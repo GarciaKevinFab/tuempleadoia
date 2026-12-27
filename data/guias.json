@@ -3228,5 +3228,82 @@
   "fecha": "2026-12-26",
   "tema": "Cómo hacer publicidad en WhatsApp Business",
   "video": "xNerPhcY834"
+ },
+ {
+  "titulo": "Stickers con voz en WhatsApp para tu negocio",
+  "resumen": "WhatsApp no tiene stickers con sonido, pero puedes mandar un sticker con tu texto y un audio con tu voz, uno tras otro.",
+  "para_quien": "Dueños de bodegas, tiendas, restaurantes y negocios de servicios que atienden clientes por WhatsApp.",
+  "tiempo": "10 minutos",
+  "costo": "Gratis",
+  "pasos": [
+   {
+    "titulo": "Abre el chat de tu cliente",
+    "detalle": "Entra a WhatsApp y abre el chat con la persona a quien quieres escribir. También puedes usar tu propio chat para practicar antes de enviarlo a un cliente."
+   },
+   {
+    "titulo": "Entra a Stickers y toca Crear",
+    "detalle": "Toca el ícono de emoji junto a la caja de texto y luego busca la pestaña de Stickers. Toca Crear. Los nombres del menú pueden cambiar un poco según tu versión de la app."
+   },
+   {
+    "titulo": "Elige una foto de tu negocio",
+    "detalle": "Escoge una foto de tu galería, por ejemplo tus panes recién horneados, tu vitrina o tu plato del día. Usa una foto clara y bien iluminada."
+   },
+   {
+    "titulo": "Toca la T y escribe tu mensaje",
+    "detalle": "Toca la letra T para añadir texto. Escribe algo corto, por ejemplo: Pan fresco hoy. Cuanto más corto, más fácil se lee en un sticker."
+   },
+   {
+    "titulo": "Envía el sticker",
+    "detalle": "Cuando el texto se vea bien, toca el botón de enviar. El sticker llega al chat y tu cliente lo ve de inmediato. WhatsApp guarda el sticker, así que lo puedes reutilizar."
+   },
+   {
+    "titulo": "Graba tu voz con el micrófono",
+    "detalle": "Mantén presionado el micrófono, abajo a la derecha, y habla con calma. Di, por ejemplo: Hola, ya salió el pan. Tenemos hasta las 8 de la noche. Suelta el dedo para enviar el audio."
+   },
+   {
+    "titulo": "Prueba el modo manos libres",
+    "detalle": "Si el audio es largo, mantén el micrófono y desliza el dedo hacia arriba hasta el candado. Así puedes grabar sin tener el dedo apretado. Esta opción puede variar según tu versión de WhatsApp."
+   },
+   {
+    "titulo": "Revisa y repite cuando haya novedades",
+    "detalle": "Primero envíate el mensaje a ti mismo para comprobar cómo se ve y cómo suena. Luego repite el proceso cada vez que tengas una promoción nueva. Así tu cliente recibe sticker y voz juntos."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "WhatsApp (Android)",
+    "para_que": "Crear el sticker con foto y texto, y grabar el mensaje de voz.",
+    "precio": "Gratis"
+   },
+   {
+    "nombre": "Celular con cámara o galería de fotos",
+    "para_que": "Tomar o elegir la foto de tu producto o local.",
+    "precio": "Gratis, si ya tienes el celular. Usa datos o Wi‑Fi para enviar."
+   }
+  ],
+  "plantilla": "Sticker (texto sobre la foto): Pan fresco hoy\n\nAudio (di esto con tu voz): Hola, buenas tardes. Soy de la Bodega Don Lucho. Ya salió el pan fresco, calentito. Puedes pasar hasta las 8 de la noche o escribirme tu pedido por aquí.",
+  "errores": [
+   "Esperar que el sticker suene. Los stickers no tienen sonido, así que manda siempre el sticker y el audio por separado, uno tras otro.",
+   "Poner mucho texto en el sticker. Casi no se lee. Usa de 2 a 4 palabras, como Pan fresco hoy.",
+   "Grabar con ruido de fondo o muy rápido. Busca un lugar tranquilo, habla despacio y escucha el audio antes de mandarlo si tu versión de WhatsApp lo permite."
+  ],
+  "fuentes": [
+   {
+    "nombre": "Centro de ayuda de WhatsApp: crear y compartir stickers personalizados",
+    "url": "https://faq.whatsapp.com/1056840314992666"
+   },
+   {
+    "nombre": "Blog de WhatsApp: más stickers para expresarte",
+    "url": "https://blog.whatsapp.com/express-yourself-with-more-stickers?lang=es"
+   },
+   {
+    "nombre": "Xataka: cómo enviar notas de voz en WhatsApp sin mantener pulsada la pantalla",
+    "url": "https://www.xataka.com/basics/como-enviar-notas-de-voz-en-whatsapp-sin-mantener-pulsada-la-pantalla"
+   }
+  ],
+  "palabra": "STICKERS",
+  "slug": "stickers",
+  "fecha": "2026-12-27",
+  "tema": "Como hacer stickers con sonido en WhatsApp"
  }
 ]
