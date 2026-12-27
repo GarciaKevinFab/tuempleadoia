@@ -3305,5 +3305,91 @@
   "slug": "stickers",
   "fecha": "2026-12-27",
   "tema": "Como hacer stickers con sonido en WhatsApp"
+ },
+ {
+  "titulo": "Mensaje de bienvenida automático en WhatsApp Business",
+  "resumen": "Configura en 5 minutos que tu WhatsApp Business salude solo a cada cliente nuevo, sin pagar nada.",
+  "para_quien": "Dueños de bodegas, tiendas, restaurantes y negocios de servicios que reciben clientes por WhatsApp y no programan.",
+  "tiempo": "10 minutos",
+  "costo": "Gratis (WhatsApp Business no cobra por esta función; necesitas internet en tu celular)",
+  "pasos": [
+   {
+    "titulo": "Descarga WhatsApp Business",
+    "detalle": "Instala la app WhatsApp Business desde la tienda de tu celular. Es distinta de WhatsApp normal. Regístrala con el número de tu negocio y completa el perfil con nombre, horario y dirección."
+   },
+   {
+    "titulo": "Abre la pestaña Herramientas",
+    "detalle": "Entra a WhatsApp Business. Busca la pestaña Herramientas (también aparece como Herramientas de negocio) y toca Mensaje de bienvenida. Los nombres pueden variar un poco según la versión de la app."
+   },
+   {
+    "titulo": "Activa Enviar mensaje de bienvenida",
+    "detalle": "Mueve el interruptor para activar el envío. Sin este paso el saludo no sale, aunque lo hayas escrito."
+   },
+   {
+    "titulo": "Escribe tu saludo",
+    "detalle": "Toca el texto del Mensaje de bienvenida para editarlo y confirma con OK. Hazlo corto y claro. Dile al cliente qué puede pedirte y cuándo le respondes. Usa la plantilla de esta guía."
+   },
+   {
+    "titulo": "Elige a quién se lo envías",
+    "detalle": "Toca Destinatarios. Las opciones son: Todos, los que no están en tu libreta de contactos, Todos excepto…, o Enviar solo a…. Para empezar, elige Todos. Si no quieres saludar a tus proveedores o familiares, usa Todos excepto…."
+   },
+   {
+    "titulo": "Guarda los cambios",
+    "detalle": "Toca Guardar para aplicar la configuración. Si no guardas, el saludo no queda activo."
+   },
+   {
+    "titulo": "Pruébalo con otro número",
+    "detalle": "Pídele a un amigo, o usa otro celular, que te escriba. Debe llegarle tu saludo después de su primer mensaje. Tu celular necesita conexión a internet para que se envíe."
+   },
+   {
+    "titulo": "Entiende cuándo se envía",
+    "detalle": "Según la ayuda oficial, el saludo sale con el primer mensaje del cliente. También sale cuando vuelve a escribir después de 14 días sin hablar. No responde preguntas: es un saludo automático, no un chatbot conversacional."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "WhatsApp Business (app)",
+    "para_que": "Mensaje de bienvenida automático, perfil del negocio y catálogo.",
+    "precio": "Gratis"
+   },
+   {
+    "nombre": "Mensaje de ausencia (función de WhatsApp Business)",
+    "para_que": "Avisar que estás fuera de horario. Puedes programarlo siempre, en un horario personalizado o fuera de tu horario comercial.",
+    "precio": "Gratis"
+   },
+   {
+    "nombre": "Respuestas rápidas (función de WhatsApp Business)",
+    "para_que": "Guardar hasta 50 respuestas, como precios, horarios o dirección, y usarlas escribiendo / en el chat.",
+    "precio": "Gratis"
+   }
+  ],
+  "plantilla": "¡Hola! 👋 Gracias por escribir a Bodega Don Lucho. Ya te atiendo en un momento. Mientras tanto, cuéntame qué producto necesitas. Atendemos de lunes a sábado, de 7:00 a. m. a 9:00 p. m. Hacemos delivery en Miraflores y zonas cercanas.\n\nAdáptalo a tu negocio:\n- Restaurante: «¡Hola! Gracias por escribir a Pollería El Sabor. Dime qué pedido quieres y tu dirección. Ya te confirmo.»\n- Negocio de servicios: «¡Hola! Gracias por escribir a Gasfitería Rápida Lima. Cuéntame qué problema tienes y tu distrito. Te respondo en unos minutos.»",
+  "errores": [
+   "Escribir un mensaje muy largo. El cliente no lo lee. Usa 3 o 4 frases cortas con lo más importante: saludo, qué puede pedir y tu horario.",
+   "Olvidar activar el interruptor o tocar Guardar. Revisa que Enviar mensaje de bienvenida esté activo y vuelve a entrar para confirmar que se guardó.",
+   "Esperar que responda preguntas. Solo saluda. Para precios, horarios o dirección, guarda Respuestas rápidas. Si no llega el saludo, revisa Destinatarios, que tengas internet y que Meta Business Agent no esté conectado, porque desactiva los mensajes de bienvenida. Si sigue sin llegar, actualiza la app, desactiva y activa la función, y reinicia el celular."
+  ],
+  "fuentes": [
+   {
+    "nombre": "WhatsApp: Cómo usar los mensajes de bienvenida (Android)",
+    "url": "https://faq.whatsapp.com/es/android/26000100/"
+   },
+   {
+    "nombre": "WhatsApp: Cómo usar las respuestas rápidas (Android)",
+    "url": "https://faq.whatsapp.com/es/android/26000101/"
+   },
+   {
+    "nombre": "WhatsApp: Cómo usar los mensajes de ausencia",
+    "url": "https://faq.whatsapp.com/2565868990219715/?locale=es_LA&cms_platform=iphone"
+   },
+   {
+    "nombre": "WhatsApp: Cómo descargar WhatsApp Business",
+    "url": "https://faq.whatsapp.com/665643701880397/?cms_platform=android&locale=es_LA"
+   }
+  ],
+  "palabra": "CHATBOT",
+  "slug": "chatbot",
+  "fecha": "2026-12-27",
+  "tema": "Como hacer un chatbot para WhatsApp gratis y fácil"
  }
 ]
