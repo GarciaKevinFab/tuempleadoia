@@ -3553,5 +3553,78 @@
   "slug": "celular",
   "fecha": "2026-12-28",
   "tema": "Bot stickers para WhatsApp: crea y envía en 3 pasos desde tu celular"
+ },
+ {
+  "titulo": "Descripciones y ofertas con ChatGPT en 3 pasos",
+  "resumen": "Crea con ChatGPT una descripción corta, una oferta con precio y una frase para WhatsApp para tu producto digital, y publícalas hoy.",
+  "para_quien": "Para dueños de negocios pequeños en Perú y Latinoamérica que venden plantillas, guías o cursos digitales y no saben de tecnología.",
+  "tiempo": "15 minutos",
+  "costo": "Gratis con el plan Free de ChatGPT. Los planes de pago son opcionales y su precio puede cambiar, así que revisa el precio actual en chatgpt.com/pricing.",
+  "pasos": [
+   {
+    "titulo": "Abre ChatGPT en tu celular",
+    "detalle": "Abre la app de ChatGPT e inicia sesión. Si no tienes cuenta, crea una gratis con tu correo. Toca Inicio y luego el cuadro de mensaje."
+   },
+   {
+    "titulo": "Elige Chat si aparece el selector",
+    "detalle": "Con el cuadro de mensaje abierto, toca el nombre del modelo, al lado del signo +. Si ves las opciones Chat y Work, elige Chat. OpenAI indica que esta pantalla nueva llega primero a cuentas de pago y no en todos los países. Si tu app no la muestra, no pasa nada: escribe el mensaje en el chat normal."
+   },
+   {
+    "titulo": "Cuéntale cuál es tu producto",
+    "detalle": "Escribe qué vendes, quién lo compra y qué problema resuelve. Ejemplo: «plantilla de menús para restaurante». Cuantos más datos des, mejor sale el texto."
+   },
+   {
+    "titulo": "Pide una descripción corta para vender",
+    "detalle": "Pide un texto de 3 o 4 líneas, con lenguaje simple y un beneficio claro. Lee el resultado y cambia lo que no sea cierto. Si no te gusta, escribe «hazlo más corto» o «más cercano»."
+   },
+   {
+    "titulo": "Pide una oferta con precio",
+    "detalle": "Pídele una oferta de lanzamiento con un precio que tú decidas, por ejemplo S/ 29 en lugar de S/ 49. Ponle fecha límite. El precio lo decides tú, no ChatGPT, porque él no conoce tus costos ni tus clientes."
+   },
+   {
+    "titulo": "Pide una frase para WhatsApp",
+    "detalle": "Pídele un mensaje de máximo 3 líneas para enviar por WhatsApp, con un saludo y una invitación a escribirte. Pide también 2 versiones para elegir la que más suene a ti."
+   },
+   {
+    "titulo": "Revisa, copia y publica",
+    "detalle": "Revisa nombre, precio, fechas y lo que incluye el producto. Copia el texto y pégalo en tu WhatsApp Business, tu Instagram o Facebook. Prueba con tus clientes y anota cuál versión te responde mejor."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "ChatGPT (app o chatgpt.com)",
+    "para_que": "Escribir la descripción, la oferta y el mensaje para WhatsApp.",
+    "precio": "Gratis con el plan Free. Los planes de pago cambian de precio. En Perú, una revisión de diciembre de 2026 indicó Go a S/ 19.90 y Plus a S/ 79.90 al mes con IGV, pero revisa el precio actual en chatgpt.com/pricing antes de pagar."
+   },
+   {
+    "nombre": "WhatsApp Business",
+    "para_que": "Enviar la oferta a tus clientes y publicar tu catálogo.",
+    "precio": "Gratis para descargar y usar la app. Revisa en la app si tienes costos adicionales."
+   }
+  ],
+  "plantilla": "Actúa como vendedor experto en productos digitales para negocios pequeños de Perú. Mi producto es: plantilla de menús para restaurante, editable en Canva, para dueños de restaurantes y menús de almuerzo. Hazme 3 cosas, con lenguaje simple y sin palabras difíciles: 1) Una descripción corta de 4 líneas para vender, con el beneficio principal. 2) Una oferta de lanzamiento: precio normal S/ 49, precio oferta S/ 29, válida por 3 días. 3) Dos frases de máximo 3 líneas para enviar por WhatsApp, con saludo y una invitación a escribirme. No inventes beneficios que no te di. Escribe todo en español de Perú.",
+  "errores": [
+   "Dar muy pocos datos del producto. El texto sale genérico. Escribe qué es, para quién es y qué incluye antes de pedir nada.",
+   "Publicar sin revisar. ChatGPT puede inventar beneficios o errores. Lee todo y borra lo que tu producto no tenga, antes de copiar y publicar.",
+   "Dejar que ChatGPT elija el precio. No conoce tus costos ni tus clientes. Tú pones el precio y la fecha límite, y le pides que arme la oferta con eso."
+  ],
+  "fuentes": [
+   {
+    "nombre": "OpenAI: Using the new experience in the ChatGPT mobile app (ayuda oficial)",
+    "url": "https://help.openai.com/es-es/articles/20001723-using-the-new-experience-in-the-chatgpt-mobile-app"
+   },
+   {
+    "nombre": "OpenAI: precios de ChatGPT",
+    "url": "https://chatgpt.com/es-419/pricing/"
+   },
+   {
+    "nombre": "Infobae: planes de ChatGPT, diferencias entre Free, Go, Plus, Pro y Business",
+    "url": "https://infobae.com/tecno/2026/12/21/cuales-son-los-planes-de-chatgpt-diferencias-entre-free-go-plus-pro-y-business"
+   }
+  ],
+  "palabra": "DESCRIPCIONE",
+  "slug": "descripcione",
+  "fecha": "2026-12-28",
+  "tema": "Cómo usar ChatGPT para vender productos digitales: crea descripciones y ofertas en 3 pasos"
  }
 ]
