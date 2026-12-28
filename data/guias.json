@@ -3626,5 +3626,86 @@
   "slug": "descripcione",
   "fecha": "2026-12-28",
   "tema": "Cómo usar ChatGPT para vender productos digitales: crea descripciones y ofertas en 3 pasos"
+ },
+ {
+  "titulo": "Activa el agente de IA en WhatsApp Business paso a paso",
+  "resumen": "Guía escrita para activar el agente de IA (Meta Business Agent) en la app WhatsApp Business, enseñarle tu negocio y probarlo antes de publicarlo.",
+  "para_quien": "Dueños de bodegas, tiendas, restaurantes y negocios de servicios en Perú que atienden clientes por WhatsApp Business y quieren ayuda cuando no pueden responder.",
+  "tiempo": "20 a 30 minutos",
+  "costo": "Activarlo desde la app figura como gratis en algunas fuentes, pero Meta ha anunciado cobros. Revisa el precio actual en tu cuenta antes de activarlo.",
+  "pasos": [
+   {
+    "titulo": "Revisa que usas WhatsApp Business",
+    "detalle": "Necesitas la app WhatsApp Business (la de color verde con una B), no el WhatsApp normal. Actualízala desde Play Store o App Store. Ten a la mano tu celular y, si puedes, una segunda pantalla como una laptop."
+   },
+   {
+    "titulo": "Busca Agente de IA en Herramientas",
+    "detalle": "Abre WhatsApp Business y toca la pestaña Herramientas. Busca la opción Agente de IA. Si no aparece, tu cuenta o tu país aún no la tienen habilitada. Meta la libera por países y por tipo de negocio, así que no es un error tuyo. Vuelve a revisar más adelante."
+   },
+   {
+    "titulo": "Escanea el código QR",
+    "detalle": "Al tocar Agente de IA, la app te pide escanear un código QR con tu celular para seguir la configuración. Sigue las instrucciones en pantalla y acepta lo que te pidan. Según la ayuda de Meta, activarlo puede desconectar los dispositivos vinculados que ya tengas, como WhatsApp Web. Tendrás que volver a vincularlos después. Los nombres exactos de los botones pueden variar."
+   },
+   {
+    "titulo": "Enséñale a tu agente sobre tu negocio",
+    "detalle": "Agrega la información que tus clientes preguntan más: qué vendes, precios, horarios, dirección y formas de pago. Ejemplo para una peluquería en Lima: corte de damas S/ 35, corte de caballeros S/ 20, atención de lunes a sábado de 9 a. m. a 7 p. m. Agrega también ejemplos de cómo te gusta responder."
+   },
+   {
+    "titulo": "Define cuándo te pasa el chat",
+    "detalle": "Indica en qué casos el agente debe dejarte la conversación a ti. Por ejemplo: reclamos, pedidos grandes, pagos con problemas o clientes que piden hablar con una persona. Así evitas que la IA responda temas delicados."
+   },
+   {
+    "titulo": "Pruébalo antes de publicarlo",
+    "detalle": "Chatea con tu agente en modo de prueba, como si fueras un cliente. Pregunta precios, horarios y qué pasa si quieres reclamar. Si una respuesta sale mal, corrige la información que le diste y prueba otra vez."
+   },
+   {
+    "titulo": "Actívalo y revisa los chats cada día",
+    "detalle": "Cuando las respuestas te convenzan, actívalo. Durante la primera semana, lee los chats que atendió el agente. Corrige lo que haga falta y agrega las preguntas nuevas que veas. Así mejora con el tiempo."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "WhatsApp Business (app)",
+    "para_que": "Es la app donde se activa y se configura el agente de IA, en la pestaña Herramientas.",
+    "precio": "La app es gratis. El agente de IA puede tener costo según tu cuenta. Revisa el precio actual en la app y en la página oficial de Meta."
+   },
+   {
+    "nombre": "Meta Business Agent (Agente de IA)",
+    "para_que": "Atiende las preguntas de tus clientes por WhatsApp cuando tú no puedes responder.",
+    "precio": "Fuentes distintas dicen cosas distintas: algunas lo indican gratis desde la app y otras mencionan cobros por uso o dentro de planes de pago. Meta puede cambiar el precio, así que revisa el actual antes de usarlo."
+   }
+  ],
+  "plantilla": "Somos Peluquería Bella Estilo, en Miraflores, Lima. Atendemos de lunes a sábado de 9 a. m. a 7 p. m. Domingos cerrado.\nServicios y precios: corte de damas S/ 35, corte de caballeros S/ 20, tinte desde S/ 80, manicure S/ 25.\nPagos: efectivo, Yape y Plin.\nCómo responder: habla amable y corto, trata al cliente de 'tú' y usa un máximo de 3 frases. Si el cliente quiere agendar una cita, pide su nombre, el servicio y el día y hora que prefiere.\nPásame el chat a mí cuando: haya un reclamo, el cliente pida un descuento o hable de un pago con problemas.\nNo inventes precios ni promociones que no estén en esta información. Si no sabes algo, di: 'Permíteme confirmarlo con la encargada y te respondo en un momento'.",
+  "errores": [
+   "Esperar que la opción aparezca siempre. Si no ves Agente de IA en Herramientas, aún no está habilitada para tu cuenta o país. Revisa de nuevo más adelante y mantén la app actualizada.",
+   "Darle información incompleta o vieja. Si los precios o horarios están mal, el agente responderá mal. Actualiza los datos cada vez que cambien y revisa los chats de la primera semana.",
+   "Activarlo sin probarlo y sin definir cuándo te pasa el chat. Usa el modo de prueba y deja claro que reclamos, pagos y pedidos especiales pasen a ti."
+  ],
+  "fuentes": [
+   {
+    "nombre": "Ayuda de WhatsApp: How to set up Meta Business Agent",
+    "url": "https://faq.whatsapp.com/1153795669452207"
+   },
+   {
+    "nombre": "Ayuda de WhatsApp: Información acerca del uso de Meta Business Agent para chatear con clientes",
+    "url": "https://faq.whatsapp.com/291930066973116/?locale=es_LA"
+   },
+   {
+    "nombre": "WhatsApp Business: Agente de IA en la app",
+    "url": "https://www.whatsappbusiness.com/es-la/products/business-app-ai-agent/"
+   },
+   {
+    "nombre": "TechCrunch: Meta's AI agent for WhatsApp Business is now available globally",
+    "url": "https://techcrunch.com/2026/06/03/metas-ai-agent-for-whatsapp-business-is-now-available-globally/"
+   },
+   {
+    "nombre": "Meta para desarrolladores: precios de Meta Business Agent",
+    "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/non-template-messages/"
+   }
+  ],
+  "palabra": "INTELIGENTES",
+  "slug": "inteligentes",
+  "fecha": "2026-12-28",
+  "tema": "Cómo poner IA en WhatsApp Business: activa respuestas inteligentes en 3 pasos"
  }
 ]
