@@ -3480,5 +3480,78 @@
   "fecha": "2026-12-27",
   "tema": "Como usar Gemini para editar fotos",
   "video": "I2kGZ9AYt4w"
+ },
+ {
+  "titulo": "Crea y envía stickers de tu negocio en WhatsApp",
+  "resumen": "Convierte una foto de tu producto en un sticker con texto, desde WhatsApp en tu celular Android, sin bots ni apps extra.",
+  "para_quien": "Dueños de bodegas, tiendas, restaurantes y negocios de servicios que quieren que sus clientes recuerden su marca por WhatsApp.",
+  "tiempo": "5 minutos",
+  "costo": "Gratis",
+  "pasos": [
+   {
+    "titulo": "Actualiza WhatsApp en tu celular",
+    "detalle": "Abre Google Play Store, busca WhatsApp y toca Actualizar si aparece el botón. Los nombres de los botones pueden cambiar un poco según tu versión. Esta guía está basada en la ayuda oficial de WhatsApp para Android."
+   },
+   {
+    "titulo": "Elige una foto lista de tu producto",
+    "detalle": "Ten guardada en tu galería una foto clara de lo que vendes. Por ejemplo, el pan recién horneado de tu bodega, con buena luz y sin cosas de fondo que distraigan. Una foto nítida da un mejor sticker."
+   },
+   {
+    "titulo": "Abre un chat y toca el emoji",
+    "detalle": "Entra a cualquier chat, por ejemplo uno contigo mismo o con un familiar para probar. Toca el ícono de emoji, junto a la caja donde escribes. Después toca el ícono de Stickers."
+   },
+   {
+    "titulo": "Toca Crear y busca tu foto",
+    "detalle": "En el panel de stickers toca Crear. Luego toca Recientes, después Ver más y por último Fotos. Elige la foto del pan de tu bodega. La primera vez, WhatsApp puede pedirte permiso para ver tus fotos. Acepta para poder elegirlas."
+   },
+   {
+    "titulo": "Agrega texto con la letra T",
+    "detalle": "Toca la letra T para escribir sobre el sticker. Usa una frase corta y clara, como «Pan fresco hoy». Mientras menos palabras, más fácil se lee."
+   },
+   {
+    "titulo": "Envía el sticker con el avión",
+    "detalle": "Cuando te guste cómo quedó, toca el ícono de avión de papel para enviarlo al chat. Ya tienes tu sticker listo y gratis. Revisa que el texto se lea bien antes de mandarlo a tus clientes."
+   },
+   {
+    "titulo": "Pruébalo con un cliente de confianza",
+    "detalle": "Envía el sticker a un cliente frecuente o a tu lista de difusión. Úsalo cuando salga una tanda nueva de pan o cuando avises una promoción. Repite los pasos con otros productos, como leche, huevos o menú del día."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "WhatsApp para Android",
+    "para_que": "Crear y enviar el sticker desde la propia aplicación, sin bots ni apps extra.",
+    "precio": "Gratis"
+   },
+   {
+    "nombre": "Galería de tu celular",
+    "para_que": "Guardar las fotos de tus productos para convertirlas en stickers.",
+    "precio": "Gratis"
+   }
+  ],
+  "plantilla": "¡Hola! Hoy tenemos pan fresco recién salido del horno en la bodega. Pasa a recogerlo o escríbenos tu pedido por aquí. 🥖",
+  "errores": [
+   "Usar una foto borrosa u oscura: toma la foto con buena luz y de cerca antes de crear el sticker.",
+   "Escribir un texto muy largo: usa 2 o 3 palabras como «Pan fresco hoy» para que se lea en el chat.",
+   "No encontrar el botón Crear: actualiza WhatsApp desde Google Play, porque la ruta puede cambiar según la versión. Esta guía sigue la ayuda oficial de WhatsApp para Android."
+  ],
+  "fuentes": [
+   {
+    "nombre": "Ayuda oficial de WhatsApp: crear y enviar stickers",
+    "url": "https://faq.whatsapp.com/cxt/?lg=es&cmsid=1056840314992666"
+   },
+   {
+    "nombre": "Blog de WhatsApp: stickers personalizados",
+    "url": "https://blog.whatsapp.com/express-yourself-with-more-stickers?lang=es"
+   },
+   {
+    "nombre": "Xataka Android: crear stickers con tus fotos",
+    "url": "https://www.xatakandroid.com/tutoriales/como-crear-stickers-para-whatsapp-tus-propias-fotos"
+   }
+  ],
+  "palabra": "CELULAR",
+  "slug": "celular",
+  "fecha": "2026-12-28",
+  "tema": "Bot stickers para WhatsApp: crea y envía en 3 pasos desde tu celular"
  }
 ]
