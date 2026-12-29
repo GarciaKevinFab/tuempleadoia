@@ -3782,5 +3782,78 @@
   "slug": "clientes",
   "fecha": "2026-12-29",
   "tema": "Etiquetas WhatsApp Business 2026: organiza clientes en 3 pasos"
+ },
+ {
+  "titulo": "Envía GIF con movimiento a tus clientes por WhatsApp",
+  "resumen": "WhatsApp no anima los stickers que creas, pero sí te deja enviar GIF con movimiento en tres toques.",
+  "para_quien": "Dueños de bodegas, tiendas, restaurantes y negocios de servicios que atienden clientes por WhatsApp y quieren responder de forma más cercana.",
+  "tiempo": "5 minutos",
+  "costo": "Gratis",
+  "pasos": [
+   {
+    "titulo": "Actualiza WhatsApp en tu celular",
+    "detalle": "Entra a Play Store (Android) o App Store (iPhone) y revisa si WhatsApp tiene una actualización pendiente. Las opciones de GIF pueden verse un poco distintas según tu versión. Este paso es opcional si ya tienes la última."
+   },
+   {
+    "titulo": "Abre el chat de tu cliente",
+    "detalle": "Entra a WhatsApp y toca la conversación con el cliente al que quieres responder. Puede ser alguien que te pidió precios o que ya te compró."
+   },
+   {
+    "titulo": "Toca el ícono de stickers y luego GIF",
+    "detalle": "Toca el ícono de stickers, junto a la caja donde escribes. Dentro de ese panel, elige la opción GIF. Según WhatsApp, el proceso es el mismo en Android y iPhone, aunque los íconos pueden cambiar un poco."
+   },
+   {
+    "titulo": "Busca con la lupa",
+    "detalle": "Toca la lupa y escribe una palabra sencilla, como gracias. Verás varios GIF con movimiento. En una bodega, prueba escribir oferta."
+   },
+   {
+    "titulo": "Mira el GIF antes de enviarlo",
+    "detalle": "Mantén pulsado el GIF que te guste para verlo en grande antes de mandarlo. Así confirmas que el mensaje es el correcto y que no lleva nada que no quieras mostrar a tu cliente."
+   },
+   {
+    "titulo": "Toca el GIF para enviarlo",
+    "detalle": "Cuando estés seguro, toca el GIF para enviarlo. Tu cliente lo recibirá con movimiento. Según tu versión, puede que debas tocar un botón de enviar después de abrirlo."
+   },
+   {
+    "titulo": "Guarda tus GIF favoritos",
+    "detalle": "Dentro del chat, mantén pulsado un GIF y toca la estrella para añadirlo a tus favoritos. Así los tienes a la mano la próxima vez que quieras agradecer o avisar de una oferta."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "WhatsApp (Android o iPhone)",
+    "para_que": "Buscar y enviar GIF con movimiento dentro del chat, con la lupa y los favoritos.",
+    "precio": "Gratis (los datos móviles los cobra tu operador)"
+   },
+   {
+    "nombre": "WhatsApp Business",
+    "para_que": "Atender clientes desde tu negocio con la misma opción de GIF en el chat. Verifica en tu app que te aparezca igual.",
+    "precio": "Gratis, revisa el precio actual de funciones extra"
+   }
+  ],
+  "plantilla": "Hola, [nombre del cliente]. Gracias por tu compra en [nombre de tu negocio]. Aquí te dejo un saludo con movimiento. [Envía aquí un GIF buscado con la palabra: gracias]. Si necesitas algo más, escríbeme. Mañana tenemos oferta en [producto, por ejemplo: gaseosas de 3 litros].",
+  "errores": [
+   "Esperar que un sticker creado desde tu foto se mueva: los stickers creados en la app son estáticos. Para movimiento, usa la opción GIF.",
+   "Enviar un GIF sin verlo antes: mantén pulsado para previsualizarlo y evita mandar uno que no va con tu mensaje.",
+   "Usar GIF en todos los mensajes: úsalos de vez en cuando, para agradecer o avisar una oferta. En consultas serias, responde con texto claro."
+  ],
+  "fuentes": [
+   {
+    "nombre": "Ayuda oficial de WhatsApp: Cómo enviar GIF",
+    "url": "https://faq.whatsapp.com/674208810641277/?locale=es_LA"
+   },
+   {
+    "nombre": "Ayuda oficial de WhatsApp: Cómo crear GIF",
+    "url": "https://faq.whatsapp.com/672556768144229/?cms_platform=iphone&locale=es_LA"
+   },
+   {
+    "nombre": "MacMagazine: buscar y enviar GIF en WhatsApp (iPhone, 2022)",
+    "url": "https://macmagazine.com.br/post/2022/05/11/whatsapp-como-buscar-e-enviar-gifs-nativamente-iphone-mac-e-web/"
+   }
+  ],
+  "palabra": "MOVIMIENTO",
+  "slug": "movimiento",
+  "fecha": "2026-12-29",
+  "tema": "Cómo hacer stickers WhatsApp con movimiento: envíalos en 3 pasos"
  }
 ]
