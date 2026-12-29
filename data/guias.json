@@ -3855,5 +3855,91 @@
   "slug": "movimiento",
   "fecha": "2026-12-29",
   "tema": "Cómo hacer stickers WhatsApp con movimiento: envíalos en 3 pasos"
+ },
+ {
+  "titulo": "Logo para tu negocio con IA en Canva, gratis y desde el celular",
+  "resumen": "Crea el logo de tu bodega, tienda o negocio con Dream Lab de Canva desde tu celular, sin pagar y sin saber diseño.",
+  "para_quien": "Para dueños de bodegas, tiendas, restaurantes y negocios de servicios que no tienen logo y quieren uno propio en minutos.",
+  "tiempo": "15 a 20 minutos",
+  "costo": "Gratis con cupo limitado de IA (Canva Pro es opcional; desde unos US$ 15 al mes según el país, revisa el precio actual)",
+  "pasos": [
+   {
+    "titulo": "Descarga e inicia sesión en Canva",
+    "detalle": "Instala la app de Canva desde Play Store o App Store. Entra con tu correo, tu cuenta de Google o tu cuenta de Facebook. La cuenta gratis alcanza para esta guía."
+   },
+   {
+    "titulo": "Piensa en tu negocio antes de generar",
+    "detalle": "Anota en una línea qué vendes, tu color principal y qué dibujo te representa. Ejemplo: bodega «Don Lucho», color verde, una canasta. Con esto tu descripción sale clara y gastas menos intentos."
+   },
+   {
+    "titulo": "Abre Dream Lab desde la pantalla de inicio",
+    "detalle": "En la pantalla de inicio de la app toca «Más» y luego elige «Dream Lab». Es la herramienta de Canva que crea imágenes a partir de lo que escribes. Si no ves la opción, actualiza la app o revisa el menú, porque Canva cambia la pantalla con frecuencia."
+   },
+   {
+    "titulo": "Escribe la descripción de tu logo",
+    "detalle": "En el cuadro de texto pega tu descripción (abajo te dejo una lista para copiar) y toca el botón para generar. Cada pedido crea hasta cuatro opciones. Dream Lab funciona mejor con indicaciones en inglés, pero puedes escribir en español."
+   },
+   {
+    "titulo": "Elige tu favorita o ajusta y repite",
+    "detalle": "Mira las opciones y quédate con la más simple y fácil de leer. Si no te convence, cambia una o dos palabras, como el color o el dibujo, y genera otra vez. Recuerda que cada intento gasta parte de tu cupo gratis de IA."
+   },
+   {
+    "titulo": "Ábrela en el editor y añade el nombre",
+    "detalle": "Abre la imagen elegida en el editor de Canva. Añade un cuadro de texto con el nombre de tu negocio. Así el nombre queda editable y sale bien escrito, porque la IA suele fallar con las letras. Elige una letra grande y fácil de leer."
+   },
+   {
+    "titulo": "Descarga tu logo",
+    "detalle": "Toca el botón de compartir o descargar y elige PNG. Para un logo, el PNG puede guardarse con fondo transparente, que es útil si tienes Canva Pro; revisa en la app qué opciones te aparecen. Guarda el archivo en tu celular y haz una copia en Google Drive."
+   },
+   {
+    "titulo": "Pruébalo en tu negocio",
+    "detalle": "Ponlo de foto de perfil en WhatsApp Business e Instagram. Úsalo también en tus carteles, bolsas y menú. Mira cómo se ve en tamaño pequeño: si no se lee, vuelve al paso 5 y simplifícalo."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "Canva (app móvil) con Dream Lab",
+    "para_que": "Generar el logo con IA, añadir el nombre y descargarlo",
+    "precio": "Gratis con cupo limitado de IA. Canva Pro cuesta alrededor de US$ 15 al mes en varios países y da más cupo de IA. El precio cambia según el país, revisa el precio actual en canva.com/es_419/precios"
+   },
+   {
+    "nombre": "WhatsApp Business",
+    "para_que": "Usar tu logo como foto de perfil del negocio",
+    "precio": "Gratis"
+   },
+   {
+    "nombre": "Google Drive",
+    "para_que": "Guardar una copia de tu logo para no perderlo",
+    "precio": "Gratis con espacio limitado"
+   }
+  ],
+  "plantilla": "Logo simple de bodega con canasta verde, estilo plano, fondo blanco, pocos colores, sin texto. (En inglés, por si quieres probarlo: Simple flat logo for a small neighborhood grocery store in Peru, green basket icon, white background, minimal, no text.)",
+  "errores": [
+   "Pedir que la IA escriba el nombre del negocio: suele salir con letras mal formadas. Genera el logo sin texto y añade el nombre tú mismo con un cuadro de texto en el editor.",
+   "Describir demasiadas cosas a la vez: si pides canasta, frutas, sol y fondo de colores, el logo sale recargado. Pide un solo dibujo, uno o dos colores y fondo blanco.",
+   "Gastar todo el cupo gratis en un solo día: cada intento consume IA y el cupo es limitado. Piensa bien tu descripción antes de generar, y si se acaba, espera a que se renueve o prueba otro día."
+  ],
+  "fuentes": [
+   {
+    "nombre": "Canva: Generar imagen, video o audio con Dream Lab (Ayuda oficial)",
+    "url": "https://www.canva.com/help/generate-with-dreamlab/"
+   },
+   {
+    "nombre": "Canva: Generador de logos con IA",
+    "url": "https://www.canva.com/ai-logo-generator/"
+   },
+   {
+    "nombre": "Canva: Creador de logos",
+    "url": "https://www.canva.com/create/logos/"
+   },
+   {
+    "nombre": "Canva: Precios (Latinoamérica)",
+    "url": "https://www.canva.com/es_419/precios/"
+   }
+  ],
+  "palabra": "CREALO",
+  "slug": "crealo",
+  "fecha": "2026-12-29",
+  "tema": "Cómo hacer un logo con IA en Canva: créalo gratis en 3 pasos desde el celular"
  }
 ]
