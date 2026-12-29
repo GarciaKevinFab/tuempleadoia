@@ -3710,5 +3710,77 @@
   "fecha": "2026-12-28",
   "tema": "Cómo poner IA en WhatsApp Business: activa respuestas inteligentes en 3 pasos",
   "video": "kvqciOb31JI"
+ },
+ {
+  "titulo": "Etiquetas en WhatsApp Business: ordena clientes en 3 pasos",
+  "resumen": "Crea listas (antes llamadas etiquetas) en WhatsApp Business y asígnalas a tus chats para encontrar a cada cliente en segundos.",
+  "para_quien": "Para dueños de bodegas, tiendas, restaurantes y negocios de servicios en Perú que atienden clientes por WhatsApp Business.",
+  "tiempo": "10 minutos",
+  "costo": "Gratis (la app WhatsApp Business no cobra por usar listas o etiquetas)",
+  "pasos": [
+   {
+    "titulo": "Confirma que usas WhatsApp Business",
+    "detalle": "Las listas y etiquetas existen solo en la app WhatsApp Business, no en el WhatsApp normal. Si tu ícono es una «B» sobre fondo verde, vas bien. Actualiza la app desde Play Store o App Store."
+   },
+   {
+    "titulo": "Entra a Herramientas y toca Listas",
+    "detalle": "Abre WhatsApp Business y busca el menú Herramientas. Ahí toca Listas. Ojo: WhatsApp está cambiando el nombre de «Etiquetas» a «Listas» poco a poco. Si tu cuenta aún no tiene el cambio, verás «Etiquetas» y los pasos son parecidos."
+   },
+   {
+    "titulo": "Toca Añadir lista nueva",
+    "detalle": "Dentro de Listas, toca Añadir lista nueva. Los textos de los botones pueden variar un poco según la versión de tu app. Si ves «Añadir etiqueta nueva», es lo mismo."
+   },
+   {
+    "titulo": "Escribe un nombre claro y crea la lista",
+    "detalle": "Escribe un nombre corto que entiendas de un vistazo, como «Pedido pendiente». Luego toca Crear lista. Para una bodega en Lima, otras listas útiles son «Pagado», «Por entregar» y «Cliente frecuente»."
+   },
+   {
+    "titulo": "Añade un chat a la lista",
+    "detalle": "En tu lista de chats, mantén presionado el chat de un cliente. Toca Añadir a la lista y elige la lista que creaste. Si te sale una opción para confirmar, tócala para guardar."
+   },
+   {
+    "titulo": "Prueba con tus 5 clientes más recientes",
+    "detalle": "Ejemplo: Rosa te escribe a las 8 a. m. pidiendo 2 gaseosas y 1 bolsa de arroz. La pones en «Pedido pendiente». Cuando le entregas y te paga Yape, la cambias a «Pagado». Así no revisas chat por chat al final del día."
+   },
+   {
+    "titulo": "Filtra por lista para encontrar clientes",
+    "detalle": "Usa las listas para ver solo los chats de cada grupo, por ejemplo todos los «Pedido pendiente». Hazlo cada mañana y cada noche. Si no ves el filtro, revisa que tu app esté actualizada, porque el despliegue es gradual."
+   },
+   {
+    "titulo": "Mantén tus listas simples",
+    "detalle": "Empieza con 3 a 5 listas. Si creas demasiadas, te confundes y dejas de usarlas. Revisa cada semana y quita las que no uses."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "WhatsApp Business (Android o iPhone)",
+    "para_que": "Crear listas y asignarlas a los chats de tus clientes",
+    "precio": "Gratis"
+   }
+  ],
+  "plantilla": "Mis listas para WhatsApp Business (copia y adapta a tu negocio):\n1. Pedido pendiente: el cliente pidió y aún no le entrego.\n2. Por cobrar: ya entregué y falta que pague (Yape, Plin o efectivo).\n3. Pagado: entrega y pago listos.\n4. Cliente frecuente: compra cada semana o más.\n5. Consulta: preguntó precios y aún no compra.\nRutina diaria: en la mañana reviso «Pedido pendiente». En la noche reviso «Por cobrar».",
+  "errores": [
+   "Crear demasiadas listas al inicio. Empieza con 3 a 5 y agrega más solo si de verdad las necesitas.",
+   "Buscar «Listas» y no encontrarlas porque tu app todavía dice «Etiquetas». WhatsApp hace el cambio de forma gradual, así que usa el menú que veas y actualiza la app.",
+   "Olvidar cambiar al cliente de lista cuando avanza su pedido. Cada vez que entregues o cobres, mueve el chat a la lista que corresponde."
+  ],
+  "fuentes": [
+   {
+    "nombre": "Ayuda oficial de WhatsApp Business (Android): Cómo usar las etiquetas",
+    "url": "https://faq.whatsapp.com/es/android/26000102/"
+   },
+   {
+    "nombre": "Ayuda oficial de WhatsApp Business",
+    "url": "https://faq.whatsapp.com/3398508707096369"
+   },
+   {
+    "nombre": "WhatsApp Business: organizarse con listas y respuestas rápidas",
+    "url": "https://whatsappbusiness.com/es-la/resources/resource-library/staying-organized-smb-using-lists-quick-replies/"
+   }
+  ],
+  "palabra": "CLIENTES",
+  "slug": "clientes",
+  "fecha": "2026-12-29",
+  "tema": "Etiquetas WhatsApp Business 2026: organiza clientes en 3 pasos"
  }
 ]
