@@ -4086,5 +4086,86 @@
   "slug": "configurar",
   "fecha": "2026-12-30",
   "tema": "Cómo configurar WhatsApp Business para respuesta automática"
+ },
+ {
+  "titulo": "Haz el inventario de tu bodega con una foto y ChatGPT",
+  "resumen": "Aprende a sacar una tabla de producto y cantidad de tu estante usando solo una foto y ChatGPT.",
+  "para_quien": "Dueños de bodegas, tiendas y pequeños negocios que quieren ordenar su stock sin usar programas complicados.",
+  "tiempo": "15 minutos",
+  "costo": "Gratis con límites de uso. Los planes de pago cambian de precio, así que revisa el precio actual en chatgpt.com/pricing.",
+  "pasos": [
+   {
+    "titulo": "Ordena el estante antes de la foto",
+    "detalle": "Acomoda los productos con las etiquetas hacia el frente. Deja un solo tipo de producto por espacio, sin cajas tapando a otras. Esto ayuda a que ChatGPT lea mejor."
+   },
+   {
+    "titulo": "Toma una foto clara de un estante",
+    "detalle": "Hazla con buena luz y sin movimiento. Mejor una foto por estante que una sola de toda la bodega. Los formatos aceptados son PNG, JPEG y GIF sin animación, de hasta 20 MB por imagen."
+   },
+   {
+    "titulo": "Abre ChatGPT y sube la foto",
+    "detalle": "En la app del celular, toca el ícono más (+) junto a la zona donde escribes. Elige Agregar fotos y archivos y selecciona tu foto. Las imágenes están disponibles en el plan gratuito, con límites de uso."
+   },
+   {
+    "titulo": "Pide la tabla con un mensaje claro",
+    "detalle": "Escribe qué tipo de negocio tienes y qué columnas quieres. Por ejemplo: «Soy una bodega. Haz una tabla con producto y cantidad de lo que ves». Puedes usar el mensaje de la plantilla de esta guía."
+   },
+   {
+    "titulo": "Revisa la tabla contra tu estante",
+    "detalle": "Compara cada fila con lo que tienes a la vista. ChatGPT puede dar conteos aproximados, sobre todo si hay productos apilados o tapados. Anota lo que no coincida."
+   },
+   {
+    "titulo": "Corrige con mensajes cortos",
+    "detalle": "Escribe los cambios tal como se los dirías a un empleado. Por ejemplo: «Agrega dos cajas de arroz» o «Cambia las latas de atún a 12». Pide la tabla actualizada después de cada cambio."
+   },
+   {
+    "titulo": "Repite con los demás estantes",
+    "detalle": "Sube la foto del siguiente estante en el mismo chat. Pide que junte todo en una sola tabla. Si ves que el chat se confunde, abre uno nuevo y pega la tabla anterior."
+   },
+   {
+    "titulo": "Guarda tu inventario",
+    "detalle": "Si ves un botón de descarga en la esquina de la tabla, el archivo sale en formato CSV, que se abre con Excel. Si no aparece, selecciona la tabla, cópiala y pégala en Excel o Google Sheets. Guarda el archivo con la fecha."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "ChatGPT (app o web)",
+    "para_que": "Leer la foto del estante, armar la tabla y aplicar tus correcciones.",
+    "precio": "Gratis con límites de uso. Los planes de pago van desde unos US$ 8 al mes (Go) y US$ 20 al mes (Plus) según OpenAI, más impuestos en Perú. Los precios pueden cambiar, revisa el precio actual en chatgpt.com/pricing."
+   },
+   {
+    "nombre": "Excel o Google Sheets",
+    "para_que": "Guardar y seguir usando tu tabla de inventario.",
+    "precio": "Google Sheets es gratis con cuenta de Google. Excel depende de tu licencia, revisa el precio actual."
+   }
+  ],
+  "plantilla": "Soy una bodega en Lima. Esta foto es de mi estante de abarrotes. Haz una tabla con tres columnas: producto, cantidad y observaciones. Cuenta solo lo que se ve con claridad. Si un producto está tapado o no estás seguro de la cantidad, escribe «revisar» en observaciones. Usa nombres simples como arroz, aceite, fideos, azúcar, atún en lata.",
+  "errores": [
+   "Subir una foto borrosa, oscura o de lejos: ChatGPT se equivoca al leer o contar. Toma una foto por estante, con buena luz y de cerca.",
+   "Creer que los conteos son exactos: ChatGPT puede dar cantidades aproximadas, sobre todo con productos apilados. Revisa la tabla contra tu estante y corrige con un mensaje antes de usarla.",
+   "Subir demasiadas fotos de golpe en el plan gratuito: hay límites de uso y de subida de archivos, y ChatGPT te avisa cuando los alcanzas. Sube primero tus estantes más importantes y sigue más tarde, o revisa los límites actuales en la ayuda de OpenAI."
+  ],
+  "fuentes": [
+   {
+    "nombre": "Ayuda OpenAI: preguntas frecuentes sobre entradas de imágenes en ChatGPT",
+    "url": "https://help.openai.com/es-es/articles/8400551-chatgpt-image-inputs-faq"
+   },
+   {
+    "nombre": "Ayuda OpenAI: preguntas frecuentes sobre el nivel gratuito de ChatGPT",
+    "url": "https://help.openai.com/es-419/articles/9275245-preguntas-frecuentes-sobre-el-nivel-gratuito-de-chatgpt"
+   },
+   {
+    "nombre": "Ayuda OpenAI: extraer información con el análisis de datos de ChatGPT",
+    "url": "https://help.openai.com/es-419/articles/9213685-extracting-insights-with-chatgpt-data-analysis"
+   },
+   {
+    "nombre": "OpenAI: presentación de ChatGPT Go",
+    "url": "https://openai.com/es-ES/index/introducing-chatgpt-go/"
+   }
+  ],
+  "palabra": "INVENTARIO",
+  "slug": "inventario",
+  "fecha": "2026-12-30",
+  "tema": "Cómo hacer un inventario con IA"
  }
 ]
