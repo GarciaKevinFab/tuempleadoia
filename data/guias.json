@@ -4018,5 +4018,73 @@
   "slug": "hacer",
   "fecha": "2026-12-30",
   "tema": "Cómo hacer catálogo en WhatsApp Business"
+ },
+ {
+  "titulo": "Respuesta automática en WhatsApp Business fuera de horario",
+  "resumen": "Aprende a activar el mensaje de ausencia de WhatsApp Business para que tus clientes reciban respuesta cuando tu negocio está cerrado.",
+  "para_quien": "Dueños de bodegas, tiendas, restaurantes y negocios de servicios en Perú que atienden clientes por WhatsApp Business.",
+  "tiempo": "10 minutos",
+  "costo": "Gratis (la función viene incluida en la app; se necesita internet en el celular)",
+  "pasos": [
+   {
+    "titulo": "Define primero tu horario de atención",
+    "detalle": "En WhatsApp Business toca los tres puntos (más opciones), entra en Herramientas para la empresa y luego en Perfil de empresa. Toca el campo de horario comercial y elige una opción: Abierto en horas concretas, Siempre abierto o Solo con cita. Toca Guardar. Sin este paso no podrás usar la opción Fuera del horario comercial."
+   },
+   {
+    "titulo": "Abre Herramientas y Mensaje de ausencia",
+    "detalle": "En la app, ve a la pestaña Herramientas y toca Mensaje de ausencia. Ahí está todo lo que necesitas para configurar la respuesta automática."
+   },
+   {
+    "titulo": "Activa Enviar mensaje de ausencia",
+    "detalle": "Enciende el interruptor Enviar mensaje de ausencia. Mientras esté apagado, tus clientes no recibirán ninguna respuesta automática."
+   },
+   {
+    "titulo": "Escribe el texto de tu mensaje",
+    "detalle": "Toca el mensaje para editarlo y escribe tu texto. Usa frases cortas: quién eres, cuándo abres y cómo pueden dejar su pedido. Ejemplo: Hola, somos Bodega Lupita. Abrimos mañana a las 8 a. m. Déjanos tu pedido y te respondemos apenas abramos. Luego toca OK."
+   },
+   {
+    "titulo": "Elige cuándo se envía el mensaje",
+    "detalle": "En la sección de programación (Programar) elige una opción: Enviar siempre, Horario personalizado o Fuera del horario comercial. Para la mayoría de negocios conviene Fuera del horario comercial. El nombre exacto de esta pantalla puede variar según tu versión de la app."
+   },
+   {
+    "titulo": "Revisa a quién se lo envías",
+    "detalle": "En Destinatarios puedes elegir: Todos, Los que no están en tu libreta de contactos, Todos excepto a… o Enviar solo a… Una buena opción para una tienda es Todos, excepto a… y excluir a familiares y proveedores."
+   },
+   {
+    "titulo": "Guarda y prueba con otro celular",
+    "detalle": "Toca Guardar. Luego pídele a un familiar que te escriba desde otro número cuando estés fuera de horario y comprueba que llegue tu mensaje. Tu celular debe tener internet activo para que se envíe."
+   },
+   {
+    "titulo": "Revisa el mensaje cada cierto tiempo",
+    "detalle": "Actualiza el texto si cambias tu horario, tienes feriados o promociones. Según la ayuda oficial, si activas los eventos automáticos o Meta Business Agent (IA), algunas funciones como el mensaje de ausencia pueden verse afectadas. Revísalo si usas esas opciones."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "WhatsApp Business (app)",
+    "para_que": "Configurar el mensaje de ausencia, el horario comercial y el perfil de tu negocio.",
+    "precio": "Gratis. Revisa el precio actual de funciones adicionales dentro de la app."
+   }
+  ],
+  "plantilla": "Hola 👋, gracias por escribir a Bodega Lupita. Ahora estamos cerrados. Abrimos mañana a las 8:00 a. m. Si quieres hacer un pedido, déjanos tu nombre, qué necesitas y tu dirección en el mensaje. Te respondemos apenas abramos. ¡Gracias!",
+  "errores": [
+   "No definir el horario en el perfil de empresa: la opción Fuera del horario comercial no aparece. Configura primero el horario en Perfil de empresa y guárdalo.",
+   "Dejar el celular sin internet: el mensaje de ausencia solo se envía si el teléfono tiene conexión activa. Mantén datos o Wi-Fi encendidos.",
+   "Enviar el mensaje a todos sin revisar: puedes responderle a familia o proveedores sin querer. Revisa Destinatarios y excluye a esos contactos."
+  ],
+  "fuentes": [
+   {
+    "nombre": "WhatsApp Ayuda: Cómo usar los mensajes de ausencia",
+    "url": "https://faq.whatsapp.com/2565868990219715/?cms_platform=android&locale=es_LA"
+   },
+   {
+    "nombre": "WhatsApp Ayuda: Cómo editar tu perfil de empresa",
+    "url": "https://faq.whatsapp.com/665179381840568/?locale=es_LA&cms_platform=android"
+   }
+  ],
+  "palabra": "CONFIGURAR",
+  "slug": "configurar",
+  "fecha": "2026-12-30",
+  "tema": "Cómo configurar WhatsApp Business para respuesta automática"
  }
 ]
