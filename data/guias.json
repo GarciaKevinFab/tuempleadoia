@@ -3944,5 +3944,79 @@
   "fecha": "2026-12-29",
   "tema": "Cómo hacer un logo con IA en Canva: créalo gratis en 3 pasos desde el celular",
   "video": "OVrbxg4AWJM"
+ },
+ {
+  "titulo": "Cómo hacer tu catálogo en WhatsApp Business paso a paso",
+  "resumen": "Sube tus productos con foto y precio a WhatsApp Business para que tus clientes los vean en un solo lugar, sin mandar fotos sueltas.",
+  "para_que": "",
+  "para_quien": "Dueños de bodegas, tiendas, restaurantes y negocios de servicios en Perú que ya atienden clientes por WhatsApp.",
+  "tiempo": "20 minutos",
+  "costo": "Gratis (la función de catálogo es gratuita en WhatsApp Business)",
+  "pasos": [
+   {
+    "titulo": "Instala WhatsApp Business",
+    "detalle": "Descarga la app WhatsApp Business desde la tienda de tu celular y registra el número de tu negocio. Si ya la usas, sigue al paso 2."
+   },
+   {
+    "titulo": "Entra a Herramientas y toca Catálogo",
+    "detalle": "Abre WhatsApp Business y busca la pestaña Herramientas. Toca Catálogo. Según tu versión de la app, la ruta puede variar un poco: también puede estar en Configuración > Herramientas para la empresa > Catálogo."
+   },
+   {
+    "titulo": "Toca Añadir un artículo nuevo",
+    "detalle": "Elige subir fotos desde tu galería o tomarlas con la cámara. Puedes subir hasta 10 imágenes o videos por artículo. Un video puede pesar hasta 50 MB. Usa fotos claras y con buena luz. El texto exacto del botón puede cambiar según la versión de tu app."
+   },
+   {
+    "titulo": "Escribe el nombre del producto",
+    "detalle": "Usa un nombre corto y claro, como lo diría tu cliente. Ejemplo para una bodega: «Arroz costeño 5 kg»."
+   },
+   {
+    "titulo": "Elige el País de origen",
+    "detalle": "Este dato es obligatorio. Selecciona el país donde se hizo el producto. Por ejemplo, Perú para un arroz nacional. Si no lo eliges, no podrás guardar."
+   },
+   {
+    "titulo": "Agrega el precio y otros datos",
+    "detalle": "El precio es opcional, pero ayuda mucho a que tus clientes compren. Puedes poner también precio de oferta, descripción, enlace y código del producto. Escribe el precio en soles, por ejemplo S/ 24.50."
+   },
+   {
+    "titulo": "Toca Guardar y espera la aprobación",
+    "detalle": "Toca Guardar. Los clientes solo verán el artículo después de que WhatsApp lo apruebe. Mientras está pendiente o si lo rechazan, no se muestra."
+   },
+   {
+    "titulo": "Comparte tu catálogo con clientes",
+    "detalle": "Toca un artículo y elige enviarlo a un chat, publicarlo en tu estado o copiar el enlace. Si un producto se agota, ábrelo, toca más opciones, Editar y activa «Ocultar este artículo». Luego toca Guardar."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "WhatsApp Business (app)",
+    "para_que": "Crear y administrar tu catálogo de productos o servicios.",
+    "precio": "Gratis"
+   },
+   {
+    "nombre": "Cámara de tu celular",
+    "para_que": "Tomar las fotos de tus productos con buena luz.",
+    "precio": "Gratis (ya la tienes)"
+   }
+  ],
+  "plantilla": "¡Hola! Gracias por escribir a Bodega Don Lucho. 😊 Mira todos nuestros productos con precio en nuestro catálogo de WhatsApp: [pega aquí el enlace de tu catálogo]. Si quieres algo, dime el nombre y la cantidad, por ejemplo: «2 Arroz costeño 5 kg». Te confirmo el total y la hora de entrega. ¡Estamos para servirte!",
+  "errores": [
+   "Dejar vacío el País de origen: es obligatorio, así que elígelo antes de tocar Guardar o no se guardará el artículo.",
+   "Esperar que el producto aparezca al instante: WhatsApp debe aprobarlo primero, así que súbelo con tiempo y revisa que no esté pendiente o rechazado.",
+   "Conectar un catálogo de Meta sin saberlo: si lo haces, tu catálogo de WhatsApp Business existente se archiva y los clientes no lo ven. Además, ya no podrás editarlo desde la app, así que decide antes cuál usar."
+  ],
+  "fuentes": [
+   {
+    "nombre": "WhatsApp: Cómo crear y mantener un catálogo (Android)",
+    "url": "https://faq.whatsapp.com/833697274483076/?locale=es_LA&cms_platform=android"
+   },
+   {
+    "nombre": "WhatsApp: Cómo compartir los enlaces a los catálogos",
+    "url": "https://faq.whatsapp.com/487917009931629/?cms_platform=web&locale=es_LA"
+   }
+  ],
+  "palabra": "HACER",
+  "slug": "hacer",
+  "fecha": "2026-12-30",
+  "tema": "Cómo hacer catálogo en WhatsApp Business"
  }
 ]
