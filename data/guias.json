@@ -4336,5 +4336,87 @@
   "slug": "negocio",
   "fecha": "2026-12-31",
   "tema": "Cómo configurar WhatsApp Business para negocio"
+ },
+ {
+  "titulo": "Menú digital con fotos y precios en WhatsApp Business",
+  "resumen": "Crea el catálogo de tu restaurante en WhatsApp Business y compártelo con un enlace para que tus clientes vean tu menú cuando quieran.",
+  "para_quien": "Para dueños de restaurantes, bodegas, tiendas o negocios de servicios en Perú que ya atienden por WhatsApp y quieren mostrar sus productos con fotos y precios.",
+  "tiempo": "20 a 30 minutos",
+  "costo": "Gratis (el catálogo no tiene costo en WhatsApp Business; solo gastas tus datos o tu internet)",
+  "pasos": [
+   {
+    "titulo": "Instala WhatsApp Business",
+    "detalle": "Descarga la app WhatsApp Business desde la tienda de tu celular. Regístrala con el número de tu negocio y completa el nombre y la descripción de tu local."
+   },
+   {
+    "titulo": "Prepara las fotos de tus platos",
+    "detalle": "Toma una foto por plato con buena luz, cerca de una ventana y con el plato limpio. Anota también el nombre y el precio exacto de cada uno. Ejemplo: Lomo saltado, S/ 22."
+   },
+   {
+    "titulo": "Abre el Catálogo en Herramientas",
+    "detalle": "En WhatsApp Business entra a la pestaña Herramientas y toca Catálogo. Ahí aparecerán tus productos. Si es tu primera vez, la lista estará vacía."
+   },
+   {
+    "titulo": "Toca Agregar nuevo artículo",
+    "detalle": "Toca Agregar nuevo artículo y sube la foto del plato desde tu galería. Escribe el nombre, por ejemplo Lomo saltado, y el precio. Si la app te pide otros datos, como País de origen, complétalos. Esto puede variar según tu cuenta."
+   },
+   {
+    "titulo": "Agrega la descripción y guarda",
+    "detalle": "Si quieres, escribe una descripción corta, como «Lomo de res con papas fritas y arroz». Toca Guardar o Añadir al catálogo. Repite el proceso con cada plato de tu carta."
+   },
+   {
+    "titulo": "Espera la aprobación de WhatsApp",
+    "detalle": "WhatsApp revisa las imágenes antes de mostrar los artículos a tus clientes. Si ves un signo de exclamación rojo junto a una foto, fue rechazada. Cámbiala por otra más clara y sin textos ni promociones."
+   },
+   {
+    "titulo": "Comparte el enlace de tu catálogo",
+    "detalle": "En Catálogo toca Compartir enlace. Puedes enviarlo por WhatsApp o copiarlo y pegarlo en tu estado, en Facebook o en Instagram. También puedes abrir un chat y tocar el ícono para adjuntar, luego Catálogo, para enviarlo ahí."
+   },
+   {
+    "titulo": "Mantén tu menú al día",
+    "detalle": "Cuando cambie un precio, abre el artículo y edítalo. Si un plato se agota, ábrelo, toca más opciones y elige Ocultar. Así tus clientes no piden algo que no tienes."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "WhatsApp Business",
+    "para_que": "Crear el catálogo con fotos, nombres y precios, y compartir el enlace",
+    "precio": "Gratis"
+   },
+   {
+    "nombre": "Cámara de tu celular",
+    "para_que": "Tomar las fotos de tus platos o productos",
+    "precio": "Gratis (ya la tienes)"
+   },
+   {
+    "nombre": "Bloc de notas del celular",
+    "para_que": "Ordenar nombres, precios y descripciones antes de subirlos",
+    "precio": "Gratis"
+   }
+  ],
+  "plantilla": "¡Hola! 👋 Te comparto la carta digital de [Nombre de tu restaurante]. Aquí puedes ver nuestros platos con fotos y precios: [pega aquí el enlace del catálogo]. Cuando elijas, escríbenos el plato, la cantidad y tu dirección. Atendemos de [hora] a [hora]. ¡Gracias por preferirnos! 🍽️",
+  "errores": [
+   "Subir fotos oscuras o borrosas. Toma cada foto con luz natural, de cerca y con el plato limpio, para que se vea apetitoso.",
+   "Dejar precios viejos en el catálogo. Revisa tu menú cada semana o cuando cambie un costo, y edita el precio en el artículo.",
+   "No revisar si WhatsApp aprobó los artículos. Si ves un signo de exclamación rojo en una foto, cámbiala por otra sin textos ni promociones y vuelve a guardar."
+  ],
+  "fuentes": [
+   {
+    "nombre": "WhatsApp: Cómo crear y mantener un catálogo",
+    "url": "https://faq.whatsapp.com/833697274483076/?locale=es_LA&cms_platform=android"
+   },
+   {
+    "nombre": "WhatsApp: Cómo compartir los enlaces a los catálogos",
+    "url": "https://faq.whatsapp.com/487917009931629/?locale=es_LA"
+   },
+   {
+    "nombre": "WhatsApp: Cómo compartir productos o servicios con los clientes",
+    "url": "https://faq.whatsapp.com/501451005213099/?locale=es_LA&cms_platform=iphone"
+   }
+  ],
+  "palabra": "DIGITAL",
+  "slug": "digital",
+  "fecha": "2026-12-31",
+  "tema": "Cómo hacer menú digital"
  }
 ]
