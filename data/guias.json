@@ -4264,5 +4264,77 @@
   "slug": "responder",
   "fecha": "2026-12-31",
   "tema": "Gemini podría responder tus preguntas sin conexión a internet: la novedad que prepara Google - Infobae"
+ },
+ {
+  "titulo": "Mensaje de ausencia en WhatsApp Business: guía paso a paso",
+  "resumen": "Configura una vez el mensaje de ausencia y tus clientes recibirán respuesta aunque tu negocio esté cerrado.",
+  "para_quien": "Dueños de bodegas, tiendas, restaurantes y negocios de servicios que ya usan WhatsApp Business y quieren responder fuera de horario.",
+  "tiempo": "10 minutos",
+  "costo": "Gratis",
+  "pasos": [
+   {
+    "titulo": "Revisa que tengas WhatsApp Business",
+    "detalle": "Abre la app y confirma que es WhatsApp Business, la que tiene una letra B en el ícono. Si usas el WhatsApp normal, descarga WhatsApp Business desde la tienda de tu celular. Necesitas conexión a internet activa para que los mensajes se envíen."
+   },
+   {
+    "titulo": "Define tu horario en el perfil",
+    "detalle": "Entra al perfil de tu empresa y completa tu horario de atención. Por ejemplo, una bodega abre de lunes a sábado de 8 a. m. a 8 p. m. Sin este paso, la opción Fuera del horario comercial no aparece más adelante."
+   },
+   {
+    "titulo": "Entra a la pestaña Herramientas",
+    "detalle": "En la pantalla principal de WhatsApp Business, abre la pestaña Herramientas. Ahí están las funciones para atender clientes. Toca la opción Mensaje de ausencia."
+   },
+   {
+    "titulo": "Activa Enviar mensaje de ausencia",
+    "detalle": "Mueve el interruptor para activar Enviar mensaje de ausencia. Con esto la app queda lista para responder por ti."
+   },
+   {
+    "titulo": "Escribe tu mensaje",
+    "detalle": "Toca el texto del mensaje para editarlo y pulsa OK al terminar. Escribe algo corto y claro. Ejemplo: «Bodega cerrada, mañana te atendemos desde las ocho»."
+   },
+   {
+    "titulo": "Elige cuándo se envía",
+    "detalle": "En la programación tienes tres opciones: Siempre, Horario personalizado o Fuera del horario comercial. Para un negocio con horario fijo, lo más cómodo es Fuera del horario comercial. Si tu horario cambia por días especiales, usa Horario personalizado."
+   },
+   {
+    "titulo": "Elige quién recibe el mensaje",
+    "detalle": "Define los destinatarios: por ejemplo, todos los que te escriban o solo quienes no están en tus contactos. Luego toca Guardar. Queda activo y no tienes que tocar nada después."
+   },
+   {
+    "titulo": "Prueba con otro celular",
+    "detalle": "Pide a un familiar que te escriba fuera de tu horario. Debe llegarle tu mensaje de ausencia. Si no llega, revisa tu internet y que el horario esté bien guardado."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "WhatsApp Business (app)",
+    "para_que": "Enviar el mensaje de ausencia automático y guardar el horario de tu negocio",
+    "precio": "Gratis (la función de mensaje de ausencia no tiene costo)"
+   }
+  ],
+  "plantilla": "Hola, gracias por escribir a Bodega Don Lucho. En este momento estamos cerrados. Atendemos de lunes a sábado, de 8 a. m. a 8 p. m. Mañana te respondemos desde las ocho. ¡Gracias por tu paciencia!",
+  "errores": [
+   "No definir el horario en el perfil: sin eso no aparece Fuera del horario comercial. Complétalo primero en el perfil de empresa.",
+   "Escribir un mensaje muy largo o confuso: el cliente lo lee en segundos. Usa 2 o 3 frases con tu horario claro.",
+   "Quedarse sin internet o con el celular apagado: el mensaje solo se envía con conexión activa. Mantén datos o wifi activos, y prueba con otro celular."
+  ],
+  "fuentes": [
+   {
+    "nombre": "Ayuda oficial de WhatsApp: Cómo usar los mensajes de ausencia",
+    "url": "https://faq.whatsapp.com/2565868990219715"
+   },
+   {
+    "nombre": "WhatsApp Business: guía de automatización (Meta)",
+    "url": "https://whatsappbusiness.com/es-la/resources/resource-library/automation-101-whatsapp-business-app/"
+   },
+   {
+    "nombre": "Tuapppara: mensajes automáticos en WhatsApp Business",
+    "url": "https://tuapppara.com/redes/mensajes-automaticos-whatsapp-business/"
+   }
+  ],
+  "palabra": "NEGOCIO",
+  "slug": "negocio",
+  "fecha": "2026-12-31",
+  "tema": "Cómo configurar WhatsApp Business para negocio"
  }
 ]
