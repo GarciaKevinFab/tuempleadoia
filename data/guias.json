@@ -4489,5 +4489,91 @@
   "slug": "horario",
   "fecha": "2027-01-01",
   "tema": "Cómo poner horario en WhatsApp Business"
+ },
+ {
+  "titulo": "Inventario de tu bodega con Excel en el celular",
+  "resumen": "Crea en tu celular una tabla de productos con cantidad y precio, y deja que Excel sume tu stock total.",
+  "para_quien": "Dueños de bodegas, tiendas, restaurantes o negocios de servicios que hoy llevan su stock en un cuaderno o de memoria.",
+  "tiempo": "15 minutos",
+  "costo": "Gratis con la app de Excel y una cuenta Microsoft gratuita. Microsoft 365 Personal es opcional: en Perú aparecía desde S/ 30.99 al mes o S/ 308.99 al año. Revisa el precio actual.",
+  "pasos": [
+   {
+    "titulo": "Instala Excel e inicia sesión",
+    "detalle": "Descarga la app Microsoft Excel desde Google Play o la App Store. En pantallas menores de 10,1 pulgadas necesitas iniciar sesión con una cuenta Microsoft gratuita. Si no tienes una, créala con tu correo."
+   },
+   {
+    "titulo": "Crea un libro en blanco",
+    "detalle": "Abre Excel y toca Nuevo. Elige Libro en blanco. Los nombres exactos de los botones pueden variar según tu celular y la versión de la app."
+   },
+   {
+    "titulo": "Escribe los títulos en la fila uno",
+    "detalle": "En las celdas A1, B1 y C1 escribe: Producto, Cantidad y Precio. Toca cada celda y escribe el texto. Usa siempre estos mismos nombres para no confundirte después."
+   },
+   {
+    "titulo": "Anota tus productos de la bodega",
+    "detalle": "Desde la fila dos, escribe un producto por fila. Ejemplo: Arroz, 20, 4.50. Luego Aceite, 12, 9.80 y Azúcar, 15, 3.90. Escribe solo números en Cantidad y Precio, sin letras ni «S/»."
+   },
+   {
+    "titulo": "Convierte tus datos en tabla",
+    "detalle": "Selecciona todas las celdas con tus títulos y productos. Toca Insertar y luego Tabla. Microsoft indica estos pasos para Android. En iPhone o en otro modelo el menú puede verse distinto, así que búscalo en la pestaña Insertar."
+   },
+   {
+    "titulo": "Suma tu stock con Autosuma",
+    "detalle": "Toca la celda justo debajo del último número de Cantidad. Busca Autosuma en la pestaña Inicio y tócala. Confirma la fórmula. Excel suma tus unidades, en el ejemplo 47. Si la suma sale en cero, revisa que los números no estén escritos como texto."
+   },
+   {
+    "titulo": "Actualiza tu inventario cada día",
+    "detalle": "Cuando vendas o recibas mercadería, toca la celda de Cantidad del producto y escribe el nuevo número. Para un producto nuevo, agrega una fila debajo de la tabla. Revisa el total al cerrar la tienda."
+   },
+   {
+    "titulo": "Guarda y respalda tu archivo",
+    "detalle": "Ponle un nombre claro, por ejemplo Inventario Bodega. Guárdalo en OneDrive, que con una cuenta gratuita da 5 GB de almacenamiento en la nube. Así no pierdes tus datos si cambias o pierdes el celular."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "Microsoft Excel (app móvil)",
+    "para_que": "Crear la tabla de productos y sumar el stock total desde el celular.",
+    "precio": "Gratis para uso básico, con cuenta Microsoft gratuita. Algunas funciones piden suscripción; revisa el detalle actual en Microsoft."
+   },
+   {
+    "nombre": "OneDrive",
+    "para_que": "Guardar tu inventario en la nube como respaldo.",
+    "precio": "Gratis con 5 GB en cuenta gratuita. Revisa el precio actual si necesitas más espacio."
+   },
+   {
+    "nombre": "Microsoft 365 Personal (opcional)",
+    "para_que": "Desbloquear funciones avanzadas de Excel y más almacenamiento.",
+    "precio": "En la tienda de Microsoft Perú aparecía desde S/ 30.99 al mes o S/ 308.99 al año. Puede cambiar, revisa el precio actual."
+   }
+  ],
+  "plantilla": "Actúa como asistente de una bodega en Perú. Tengo una tabla de inventario en Excel con las columnas Producto, Cantidad y Precio. Te pego mis datos: Arroz, 20, S/ 4.50; Aceite, 12, S/ 9.80; Azúcar, 15, S/ 3.90. Dime: 1) cuántas unidades tengo en total, 2) cuánto dinero tengo invertido en mercadería, multiplicando cantidad por precio de cada producto, 3) qué productos tienen menos de 15 unidades y debería reponer pronto. Responde con frases cortas y una lista simple.",
+  "errores": [
+   "Escribir «S/ 4.50» o «20 unidades» dentro de la celda. Excel lo toma como texto y no suma. Escribe solo el número, por ejemplo 4.50 o 20.",
+   "Dejar filas vacías entre productos. Autosuma puede detenerse en el primer espacio en blanco. Anota tus productos seguidos, sin saltar filas.",
+   "No actualizar el inventario a diario. El total deja de ser real. Toma 2 minutos al cerrar: corrige las cantidades que cambiaron y revisa el total."
+  ],
+  "fuentes": [
+   {
+    "nombre": "Microsoft Support: Add a table in Office apps on a mobile device",
+    "url": "https://support.microsoft.com/en-us/office/add-a-table-in-office-apps-on-a-mobile-device-99218e40-76fa-4e11-aab0-2d5f80710ab3"
+   },
+   {
+    "nombre": "Microsoft Support: Use AutoSum to sum numbers in Excel",
+    "url": "https://support.microsoft.com/en-us/Excel/use-autosum-to-sum-numbers-in-excel"
+   },
+   {
+    "nombre": "Microsoft Support: When do I need a Microsoft 365 subscription?",
+    "url": "https://support.microsoft.com/es-ES/Microsoft-365-Activation-Licensing/when-do-i-need-a-microsoft-365-subscription"
+   },
+   {
+    "nombre": "Microsoft Perú: comparar productos de Microsoft 365",
+    "url": "https://www.microsoft.com/es-PE/microsoft-365/buy/compare-all-microsoft-365-products"
+   }
+  ],
+  "palabra": "EXCEL",
+  "slug": "excel",
+  "fecha": "2027-01-01",
+  "tema": "Cómo hacer inventario con Excel"
  }
 ]
