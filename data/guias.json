@@ -4575,5 +4575,91 @@
   "slug": "excel",
   "fecha": "2027-01-01",
   "tema": "Cómo hacer inventario con Excel"
+ },
+ {
+  "titulo": "WhatsApp Business: respuestas automáticas fuera de horario",
+  "resumen": "Configura tu horario comercial y un mensaje de ausencia para que WhatsApp Business responda solo cuando tu negocio está cerrado.",
+  "para_quien": "Dueños de bodegas, tiendas, restaurantes y negocios de servicios que usan WhatsApp Business y quieren responder aunque estén durmiendo.",
+  "tiempo": "10 minutos",
+  "costo": "Gratis (la app WhatsApp Business y los mensajes de ausencia no tienen costo; tu celular necesita internet)",
+  "pasos": [
+   {
+    "titulo": "Instala o abre WhatsApp Business",
+    "detalle": "Usa la app WhatsApp Business, no la WhatsApp normal. Si aún no la tienes, descárgala desde la tienda de tu celular y registra el número de tu negocio."
+   },
+   {
+    "titulo": "Entra a tu perfil de empresa",
+    "detalle": "Abre la app, toca el ícono de más opciones (los tres puntos) y entra a Herramientas para la empresa. Luego toca Perfil de empresa. Los nombres de los menús pueden variar un poco según tu versión de la app y tu celular."
+   },
+   {
+    "titulo": "Define tu horario comercial",
+    "detalle": "Toca el campo Horario comercial y elige una opción: horario específico por día, siempre abierto o solo con cita. Ejemplo: lunes a sábado de 7:00 a. m. a 9:00 p. m. Toca Guardar. Sin este paso, no te aparecerá la opción de responder fuera del horario."
+   },
+   {
+    "titulo": "Abre Mensaje de ausencia",
+    "detalle": "Vuelve a la pestaña Herramientas de WhatsApp Business. Toca Mensaje de ausencia."
+   },
+   {
+    "titulo": "Activa y escribe tu mensaje",
+    "detalle": "Activa Enviar mensaje de ausencia. Toca el texto del mensaje, escríbelo con tu horario y cómo contactarte, y toca OK. Usa frases cortas y claras."
+   },
+   {
+    "titulo": "Programa: fuera del horario comercial",
+    "detalle": "Toca Programar. Verás tres opciones: Enviar siempre, Horario personalizado y Fuera del horario comercial. Elige Fuera del horario comercial para que responda solo cuando tu negocio está cerrado."
+   },
+   {
+    "titulo": "Elige a quién le respondes",
+    "detalle": "En Destinatarios decide si el mensaje le llega a todos los que te escriban o solo a quienes no están en tu agenda. Revisa las opciones que te muestre tu app."
+   },
+   {
+    "titulo": "Haz una prueba real",
+    "detalle": "Pídele a un familiar que te escriba desde otro número cuando tu tienda esté cerrada. Confirma que recibe el mensaje. Tu celular debe tener internet activo para que se envíe."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "WhatsApp Business (app)",
+    "para_que": "Configurar horario comercial y mensajes de ausencia automáticos.",
+    "precio": "Gratis. Revisa las condiciones actuales en la ayuda oficial de WhatsApp."
+   },
+   {
+    "nombre": "Mensaje de bienvenida (función opcional de WhatsApp Business)",
+    "para_que": "Saludar automáticamente cuando un cliente escribe por primera vez o tras 14 días sin actividad en el chat.",
+    "precio": "Gratis. Si conectas Meta Business Agent, los mensajes de bienvenida se desactivan."
+   },
+   {
+    "nombre": "Respuestas rápidas (función opcional de WhatsApp Business)",
+    "para_que": "Guardar hasta 50 mensajes frecuentes (precios, dirección, formas de pago) y enviarlos escribiendo \"/\" en el chat.",
+    "precio": "Gratis"
+   }
+  ],
+  "plantilla": "Hola, gracias por escribir a Bodega Don Lucho. En este momento estamos cerrados. Atendemos de lunes a sábado, de 7:00 a. m. a 9:00 p. m. Te respondemos apenas abramos. Si es un pedido, déjanos tu nombre, tu dirección y lo que necesitas. ¡Gracias!",
+  "errores": [
+   "No ves la opción «Fuera del horario comercial»: primero debes guardar tu horario en el Perfil de empresa. Hazlo y vuelve a Programar.",
+   "Usar la app WhatsApp normal en vez de WhatsApp Business: el mensaje de ausencia solo existe en WhatsApp Business. Descarga la app correcta.",
+   "Escribir un mensaje largo o sin datos útiles: di solo que estás cerrado, tu horario y qué hacer (por ejemplo, dejar su pedido). Y recuerda que el celular debe tener internet para que se envíe."
+  ],
+  "fuentes": [
+   {
+    "nombre": "WhatsApp – Cómo usar los mensajes de ausencia",
+    "url": "https://faq.whatsapp.com/2565868990219715"
+   },
+   {
+    "nombre": "WhatsApp – Cómo editar tu perfil de empresa",
+    "url": "https://faq.whatsapp.com/665179381840568"
+   },
+   {
+    "nombre": "WhatsApp – Cómo usar las respuestas rápidas",
+    "url": "https://faq.whatsapp.com/1791149784551042"
+   },
+   {
+    "nombre": "WhatsApp – Cómo usar los mensajes de bienvenida",
+    "url": "https://faq.whatsapp.com/es/android/26000100/"
+   }
+  ],
+  "palabra": "AUTOMATICAS",
+  "slug": "automaticas",
+  "fecha": "2027-01-01",
+  "tema": "WhatsApp Business respuestas automáticas"
  }
 ]
