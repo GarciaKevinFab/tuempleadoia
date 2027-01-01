@@ -4421,5 +4421,73 @@
   "fecha": "2026-12-31",
   "tema": "Cómo hacer menú digital",
   "video": "fyGj9u0uffk"
+ },
+ {
+  "titulo": "Cómo poner tu horario en WhatsApp Business",
+  "resumen": "Configura tu horario comercial en el perfil de WhatsApp Business para que tus clientes sepan cuándo atiendes, sin tener que preguntarte.",
+  "para_quien": "Para dueños de bodegas, tiendas, restaurantes o negocios de servicios que ya usan WhatsApp Business o van a empezar a usarlo.",
+  "tiempo": "5 minutos",
+  "costo": "Gratis (la app WhatsApp Business es de descarga gratuita; algunas funciones opcionales, como Meta Verified, son de pago)",
+  "pasos": [
+   {
+    "titulo": "Instala o abre WhatsApp Business",
+    "detalle": "Necesitas la app WhatsApp Business, no la WhatsApp normal. Es gratis y está disponible para Android y iPhone. Si aún no la tienes, descárgala de Google Play o de la App Store y registra el número de tu negocio."
+   },
+   {
+    "titulo": "Abre el menú de tres puntos",
+    "detalle": "En Android, toca los tres puntos (Más opciones) arriba a la derecha. En iPhone, el acceso puede estar en la pestaña Configuración. Los menús pueden cambiar un poco según la versión de la app."
+   },
+   {
+    "titulo": "Entra a Herramientas para la empresa",
+    "detalle": "Dentro del menú, toca Herramientas para la empresa. Ahí están las opciones para configurar tu negocio, como tu perfil."
+   },
+   {
+    "titulo": "Toca Perfil de empresa",
+    "detalle": "Se abre la ficha que ven tus clientes. Ahí aparecen tu descripción, dirección y horario. Aquí también puedes revisar que el nombre y la dirección estén bien escritos."
+   },
+   {
+    "titulo": "Toca el campo de horario comercial",
+    "detalle": "Busca el campo Horario comercial o Añadir horario comercial y tócalo. La app te deja elegir cómo quieres mostrarlo, por ejemplo: siempre disponible, abierto en horarios seleccionados o solo con cita. Para la mayoría de negocios, la opción correcta es horarios seleccionados."
+   },
+   {
+    "titulo": "Elige tus días y horas de atención",
+    "detalle": "Marca los días que atiendes y pon la hora de apertura y la hora de cierre. Ejemplo para una bodega en Lima: lunes a sábado, de 7:00 a. m. a 9:00 p. m. Los nombres exactos de los campos (Días, Abre, Cierra) pueden variar según la versión de la app."
+   },
+   {
+    "titulo": "Toca Guardar y revisa tu perfil",
+    "detalle": "Toca Guardar para que el horario se publique. Luego abre tu perfil como lo vería un cliente y confirma que los días y horas estén correctos. Si cambias de horario por feriados o temporada, repite el proceso."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "WhatsApp Business (app)",
+    "para_que": "Mostrar tu horario, dirección y descripción en el perfil de tu negocio.",
+    "precio": "Gratis para descargar y usar. Algunas funciones opcionales, como Meta Verified, son de pago: revisa el precio actual en la app."
+   }
+  ],
+  "plantilla": "Hola, gracias por escribirnos a Bodega Don Lucho. Atendemos de lunes a sábado, de 7:00 a. m. a 9:00 p. m. Los domingos y feriados no abrimos. Si nos escribes fuera de horario, te respondemos apenas abramos. ¡Gracias por tu paciencia!",
+  "errores": [
+   "Usar la app WhatsApp normal en lugar de WhatsApp Business: el campo de horario comercial solo está en WhatsApp Business. Descarga la app correcta y migra tu número si hace falta.",
+   "No encontrar la opción por diferencias entre versiones: el menú y los nombres de los campos pueden cambiar según tu celular y la versión de la app. Revisa que la app esté actualizada y busca Perfil de empresa.",
+   "Olvidar tocar Guardar o no actualizar el horario cuando cambia: si sales sin guardar, el horario no se publica. Después de guardar, revisa tu perfil y corrige el horario cuando cambien tus días de atención."
+  ],
+  "fuentes": [
+   {
+    "nombre": "Ayuda de WhatsApp: Cómo editar tu perfil de empresa",
+    "url": "https://faq.whatsapp.com/cxt/?lg=es&cmsid=665179381840568&entrypointid=manually_update_whatsapp&platform=android"
+   },
+   {
+    "nombre": "Ayuda de WhatsApp: Información acerca de WhatsApp Business",
+    "url": "https://faq.whatsapp.com/641572844337957/?locale=es_LA"
+   },
+   {
+    "nombre": "WhatsApp Business: primeros pasos con la app",
+    "url": "https://whatsappbusiness.com/es-la/products/business-app-get-started/"
+   }
+  ],
+  "palabra": "HORARIO",
+  "slug": "horario",
+  "fecha": "2027-01-01",
+  "tema": "Cómo poner horario en WhatsApp Business"
  }
 ]
