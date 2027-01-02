@@ -4741,5 +4741,77 @@
   "slug": "iphone",
   "fecha": "2027-01-02",
   "tema": "Cómo hacer stickers WhatsApp iPhone"
+ },
+ {
+  "titulo": "Ordena tus clientes en WhatsApp Business con Listas",
+  "resumen": "Crea listas de colores en WhatsApp Business para encontrar rápido a cada cliente, sin pagar nada.",
+  "para_quien": "Dueños de bodegas, tiendas, restaurantes y negocios de servicios que atienden pedidos por WhatsApp Business.",
+  "tiempo": "10 minutos",
+  "costo": "Gratis",
+  "pasos": [
+   {
+    "titulo": "Actualiza y abre WhatsApp Business",
+    "detalle": "Usa la app WhatsApp Business, no el WhatsApp normal, porque las listas solo existen ahí. Actualízala desde la tienda de apps. La función se lanza poco a poco, así que puede que en tu celular aún se llame Etiquetas."
+   },
+   {
+    "titulo": "Entra a Herramientas y luego a Listas",
+    "detalle": "Abre WhatsApp Business y toca Herramientas. Elige Listas y luego Nueva lista. Esta es la ruta que confirma la ayuda oficial de WhatsApp para Android. Si usas iPhone, el menú puede verse distinto: busca Herramientas > Listas o el botón + en la barra de filtros, arriba de tus chats."
+   },
+   {
+    "titulo": "Ponle un nombre claro a tu lista",
+    "detalle": "Escribe un nombre que entiendas de un vistazo. Por ejemplo: Pedidos de la bodega, Por cobrar o Reservas de mañana. Evita nombres largos, porque así los ubicas más rápido."
+   },
+   {
+    "titulo": "Elige un color y confirma",
+    "detalle": "Escoge un color para cada lista, por ejemplo verde para clientes que ya pagaron y rojo para los que deben. Luego toca la marca de verificación para guardar la lista."
+   },
+   {
+    "titulo": "Agrega un chat a tu lista",
+    "detalle": "Mantén presionado el chat de un cliente y toca el ícono de lista. Elige tu lista y toca OK. Un mismo chat puede estar en más de una lista."
+   },
+   {
+    "titulo": "Encuentra a tus clientes rápido",
+    "detalle": "Toca una lista para ver solo los chats que contiene. Así no buscas uno por uno entre cientos de mensajes. Revisa tus listas al abrir y al cerrar el negocio."
+   },
+   {
+    "titulo": "Mantén tus listas al día",
+    "detalle": "Cuando un pedido se entregue, pasa el chat a otra lista, como Entregados. Crea solo las listas que vayas a usar. Según la información que encontré, el límite es de 20 listas."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "WhatsApp Business (app)",
+    "para_que": "Crear listas y organizar los chats de tus clientes.",
+    "precio": "Gratis. Revisa el precio actual en la tienda de apps."
+   }
+  ],
+  "plantilla": "Listas sugeridas para mi bodega (copia estos nombres y elige un color para cada uno):\n1. Pedidos nuevos\n2. Por entregar\n3. Por cobrar (Yape/Plin pendiente)\n4. Clientes frecuentes\n5. Entregados\n\nRutina diaria: al abrir, revisa Pedidos nuevos. Al cerrar, pasa a Entregados los pedidos ya cobrados.",
+  "errores": [
+   "Usar el WhatsApp normal y no encontrar las listas. Solución: instala y usa WhatsApp Business, que es donde existe la función.",
+   "Buscar «Etiquetas» y no verlas. Solución: busca Listas en Herramientas, porque WhatsApp cambió el nombre y el lanzamiento es gradual. Si no aparece, actualiza la app.",
+   "Crear demasiadas listas y confundirte. Solución: empieza con 4 o 5 listas simples y usa un color distinto para cada una."
+  ],
+  "fuentes": [
+   {
+    "nombre": "Ayuda oficial de WhatsApp: Cómo usar las listas (Android)",
+    "url": "https://faq.whatsapp.com/2861038884085362"
+   },
+   {
+    "nombre": "Ayuda oficial de WhatsApp: Información acerca de las listas",
+    "url": "https://faq.whatsapp.com/1470216183498937"
+   },
+   {
+    "nombre": "Blog de WhatsApp: listas personalizadas",
+    "url": "https://blog.whatsapp.com/focus-on-what-matters-with-custom-lists?lang=es_LA"
+   },
+   {
+    "nombre": "WhatsApp Business en la App Store",
+    "url": "https://apps.apple.com/MX/app/id1386412985"
+   }
+  ],
+  "palabra": "GUIA2",
+  "slug": "guia2",
+  "fecha": "2027-01-02",
+  "tema": "WhatsApp Business etiquetas iPhone"
  }
 ]
