@@ -4664,5 +4664,82 @@
   "fecha": "2027-01-01",
   "tema": "WhatsApp Business respuestas automáticas",
   "video": "wl7P9RWM5wE"
+ },
+ {
+  "titulo": "Stickers de WhatsApp con la foto de tu producto (iPhone)",
+  "resumen": "Aprende a convertir la foto de tu producto en un sticker y enviarlo a tus clientes desde WhatsApp en tu iPhone, sin instalar nada.",
+  "para_quien": "Dueños de bodegas, tiendas, restaurantes y negocios de servicios que usan WhatsApp para atender clientes.",
+  "tiempo": "10 minutos",
+  "costo": "Gratis",
+  "pasos": [
+   {
+    "titulo": "Actualiza WhatsApp en tu iPhone",
+    "detalle": "Entra a la App Store y revisa si WhatsApp tiene una actualización pendiente. WhatsApp indica que algunas funciones de stickers personalizados requieren la última versión. Si una opción no te aparece, casi siempre es porque falta actualizar."
+   },
+   {
+    "titulo": "Prepara una buena foto del producto",
+    "detalle": "Toma la foto con buena luz y fondo limpio. Ejemplo: si tienes una peluquería en Lima, usa la foto de tu mejor corte. Si tienes una bodega, usa la foto de tu producto estrella."
+   },
+   {
+    "titulo": "Abre un chat de WhatsApp",
+    "detalle": "Entra a cualquier chat, puede ser con un cliente, con un familiar o contigo mismo. Ahí verás la barra donde escribes los mensajes."
+   },
+   {
+    "titulo": "Abre la bandeja de Stickers",
+    "detalle": "Toca el ícono de stickers, que está junto al cuadro donde escribes. Luego entra a la sección Stickers. Desde ahí se crean los stickers propios."
+   },
+   {
+    "titulo": "Toca Crear y elige tu foto",
+    "detalle": "Toca la opción para crear un sticker y elige usar una foto de tu galería. En el video se mostró la ruta Crear, Recientes, Ver más y Fotos. En iPhone los nombres de los botones pueden variar un poco, según la versión de WhatsApp. Busca la opción parecida y elige la foto de tu producto."
+   },
+   {
+    "titulo": "Añade texto o un dibujo",
+    "detalle": "En la pantalla de vista previa puedes escribir un texto corto o dibujar encima de la foto. Ejemplo: «Corte hoy S/ 15» o «Pide tu pollo a la brasa». Usa letras grandes y pocas palabras."
+   },
+   {
+    "titulo": "Envía el sticker a tu cliente",
+    "detalle": "Toca el botón de enviar. El sticker se manda al chat y WhatsApp lo guarda en tu colección. La próxima vez lo encuentras en la bandeja de stickers para reenviarlo rápido."
+   },
+   {
+    "titulo": "Crea un paquete con tus stickers",
+    "detalle": "Si haces varios, puedes juntarlos en un paquete propio desde la bandeja de stickers, con la opción Más y luego Añadir a paquete de stickers. Según la ayuda oficial de WhatsApp, cada paquete lleva entre 3 y 30 stickers. Revisa los nombres exactos de los botones en tu teléfono."
+   }
+  ],
+  "herramientas": [
+   {
+    "nombre": "WhatsApp (iPhone)",
+    "para_que": "Crear, guardar y enviar los stickers con tu foto",
+    "precio": "Gratis"
+   },
+   {
+    "nombre": "App Fotos del iPhone",
+    "para_que": "Elegir y ordenar las fotos de tus productos",
+    "precio": "Gratis, ya viene en el teléfono"
+   }
+  ],
+  "plantilla": "¡Hola! Te comparto el sticker de [nombre de tu negocio]. Hoy tenemos [producto o promoción] a S/ [precio]. Escríbeme tu pedido por aquí y te lo confirmo al toque. Gracias por preferirnos.",
+  "errores": [
+   "Usar una foto oscura, movida o con mucho fondo. Tómala con buena luz y de cerca, para que se vea bien aunque el sticker sea pequeño.",
+   "Poner mucho texto en el sticker. Usa 3 o 4 palabras, porque el sticker se ve chico en el celular del cliente.",
+   "Usar fotos de otras personas o imágenes que no son tuyas. WhatsApp indica que los stickers deben ser legales y permitidos. Usa tus propias fotos, y pide permiso a quien aparezca en ellas."
+  ],
+  "fuentes": [
+   {
+    "nombre": "Ayuda oficial de WhatsApp: Cómo crear y compartir stickers y paquetes de stickers personalizados (versión Android, en español)",
+    "url": "https://faq.whatsapp.com/1056840314992666"
+   },
+   {
+    "nombre": "Ayuda oficial de WhatsApp: crear y compartir stickers (versión iPhone)",
+    "url": "https://faq.whatsapp.com/1056840314992666/?cms_platform=iphone&helpref=platform_switcher"
+   },
+   {
+    "nombre": "Xataka: Cómo crear tus propios stickers de WhatsApp a partir de fotos en tu iPhone",
+    "url": "https://www.xataka.com/basics/como-crear-tus-propios-stickers-whatsapp-a-partir-fotos-tu-iphone-instalar-nada"
+   }
+  ],
+  "palabra": "IPHONE",
+  "slug": "iphone",
+  "fecha": "2027-01-02",
+  "tema": "Cómo hacer stickers WhatsApp iPhone"
  }
 ]
